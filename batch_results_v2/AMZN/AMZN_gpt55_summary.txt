@@ -1,0 +1,21 @@
+## 1) Exact financial figures reported
+
+For the first quarter ended March 31, 2026, Amazon reported total net sales of **$181.519 billion**, up **17%** from **$155.667 billion** in Q1 2025; excluding a **$2.9 billion favorable foreign exchange impact**, net sales grew **15%**. Net product sales were **$71.304 billion** and net service sales were **$110.215 billion**.
+
+Segment net sales were: **North America $104.143 billion**, up **12%**; **International $39.789 billion**, up **19%**, or **11% excluding foreign exchange**; and **AWS $37.587 billion**, up **28%**. Operating income was **$23.852 billion**, compared with **$18.405 billion** in Q1 2025. Segment operating income was **North America $8.267 billion** versus **$5.841 billion**; **International $1.424 billion** versus **$1.017 billion**; and **AWS $14.161 billion** versus **$11.547 billion**.
+
+Net income was **$30.255 billion**, or **$2.78 per diluted share**, compared with **$17.127 billion**, or **$1.59 per diluted share**, in Q1 2025. Q1 2026 net income included **pre-tax gains of $16.8 billion** in non-operating income from investments in Anthropic. Trailing twelve-month operating cash flow was **$148.531 billion**, up **30%** from **$113.903 billion** for the TTM ended March 31, 2025. Free cash flow was **$1.232 billion**, down from **$25.925 billion**.
+
+## 2) Management drivers and commentary
+
+Andy Jassy said Amazon is “making customers’ lives easier and better every day” and that customer response is “driving significant growth.” He highlighted **AWS growth of 28%**, described as the company’s “fastest growth in 15 quarters,” Amazon’s chips business topping a **$20 billion revenue run rate** and growing “triple digits year-over-year,” Advertising growing to **over $70 billion in TTM revenue**, and Stores unit growth reaching **15%**, described as the highest since the tail end of covid lockdowns.
+
+Management stated free cash flow declined primarily due to a **$59.3 billion year-over-year increase** in purchases of property and equipment, net of proceeds from sales and incentives, which “primarily reflects investments in artificial intelligence.” Other highlighted activity included OpenAI’s commitment to consume approximately **two GW** of Trainium capacity beginning to ramp in **2027**, Anthropic securing up to **five GW** of Trainium chips, and Bedrock processing more tokens in Q1 than all prior years combined.
+
+## 3) Forward guidance
+
+For Q2 2026, net sales are expected to be **$194.0 billion to $199.0 billion**, or growth of **16% to 19%** versus Q2 2025, including an unfavorable foreign exchange impact of approximately **10 basis points**. Operating income is expected to be **$20.0 billion to $24.0 billion**, compared with **$19.2 billion** in Q2 2025. Guidance assumes Prime Day occurs in Q2 2026 and no additional business acquisitions, restructurings, or legal settlements are concluded.
+
+## 4) Key analyst Q&A themes
+
+The provided transcript does **not** include analyst questions or management answers; no analyst Q&A themes were explicitly stated.

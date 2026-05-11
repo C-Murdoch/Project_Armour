@@ -1,0 +1,54 @@
+# Johnson & Johnson Q1 2026 Earnings Summary
+
+## (1) Financial Figures Reported — Q1 2026
+
+**GAAP Results:**
+- Reported worldwide sales: **$24,062M** (Q1 2025: $21,893M), reported growth of **9.9%**
+- Net Earnings: **$5,235M** (Q1 2025: $10,999M), change of **-52.4%**
+- Diluted EPS: **$2.14** (Q1 2025: $4.54), change of **-52.9%**
+
+**Non-GAAP Results:**
+- Operational sales growth: **6.4%** (excludes translational currency)
+- Adjusted operational sales growth: **5.3%** (excludes acquisitions/divestitures and currency)
+- Adjusted Net Earnings: **$6,614M** (Q1 2025: $6,706M), change of **-1.4%**
+- Adjusted Diluted EPS: **$2.70** (Q1 2025: $2.77), change of **-2.5%**
+- Free Cash Flow (estimated): **~$1,500M** (Q1 2025: $3,379M)
+
+**Segment Results (Q1 2026):**
+- Innovative Medicine sales: **$15,426M** (Q1 2025: $13,873M); reported growth **+11.2%**, operational growth **+7.4%**
+- MedTech sales: **$8,636M** (Q1 2025: $8,020M); reported growth **+7.7%**, operational growth **+4.6%**
+
+**Regional Results (Q1 2026):**
+- U.S. sales: **$13,330M**; reported growth **+8.3%**, operational growth **+8.3%**
+- International sales: **$10,732M**; reported growth **+11.9%**, operational growth **+3.9%**; currency impact **+8.0%**
+
+---
+
+## (2) Management's Stated Drivers and Commentary
+
+- CEO Joaquin Duato described Q1 2026 as "a strong start" and characterized 2026 as "a year of accelerated growth and impact."
+- **Innovative Medicine** growth driven primarily by **DARZALEX, CARVYKTI, ERLEADA, and RYBREVANT/LAZCLUZE** (Oncology), **TREMFYA** (Immunology), and **SPRAVATO** (Neuroscience). Growth was partially offset by approximately **(920) basis points** impact from **STELARA** in Immunology and **IMBRUVICA** in Oncology. Net acquisitions/divestitures positively impacted growth by **1.8%**, primarily due to **CAPLYTA**.
+- **MedTech** growth driven primarily by **electrophysiology products, Abiomed, and Shockwave** (Cardiovascular) and **trauma** (Orthopaedics). Divestitures negatively impacted growth by **0.1%**.
+- Management cited multiple regulatory approvals as evidence of a "path to double-digit growth by the end of the decade," including **ICOTYDE**, **TECVAYLI plus DARZALEX FASPRO**, **VARIPULSE Pro** in Europe, and **TECNIS PureSee** IOL.
+
+---
+
+## (3) Forward Guidance — Full-Year 2026 (April 2026 Update vs. January 2026)
+
+| Metric | April 2026 Guidance | January 2026 Guidance |
+|---|---|---|
+| Adjusted Operational Sales Growth (midpoint) | 5.6%–6.6% / **6.1%** | 5.4%–6.4% / 5.9% |
+| Operational Sales (midpoint) | $99.7B–$100.7B / **$100.2B** | $99.5B–$100.5B / $100.0B |
+| Estimated Reported Sales (midpoint) | $100.3B–$101.3B / **$100.8B** (+7.0%) | $100.0B–$101.0B / $100.5B (+6.7%) |
+| Adjusted EPS Diluted (midpoint) | $11.45–$11.65 / **$11.55** (+7.1%) | $11.43–$11.63 / $11.53 (+6.9%) |
+| Adjusted Operational EPS (midpoint) | $11.30–$11.50 / **$11.40** | $11.28–$11.48 / $11.38 |
+
+- Euro average rate assumption: **$1.17** (both April and January guidance)
+- Company announced a planned **Enterprise Business Review for December 8, 2026**
+- GAAP forward-looking measures were not provided, as the company stated it is unable to predict legal proceedings, unusual gains/losses, and acquisition-related expenses with reasonable certainty.
+
+---
+
+## (4) Key Analyst Q&A Themes
+
+The transcript provided does not include analyst Q&A content. No Q&A themes can be reported without inferring from outside the transcript.

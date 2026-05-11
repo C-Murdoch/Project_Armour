@@ -1,0 +1,37 @@
+# Wells Fargo 1Q26 Analysis
+
+## (1) Business Momentum Implications
+
+Top-line momentum is positive but mixed in quality. Total revenue of $21.4B grew ~6% YoY (vs. $20.1B in 1Q25), and Wells Fargo net income rose to $5.25B from $4.89B (+7% YoY), though down 2% sequentially. Diluted EPS of $1.60 was up 15% YoY, aided meaningfully by a 6% reduction in diluted share count (3,117.7M vs. 3,321.6M).
+
+However, beneath the headline, mix is shifting toward markets-sensitive and lower-margin revenue:
+- **NIM compressed sharply** to 2.47% from 2.60% sequentially and 2.67% YoY, despite average earning assets rising to $1.99T from $1.75T.
+- **Net interest income fell** to $12.1B from $12.3B QoQ, even as average loans grew to $996B (+10% YoY) and average deposits rose to $1.42T (+6% YoY).
+- Loan yields dropped to 5.62% from 5.96% YoY, outpacing deposit cost declines (1.43% vs. 1.58%).
+- **Growth is concentrated in CIB Markets**: CIB average loans grew 23% YoY ($342B vs. $277B); FICC revenue jumped to $1.58B (+15% YoY); trading-related assets reached $398B average (+44% YoY).
+- Consumer Banking PTPP weakened: noninterest expense rose to $6.59B (+4% QoQ), driving income before tax down 12% sequentially.
+
+*Interpretation: The balance sheet is being deployed aggressively into capital-markets activity while the core spread business compresses—suggesting momentum is real but lower-quality and more cyclical than headline numbers imply.*
+
+## (2) Guidance Precision and Credibility
+
+**No forward guidance is provided in this document.** It is a preliminary supplement explicitly stating results "are preliminary" and "may differ materially" pending the 10-Q. Capital ratios for 3/31/26 are flagged as "preliminary estimates." Multiple methodology changes were made this quarter (capital allocation reset, segment reclassifications, credit card metric revisions, prime brokerage reclassification), which limit clean comparability and require investor caution on trend extrapolation.
+
+## (3) Key Risks and Uncertainties
+
+- **Capital erosion**: CET1 (Standardized) declined to 10.3% from 11.1% YoY; Tier 1 leverage fell to 7.0% from 8.1%; SLR to 5.9% from 6.8%. RWAs grew to $1,315.6B (+8% YoY) while capital was returned via buybacks (treasury stock up $17B YoY).
+- **Credit deterioration in commercial**: C&I net charge-offs jumped to $331M from $108M YoY (0.29% vs. 0.11%); C&I nonaccruals rose to $1.65B from $980M YoY. CIB nonperformers rose to $3.86B.
+- **CRE office concentration**: $20.7B outstanding with $2.39B nonaccrual (~11.5% nonaccrual rate), though down from $2.90B YoY.
+- **NIM pressure**: 20bp YoY compression despite asset growth.
+- **Funding mix shift**: Short-term borrowings surged to $32.3B from $2.3B YoY; fed funds purchased/repos rose to $234B from $125B—indicating heavier wholesale funding reliance.
+- **ACL coverage declining**: ACL/loans fell to 1.41% from 1.59% YoY even as commercial credit metrics worsen.
+
+## (4) Consistency of Results with Narrative
+
+This is a data supplement without management commentary, so direct narrative-vs.-results testing is limited. However, several internal tensions are evident:
+
+- The provision for credit losses rose to $1.135B (vs. $932M in 1Q25), and net charge-offs were $1.10B vs. $1.01B—yet ACL coverage ratios *decreased*, suggesting a more benign forward credit view that conflicts with rising C&I charge-offs and nonaccruals.
+- Headcount fell 7% YoY to 200,999, yet personnel expense rose to $9.59B (+1% YoY and +6% QoQ)—suggesting compensation/incentive accruals (likely tied to markets revenue) are offsetting efficiency gains.
+- ROTCE of 14.5% is flat QoQ despite EPS declining 1% QoQ—consistent with capital return mechanics rather than improving operating returns.
+
+*Interpretation: Reported numbers are internally consistent but reveal a franchise increasingly dependent on Markets/CIB performance and buyback-driven EPS, with softening core spread economics and early signs of commercial credit normalization that warrant scrutiny against the reduced reserve coverage.*

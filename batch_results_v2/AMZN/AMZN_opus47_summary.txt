@@ -1,0 +1,52 @@
+# Amazon.com, Inc. Q1 2026 Earnings Summary
+
+## 1. Reported Financial Figures
+
+**Q1 2026 Consolidated Results (vs. Q1 2025):**
+- Net sales: $181.5B, +17% (+15% ex-FX); FX tailwind of $2.9B
+- Operating income: $23.9B (vs. $18.4B)
+- Net income: $30.3B, or $2.78 diluted EPS (vs. $17.1B, $1.59)
+- Net income includes $16.8B pre-tax gain from Anthropic investment
+
+**Segment Results (Q1 2026):**
+- North America: Sales $104.1B (+12%); Operating income $8.3B (vs. $5.8B)
+- International: Sales $39.8B (+19%; +11% ex-FX); Operating income $1.4B (vs. $1.0B)
+- AWS: Sales $37.6B (+28%); Operating income $14.2B (vs. $11.5B); margin 37.7%
+
+**Revenue by Category (Q1 2026):**
+- Online stores: $64.3B (+12%)
+- Third-party seller services: $41.6B (+14%)
+- Advertising services: $17.2B (+24%)
+- Subscription services: $13.4B (+15%)
+- Physical stores: $5.8B (+5%)
+
+**Cash Flow (TTM ended March 31, 2026):**
+- Operating cash flow: $148.5B (+30%)
+- Free cash flow: $1.2B (vs. $25.9B prior TTM)
+- Capex (net): increased $59.3B YoY, primarily AI investments
+
+## 2. Management's Stated Drivers and Commentary
+
+CEO Andy Jassy stated:
+- AWS 28% growth is "fastest growth in 15 quarters" on a large base
+- Chips business (Graviton, Trainium, Nitro) topped $20B revenue run rate, growing triple-digits YoY
+- Advertising surpassed $70B TTM revenue
+- Stores unit growth reached 15%, "highest since the tail end of covid lockdowns"
+- More than 1 billion items delivered same-day or overnight in 2026
+- Project Hail Mary generated ~$615M global box office
+- Bedrock processed more tokens in Q1 than all prior years combined; customer spend grew 170% QoQ
+- 2.1M+ AI chips landed in past 12 months (over half Trainium); 1M+ NVIDIA GPUs to deploy starting 2026
+- OpenAI committed to ~2 GW Trainium capacity (ramping 2027); Anthropic up to 5 GW
+- Capex increase "primarily reflects investments in artificial intelligence"
+
+## 3. Forward Guidance (Q2 2026)
+
+- Net sales: $194.0B–$199.0B (+16% to +19% YoY)
+- FX impact: ~10 bps unfavorable
+- Operating income: $20.0B–$24.0B (vs. $19.2B in Q2 2025)
+- Assumes Prime Day occurs in Q2 2026
+- Assumes no additional acquisitions, restructurings, or legal settlements
+
+## 4. Key Analyst Q&A Themes
+
+Not applicable — the provided transcript is the earnings press release only and does not contain an analyst Q&A session. A conference call was scheduled for 2:30 p.m. PT/5:30 p.m. ET on April 29, 2026, but its content is not included in the transcript provided.

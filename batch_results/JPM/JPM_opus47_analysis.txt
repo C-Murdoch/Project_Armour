@@ -1,0 +1,43 @@
+# JPMorgan Chase 1Q26 Analysis
+
+## (1) Financial Trajectory and Business Momentum
+
+The data shows strong momentum across most segments. Total managed net revenue of $50.5 billion in 1Q26 grew 10% YoY and 8% sequentially, with net income of $16.5 billion up 13% YoY and 27% sequentially. Diluted EPS of $5.94 grew 17% YoY, amplified by buybacks (diluted shares down 4% YoY to 2,720.2 million). ROTCE expanded to 23% from 21% a year earlier.
+
+Segment performance is uneven but broadly positive:
+- **CIB** is the standout: revenue +19% YoY to $23.4B, net income +30% YoY to $9.0B, with Investment Banking fees +28% YoY ($2.88B) led by Advisory (+82% YoY), and Markets revenue +20% YoY (Equity Markets +17%, Fixed Income +21%).
+- **CCB** revenue +7% YoY; net income +12% YoY, aided by a 22% YoY decline in provisions (1Q25 had a higher provision; 4Q25 had the $2.2B Apple Card build).
+- **AWM** revenue +11% YoY with AUM at $4.79T (+16% YoY) and client assets at $7.1T (+18% YoY).
+- **Corporate** revenue declined 47% YoY, partly because 1Q25 included higher all-other income ($777M vs. $160M).
+
+Loans grew 11% YoY to $1.50T (wholesale +18%, credit card +7%); deposits grew 7% to $2.68T. *Interpretation:* Loan growth outpacing deposit growth (loans/deposits 56% vs. 54%) suggests moderate balance sheet redeployment.
+
+Capital ratios compressed: CET1 Standardized ratio fell to 14.3% (estimated) from 15.4% a year earlier, reflecting RWA growth (+12% YoY to $2.04T) and $8.3B in 1Q26 buybacks. NIM declined to 2.50% from 2.58%.
+
+## (2) Precision and Credibility of Guidance
+
+The supplement contains **no forward earnings guidance**. The only forward-looking quantitative disclosures are:
+- Earnings-at-Risk: +100 bps shift = +$1.8B; -100 bps = -$2.2B (estimated, instantaneous-shift modeled).
+- The Apple Card transaction expected to close ~24 months after Dec 30, 2025; updated RWA impact revised down to ~$30B from ~$110B at Dec 31, 2025.
+
+The RWA revision is a notable shift in stated impact and demonstrates the estimates are subject to material refinement. Management appropriately flags 1Q26 capital metrics as "estimated." *Interpretation:* The revision suggests model/methodology fluidity; investors should treat capital impact figures as preliminary.
+
+## (3) Key Risks and Uncertainties
+
+- **Apple Card integration risk**: $2.2B reserve build in 4Q25; allowance for credit card lending-related commitments jumped to $2.28B at 1Q26 from $81M a year earlier; commitments grew 17% YoY to $1.20T.
+- **Credit deterioration signals**: Total nonaccrual loans up 11% YoY to $9.58B; Card Services NCO rate at 3.47% (vs. 3.58% 1Q25 but up from 3.14% in 4Q25); Card 90+ delinquency at 1.15%. AWM nonaccruals up 53% YoY to $1.04B (off small base).
+- **Capital compression**: CET1 down 110 bps YoY; SLR fell to 5.6% from 6.0%; Tier 1 leverage to 6.6% from 7.2%.
+- **NIM pressure**: Total NIM down 8 bps YoY; loan yields fell to 6.57% from 6.80%.
+- **Expense growth outpacing revenue**: Noninterest expense +14% YoY vs. revenue +10%; overhead ratio rose to 54% from 52%. Compensation expense +17% sequentially. Legal expense $223M (vs. $121M 1Q25).
+- **Markets concentration**: Markets revenue $11.6B (~23% of firm revenue) carries inherent volatility (VaR averaged $35M).
+
+## (4) Consistency of Results with Narrative
+
+The supplement is largely a data document without extensive narrative, but disclosed items are internally consistent:
+- The 4Q25 Apple Card $2.2B provision is properly footnoted and reconciles to the elevated lending-related commitment allowance ($5.07B at 4Q25 from $2.93B at 3Q25).
+- AFS-to-HTM transfer of $44.1B in 3Q25 is reflected in balance sheet movement.
+- Risk function centralization into Corporate is disclosed with prior periods restated; segment expense lines reconcile.
+- Capital declines align with stated RWA growth and $8.3B buybacks.
+- The 1Q26 effective tax rate of 19.5% (vs. 24.1% 4Q25) is unexplained in this supplement — *interpretation:* a potential one-time benefit, but no specific item is footnoted comparable to the 2Q25 $774M tax benefit.
+
+Overall, reported figures are consistent with the limited management commentary embedded in footnotes, with the unexplained tax rate variance being the primary item warranting further inquiry.

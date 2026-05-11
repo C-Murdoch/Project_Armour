@@ -1,0 +1,39 @@
+Structured Summary of AMD Q1 2026 Earnings Call Transcript (Grounded only in the text provided – 445 words)
+
+1. Reported Financial Figures (exact amounts and percentages)
+• Revenue: $10.253 billion, up 38 % YoY (Q1 2025: $7.438 billion).  
+• GAAP gross profit: $5.416 billion; GAAP gross margin 53 % (up 3 ppts YoY).  
+• Non-GAAP gross profit: $5.685 billion; Non-GAAP gross margin 55 % (up 1 ppt YoY).  
+• GAAP operating income: $1.476 billion; GAAP operating margin 14 % (up 3 ppts YoY).  
+• Non-GAAP operating income: $2.540 billion; Non-GAAP operating margin 25 % (up 1 ppt YoY).  
+• GAAP diluted EPS: $0.84 (Q1 2025: $0.44) – up 91 %.  
+• Non-GAAP diluted EPS: $1.37 (Q1 2025: $0.96) – up 43 %.  
+• Record cash, cash equivalents and short-term investments: $12.347 billion (up 17 % QoQ).  
+• Cash from operating activities of continuing operations: $2.955 billion; free cash flow: $2.566 billion.  
+Segment detail (net revenue / operating income / margin):
+  – Data Center: $5.775 billion / $1.599 billion / 28 %.  
+  – Client & Gaming: $3.605 billion / $0.575 billion / 16 %.  
+  – Embedded: $0.873 billion / $0.338 billion / 39 %.  
+• Share count: 1.650 billion diluted shares in Q1 2026.
+
+2. Management-stated Drivers & Commentary
+• Company-wide top-line growth was “driven primarily by strong growth in our Data Center and Client and Gaming segments and a return to growth in the Embedded segment.”  
+• Gross-margin expansion was attributed to “a favorable product mix, including a higher Data Center revenue contribution.”  
+• Data Center strength was “driven by strong demand for AMD EPYC processors and AMD Instinct GPUs.”  
+• Operating income increased as “higher revenue [was] partially offset by higher operating expenses.”  
+• Segment-level comments:  
+  – Data Center: demand supported by hyperscale wins; Meta plans “up to six gigawatts of AMD Instinct GPUs,” with an initial 1 GW custom MI450-based deployment; cloud partners (AWS, Google Cloud, Microsoft Azure, Tencent) announced new 5th Gen EPYC instances; Samsung collaboration on HBM4 for MI455X GPUs.  
+  – Client & Gaming: growth “driven by strong sales of the latest AMD Ryzen processors and continued share gains”; launches included Ryzen AI PRO 400 series, Ryzen 9950X3D2 Dual Edition, FSR 4.1 and Ray Regeneration 1.1.  
+  – Embedded: “Demand strengthened across several end markets”; product introductions included Kintex UltraScale+ Gen 2 FPGAs and Ryzen AI Embedded P100 series; Cisco selected Ryzen Embedded V3000 for new switches/routers.  
+
+3. Forward Guidance (as stated – Non-GAAP)
+For Q2 2026 AMD projects:  
+• Revenue of approximately $11.2 billion ± $300 million.  
+• Gross margin ~56 %.  
+• Operating expenses ~ $3.3 billion.  
+• Interest expense/other income (expense), net: $60 million.  
+• Effective tax rate: 13 % of pre-tax income.  
+• Diluted share count: ~1.66 billion shares.
+
+4. Analyst Q&A Themes
+The transcript provided contains no analyst questions or management responses. Therefore, no Q&A themes were disclosed.

@@ -1,0 +1,322 @@
+{
+  "AAPL": [
+    {
+      "ticker": "AAPL",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000011/aapl-20260430.htm",
+      "accession": "0000320193-26-000011"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "2026-04-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm",
+      "accession": "0001140361-26-015711"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "2026-02-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126006577/ef20060722_8k.htm",
+      "accession": "0001140361-26-006577"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "2026-01-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000005/aapl-20260129.htm",
+      "accession": "0000320193-26-000005"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "2026-01-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126000199/ef20060722_8k.htm",
+      "accession": "0001140361-26-000199"
+    }
+  ],
+  "NVDA": [
+    {
+      "ticker": "NVDA",
+      "date": "2026-04-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000026/nvda-20260424.htm",
+      "accession": "0001045810-26-000026"
+    },
+    {
+      "ticker": "NVDA",
+      "date": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000024/nvda-20260302.htm",
+      "accession": "0001045810-26-000024"
+    },
+    {
+      "ticker": "NVDA",
+      "date": "2026-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/nvda-20260225.htm",
+      "accession": "0001045810-26-000019"
+    },
+    {
+      "ticker": "NVDA",
+      "date": "2026-01-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000003/nvda-20260120.htm",
+      "accession": "0001045810-26-000003"
+    },
+    {
+      "ticker": "NVDA",
+      "date": "2025-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000228/nvda-20251119.htm",
+      "accession": "0001045810-25-000228"
+    }
+  ],
+  "MSFT": [
+    {
+      "ticker": "MSFT",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191457/msft-20260429.htm",
+      "accession": "0001193125-26-191457"
+    },
+    {
+      "ticker": "MSFT",
+      "date": "2026-01-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/msft-20260128.htm",
+      "accession": "0001193125-26-027198"
+    },
+    {
+      "ticker": "MSFT",
+      "date": "2025-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525311196/d34077d8k.htm",
+      "accession": "0001193125-25-311196"
+    },
+    {
+      "ticker": "MSFT",
+      "date": "2025-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256310/msft-20251028.htm",
+      "accession": "0001193125-25-256310"
+    },
+    {
+      "ticker": "MSFT",
+      "date": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525225125/d863209d8k.htm",
+      "accession": "0001193125-25-225125"
+    }
+  ],
+  "AMZN": [
+    {
+      "ticker": "AMZN",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260429.htm",
+      "accession": "0001018724-26-000012"
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-04-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926042880/tm2611746d1_8k.htm",
+      "accession": "0001104659-26-042880"
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-04-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041034/tm263815d2_8k.htm",
+      "accession": "0001104659-26-041034"
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-03-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926028556/tm266670d9_8k.htm",
+      "accession": "0001104659-26-028556"
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-03-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926027729/tm266670d8_8k.htm",
+      "accession": "0001104659-26-027729"
+    }
+  ],
+  "TSLA": [
+    {
+      "ticker": "TSLA",
+      "date": "2026-04-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026026551/tsla-20260422.htm",
+      "accession": "0001628280-26-026551"
+    },
+    {
+      "ticker": "TSLA",
+      "date": "2026-04-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026022956/tsla-20260402.htm",
+      "accession": "0001628280-26-022956"
+    },
+    {
+      "ticker": "TSLA",
+      "date": "2026-01-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/tsla-20260128.htm",
+      "accession": "0001628280-26-003837"
+    },
+    {
+      "ticker": "TSLA",
+      "date": "2026-01-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026000016/tsla-20260102.htm",
+      "accession": "0001628280-26-000016"
+    },
+    {
+      "ticker": "TSLA",
+      "date": "2025-11-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925108507/tm2530590d1_8k.htm",
+      "accession": "0001104659-25-108507"
+    }
+  ],
+  "JPM": [
+    {
+      "ticker": "JPM",
+      "date": "2026-04-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000119/jpm-20260421.htm",
+      "accession": "0000019617-26-000119"
+    },
+    {
+      "ticker": "JPM",
+      "date": "2026-04-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000119312526173739/d235028d8k.htm",
+      "accession": "0001193125-26-173739"
+    },
+    {
+      "ticker": "JPM",
+      "date": "2026-04-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026025013/jpm-20260414.htm",
+      "accession": "0001628280-26-025013"
+    },
+    {
+      "ticker": "JPM",
+      "date": "2026-04-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026024990/jpm-20260414.htm",
+      "accession": "0001628280-26-024990"
+    },
+    {
+      "ticker": "JPM",
+      "date": "2026-02-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026010693/jpm-20260223.htm",
+      "accession": "0001628280-26-010693"
+    }
+  ],
+  "GS": [
+    {
+      "ticker": "GS",
+      "date": "2026-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526199988/gs-20260429.htm",
+      "accession": "0001193125-26-199988"
+    },
+    {
+      "ticker": "GS",
+      "date": "2026-04-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526164058/d122102d8k.htm",
+      "accession": "0001193125-26-164058"
+    },
+    {
+      "ticker": "GS",
+      "date": "2026-04-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000096/gs-20260413.htm",
+      "accession": "0000886982-26-000096"
+    },
+    {
+      "ticker": "GS",
+      "date": "2026-03-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526105328/gs-20260309.htm",
+      "accession": "0001193125-26-105328"
+    },
+    {
+      "ticker": "GS",
+      "date": "2026-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526094047/d926033d8k.htm",
+      "accession": "0001193125-26-094047"
+    }
+  ],
+  "META": [
+    {
+      "ticker": "META",
+      "date": "2026-05-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526204128/d134616d8k.htm",
+      "accession": "0001193125-26-204128"
+    },
+    {
+      "ticker": "META",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028364/meta-20260429.htm",
+      "accession": "0001628280-26-028364"
+    },
+    {
+      "ticker": "META",
+      "date": "2026-04-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025108/meta-20260408.htm",
+      "accession": "0001628280-26-025108"
+    },
+    {
+      "ticker": "META",
+      "date": "2026-01-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003832/meta-20260128.htm",
+      "accession": "0001628280-26-003832"
+    },
+    {
+      "ticker": "META",
+      "date": "2026-01-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026002429/meta-20260112.htm",
+      "accession": "0001628280-26-002429"
+    }
+  ],
+  "GOOGL": [
+    {
+      "ticker": "GOOGL",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000043/goog-20260429.htm",
+      "accession": "0001652044-26-000043"
+    },
+    {
+      "ticker": "GOOGL",
+      "date": "2026-04-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000034/goog-20260407.htm",
+      "accession": "0001652044-26-000034"
+    },
+    {
+      "ticker": "GOOGL",
+      "date": "2026-04-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000031/goog-20260330.htm",
+      "accession": "0001652044-26-000031"
+    },
+    {
+      "ticker": "GOOGL",
+      "date": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000026/goog-20260304.htm",
+      "accession": "0001652044-26-000026"
+    },
+    {
+      "ticker": "GOOGL",
+      "date": "2026-02-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526051423/d946885d8k.htm",
+      "accession": "0001193125-26-051423"
+    }
+  ],
+  "JNJ": [
+    {
+      "ticker": "JNJ",
+      "date": "2026-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000089/jnj-20260423.htm",
+      "accession": "0000200406-26-000089"
+    },
+    {
+      "ticker": "JNJ",
+      "date": "2026-04-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000076/jnj-20260414.htm",
+      "accession": "0000200406-26-000076"
+    },
+    {
+      "ticker": "JNJ",
+      "date": "2026-01-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000002/jnj-20260121.htm",
+      "accession": "0000200406-26-000002"
+    },
+    {
+      "ticker": "JNJ",
+      "date": "2025-10-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000201/jnj-20251014.htm",
+      "accession": "0000200406-25-000201"
+    },
+    {
+      "ticker": "JNJ",
+      "date": "2025-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000190/jnj-20250908.htm",
+      "accession": "0000200406-25-000190"
+    }
+  ]
+}

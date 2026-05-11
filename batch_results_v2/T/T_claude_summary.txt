@@ -1,0 +1,49 @@
+## Structured Summary: AT&T Inc. Form 8-K Filing — April 22, 2026
+
+---
+
+### Important Notice
+
+**This document is a Form 8-K SEC filing, not an earnings call transcript.** It contains no earnings call dialogue, management commentary, analyst questions, or spoken guidance. The filing solely announces the availability of Q1 2026 results and references attached exhibits. A structured earnings call summary cannot be produced from this document without inferring or adding outside context, which would violate the stated analytical constraints.
+
+---
+
+### What the Document Does Explicitly State
+
+**(1) Financial Figures Reported**
+- No specific financial figures are contained within this filing. The document references that Q1 2026 results were announced on **April 22, 2026**, for the **quarter ended March 31, 2026**, with detailed financials attached as:
+  - Exhibit 99.1: Press release with financial results
+  - Exhibit 99.2: Selected financial statements and operating data
+  - Exhibit 99.3: Non-GAAP reconciliation discussion
+
+**(2) Management Commentary / Stated Drivers**
+- None provided in this document. No management statements, operational commentary, or business drivers are included.
+
+**(3) Forward Guidance**
+- None stated in this filing.
+
+**(4) Analyst Q&A Themes**
+- None present. This is a regulatory filing, not a transcript.
+
+---
+
+### Document Metadata (Explicitly Stated)
+
+| Field | Detail |
+|---|---|
+| Registrant | AT&T Inc. |
+| CIK | 0000732717 |
+| Filing Type | Form 8-K |
+| Report Date | April 22, 2026 |
+| Period Covered | Q1 ended March 31, 2026 |
+| Signatory | Sabrina Sanders, SVP – Chief Accounting Officer and Controller |
+| Incorporation | Delaware |
+| Commission File | 001-08610 |
+| IRS EIN | 43-1301883 |
+| Principal Office | 208 S. Akard St., Dallas, Texas 75202 |
+
+---
+
+### Recommendation
+
+To produce the requested structured earnings summary, the actual content of **Exhibit 99.1** (press release) and any accompanying earnings call transcript would be required. This filing serves only as the SEC notification wrapper for those materials.

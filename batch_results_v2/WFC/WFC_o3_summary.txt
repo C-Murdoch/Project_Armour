@@ -1,0 +1,42 @@
+Structured Earnings-Call Supplement Summary (Grounded only in the provided transcript)
+
+1. Reported 1Q26 financial figures  
+• Total revenue: $21.446 billion.  
+• Net interest income: $12.096 billion; noninterest income: $9.350 billion.  
+• Non-interest expense: $14.330 billion.  
+• Pre-tax, pre-provision profit (PTPP): $7.116 billion.  
+• Provision for credit losses: $1.135 billion.  
+• Wells Fargo net income: $5.253 billion; net income applicable to common stock: $5.000 billion.  
+• Diluted EPS: $1.60.  
+• Return on average assets: 0.98 %; return on average equity: 12.2 %; return on average tangible common equity: 14.5 %.  
+• Net interest margin (tax-equivalent): 2.47 %.  
+• Average loans: $996.025 billion; period-end loans: $1.016 787 trillion.  
+• Average deposits: $1.415 034 trillion; period-end deposits: $1.454 939 trillion.  
+• CET1 ratio – Standardized: 10.3 %; CET1 – Advanced: 12.0 %.  
+• Tier 1 leverage ratio: 7.0 %.  
+• Allowance for credit losses for loans: $14.374 billion (1.41 % of loans).  
+• Net loan charge-offs: $1.100 billion, equal to 0.45 % of average loans (annualised).  
+• Non-performing assets: $8.768 billion (0.86 % of loans).  
+Segment results (1Q26)  
+– Consumer Banking & Lending: revenue $9.998 b; net interest income $7.551 b; noninterest income $2.447 b; expense $6.589 b; net income $1.941 b; allocated capital $33.0 b.  
+– Commercial Banking: revenue $3.120 b; net interest income $1.988 b; noninterest income $1.132 b; expense $1.608 b; net income $1.017 b; allocated capital $26.0 b.  
+– Corporate & Investment Banking: revenue $5.278 b; net interest income $2.184 b; noninterest income $3.094 b; expense $2.692 b; net income $1.809 b; allocated capital $46.5 b.  
+– Wealth & Investment Management: revenue $3.875 b; noninterest income $2.970 b; expense $3.262 b; return on allocated capital 28.4 %; allocated capital $6.5 b.  
+– Corporate segment revenue: –$0.232 b; net loss not explicitly quantified in WIM table but Corporate net loss: shown as “$” (blank) in combined table.
+
+2. Management-stated drivers and commentary explicitly in the supplement  
+• PTPP is highlighted as “a useful financial measure because it enables investors and others to assess the Company’s ability to generate capital to cover credit losses through a credit cycle.”  
+• April 2025 acquisition of the remaining interest in the merchant-services joint venture shifted related revenue into “card fees”; historical periods were restated accordingly.  
+• 3Q25 transfer of “approximately $8 billion of loans and approximately $6 billion of deposits” from Commercial Banking to Consumer, Small and Business Banking is noted.  
+• 1Q26 move of advisory-branch clients from Wealth & Investment Management to Consumer Banking required restatement of prior periods.  
+• 1Q26 update of “assumptions and methodologies used to allocate capital” changed segment capital allocations.  
+• 1Q26 reclassification of prime-brokerage margin loans from “asset managers and funds” to “Other” within the commercial & industrial portfolio is stated.  
+• Management identifies “net interest income excluding Markets” as a non-GAAP metric to remove volatility from Markets activities; for 1Q26 this measure is $11.615 billion.
+
+3. Forward guidance  
+The transcript contains no forward-looking revenue, expense, credit cost or capital guidance. No quantitative or qualitative outlook statements are provided.
+
+4. Analyst Q&A themes  
+No analyst questions or management answers appear in the document; therefore no Q&A themes are available.
+
+(Word count ≈ 446)

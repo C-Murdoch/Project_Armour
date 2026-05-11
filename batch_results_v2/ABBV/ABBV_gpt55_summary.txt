@@ -1,0 +1,27 @@
+**Scope note:** The provided text is not an earnings call transcript and does not include Exhibit 99.1 or any analyst Q&A. It is a Form 8-K notice stating that AbbVie issued a press release announcing first-quarter results. The summary below is limited strictly to what is explicitly stated.
+
+### 1) Exact financial figures reported, with periods
+
+- AbbVie Inc. reported that it issued a press release on **April 29, 2026** announcing financial results for the **first quarter ended March 31, 2026**.
+- No revenue, net income, EPS, adjusted EPS, operating margin, cash flow, segment sales, product sales, or balance sheet figures are included in the provided text.
+- Securities registered pursuant to Section 12(b) are listed as:
+  - **Common Stock, $0.01 par value**, trading symbol **ABBV**, listed on the **New York Stock Exchange** and **NYSE Texas**.
+  - **0.750% Senior Notes due 2027**, trading symbol **ABBV27**, listed on the **New York Stock Exchange**.
+  - **2.125% Senior Notes due 2028**, trading symbol **ABBV28**, listed on the **New York Stock Exchange**.
+  - **2.625% Senior Notes due 2028**, trading symbol **ABBV28B**, listed on the **New York Stock Exchange**.
+  - **2.125% Senior Notes due 2029**, trading symbol **ABBV29**, listed on the **New York Stock Exchange**.
+  - **1.250% Senior Notes due 2031**, trading symbol **ABBV31**, listed on the **New York Stock Exchange**.
+
+### 2) Management’s stated drivers and commentary
+
+The filing states only that AbbVie issued a press release announcing financial results for the **first quarter ended March 31, 2026**, and that the press release is furnished as **Exhibit 99.1** and incorporated by reference. The actual press release text is not included in the provided material. No management commentary is provided regarding performance drivers, product trends, market dynamics, expenses, margins, pipeline progress, capital allocation, or other operating factors.
+
+The filing is signed on behalf of AbbVie Inc. by **Scott T. Reents**, identified as **Executive Vice President, Chief Financial Officer**, dated **April 29, 2026**.
+
+### 3) Forward guidance as stated
+
+No forward guidance is stated in the provided text. The filing does not include revenue guidance, EPS guidance, margin expectations, cash flow outlook, tax rate assumptions, product outlook, or other forward-looking financial targets.
+
+### 4) Key analyst Q&A themes
+
+No analyst Q&A is included in the provided text. There are no analyst questions, management answers, or discussion themes regarding financial performance, guidance, strategy, products, litigation, regulation, or capital allocation.

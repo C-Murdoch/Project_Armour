@@ -1,0 +1,44 @@
+## Financial Analysis: Costco Q2 FY2026 Supplemental
+
+---
+
+### (1) Business Momentum
+
+The transcript reflects strong and broad-based business momentum. Net sales of $68.2B grew 9.1% year-over-year, with comparable sales of +7.4% (+6.7% adjusted for gas/FX). Critically, comparable traffic grew +3.1% globally, indicating genuine volume expansion rather than purely price-driven growth — a meaningful distinction for a membership-based retailer.
+
+International segments are outperforming domestic operations: Canada posted +10.1% comp sales and Other International +13.0%, versus the U.S. at +5.9%. **Interpretation:** This suggests international markets may be in an earlier, higher-growth phase of the Costco model's penetration curve.
+
+Digital performance is particularly striking — digitally-enabled comparable sales grew +22.6%, with app visits up 63% and ecommerce site traffic up 32%. Membership metrics reinforce the momentum: paid memberships grew 4.8% to 82.1MM, renewal rates remain exceptionally high at 89.7% worldwide (92.1% U.S./Canada), and membership income grew 13.6%. Executive membership penetration reached 75.8% of sales, indicating deepening member engagement and a structurally higher-revenue customer base.
+
+---
+
+### (2) Guidance Precision and Credibility
+
+The transcript is a supplemental data exhibit rather than a formal earnings call with explicit forward guidance. Warehouse expansion targets are provided: from 914 to an estimated 942 locations by FY2026 end, with 18 remaining openings estimated for the rest of the fiscal year. This is specific and trackable, lending it reasonable credibility.
+
+No EPS or revenue guidance ranges are stated. **Interpretation:** The absence of formal financial guidance limits the ability to assess management's forward-looking precision. The warehouse pipeline (broken down by region and quarter) is the most concrete forward-looking commitment in the document and appears operationally grounded given the two warehouses already opened in Q2.
+
+---
+
+### (3) Key Risks and Uncertainties
+
+The Safe Harbor section explicitly identifies several material risks:
+
+- **Macroeconomic and FX exposure:** Exchange rate volatility is already evident in the gap between reported and adjusted metrics (e.g., membership income growth of 13.6% vs. 12.2% ex-FX).
+- **Geopolitical conditions, including tariffs:** Explicitly named, which is particularly relevant given Costco's significant international sourcing and its international segment growth.
+- **Consumer spending patterns and debt levels:** A risk to traffic and ticket growth if economic conditions deteriorate.
+- **Rising employee costs** (wages, healthcare) and **energy/commodity costs** are cited as ongoing pressures.
+- **Legal/liability exposure:** The transcript notes a non-recurring legal settlement received in Q2 (a gross margin benefit) and an increase in general liability reserves for prior-year unsettled claims — **interpretation:** this implies some ongoing litigation exposure that could create earnings variability.
+- **SG&A "Other" category** showed a -6bps impact ex-gas from increased general liability reserves, signaling a real, quantified near-term cost pressure.
+
+---
+
+### (4) Consistency Between Results and Management Narrative
+
+The reported results are largely consistent with the implicit narrative of a healthy, growing membership business. The combination of traffic growth (+3.1%), ticket growth (+4.2%), strong renewal rates (92.1% U.S./Canada), and double-digit digital growth all corroborate a story of member loyalty and expanding engagement.
+
+Margin improvement is modest but real: gross margin expanded 17bps (11bps ex-gas) and SG&A improved 13bps (8bps ex-gas), driving EPS growth of +13.9% — ahead of the 9.1% revenue growth rate, indicating operating leverage. The "New Member Values" slide highlighting Kirkland Signature price reductions is consistent with Costco's value-proposition narrative, though it represents a deliberate margin trade-off that management appears to be absorbing successfully given the overall gross margin expansion.
+
+One minor tension: the legal settlement boosted "Other" gross margin by +5bps, making underlying margin improvement slightly less organic than the headline suggests. This is disclosed but warrants noting.
+
+**Overall:** Results and narrative are well-aligned, with appropriate disclosure of non-recurring items.

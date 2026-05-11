@@ -1,0 +1,37 @@
+# Bank of America 1Q26 Analysis
+
+## (1) Business Momentum Implications
+
+The financial trajectory suggests broad-based, accelerating momentum. Revenue grew 7% YoY to $30.3B with all four business segments contributing growth in revenue, net income, and average loans/deposits. Net income rose 17% YoY to $8.6B, and EPS grew 25% (faster than net income, reflecting share repurchases of $7.2B that reduced shares outstanding from 7.56B to 7.13B). Operating leverage of 2.9% and a 170 bps efficiency ratio improvement (to 61%) indicate revenue is outpacing expense growth.
+
+The composition of growth signals durability: NII up 9%, sales & trading up 13% (highest in over a decade per management; 16 consecutive quarters of YoY growth), IB fees up 21%, asset management fees up 15%. Average loans grew 9% YoY with broad participation (commercial up 12%, GWIM loans up 13%, Global Markets up 26%). Consumer spend data (total payments up 6%, transactions up 4%) supports management's "resilient consumer" narrative.
+
+*Interpretation:* The reacceleration in NII (yield 2.07% vs. 1.99% in 1Q25) and fixed-rate asset repricing tailwinds suggest momentum could persist, though the QoQ NII was "relatively flat," hinting at moderating sequential gains.
+
+## (2) Guidance Precision and Credibility
+
+Forward-looking guidance is sparse and qualitative rather than quantitative. The most precise forward statement is the asset sensitivity disclosure: a 100 bps parallel rate shock below the forward curve would reduce NII by ~$2.0B over 12 months — a credible, model-based figure with stated assumptions (behavioral deposits, March 31, 2026 forward curve).
+
+BofA Global Research estimates (US GDP 2.4% in 2026E, CPI 3.1%) are presented as research views, not corporate guidance. Management does not provide explicit revenue, EPS, or expense targets in this deck. Credibility is supported by track record (29 consecutive quarters of net new checking accounts; 16 consecutive quarters of S&T revenue growth), but the absence of numeric forward targets limits assessment precision.
+
+## (3) Key Risks and Uncertainties
+
+**Explicit risks** (forward-looking statements section): interest rate fluctuations, tariffs/trade tensions, geopolitical instability, banking sector stress, private credit market deterioration, credit losses exceeding expectations, cybersecurity, AI implementation risks.
+
+**Data-implied risks:**
+- **Capital trend:** CET1 declined to 11.2% from 11.4% (4Q25) and 11.8% (1Q25); SLR fell to 5.5% from 5.7%. The $7.2B buyback exceeded the modest CET1 decline but the trajectory bears watching.
+- **Credit normalization:** Consumer NCOs rose QoQ ($1.06B vs. $992MM); credit card charge-off rate at 3.64% (down YoY but seasonally elevated). Commercial NCOs rose to $350MM from $295MM in 4Q25.
+- **Deposit cost pressure easing but mix shifting:** Total rate paid declined to 1.47% from 1.79% YoY, beneficial for NIM, but sustainability depends on rate path.
+- **NPL composition:** Consumer NPLs rose due to California wildfire-related mortgage relief — a non-credit-driven increase but adds uncertainty.
+- **Concentration:** Global Markets funded loans of $206B include ~$55B secured by corporate credit (CLOs, BSLs, private credit) — disclosed in detail, suggesting heightened investor scrutiny.
+
+## (4) Consistency of Results with Narrative
+
+Results are largely consistent with management's stated narrative of "Responsible Growth" and resilient diversified earnings:
+
+- **Consistent:** Every segment grew revenue and net income; ROTCE expanded 203 bps to 16.0%; the historical comparison (slide 21) showing reduced risk profile vs. 4Q09 is supported by data (NCO rate 0.48% vs. 4.54%; tangible common equity nearly doubled).
+- **Consistent:** "Highest sales and trading revenue in over a decade" claim aligns with $6.4B figure (excl. DVA) vs. prior periods shown.
+- **Minor tension:** Management emphasizes expense discipline, yet noninterest expense rose 4% YoY and 6% QoQ. They attribute this to "investments in people and technology" and seasonal payroll — consistent but worth monitoring against the operating leverage narrative.
+- **Consistent:** Global Markets efficiency ratio improved sharply to 61% from 74% in 4Q25, supporting the segment investment thesis.
+
+Overall, reported metrics reinforce rather than contradict management's positive framing, with no material disconnects identified in the disclosed data.

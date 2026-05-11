@@ -1,0 +1,50 @@
+# JPMorgan Chase & Co. — 1Q26 Earnings Release Financial Supplement Summary
+
+**Note:** The provided document is the Earnings Release Financial Supplement, not an earnings call transcript. There is no management commentary, forward guidance, or analyst Q&A in the source. Below is a structured summary of the figures and disclosures explicitly contained in the supplement.
+
+## 1. Reported Financial Figures (1Q26)
+
+**Consolidated Income Statement (1Q26 vs. 1Q25):**
+- Total net revenue (reported): $49,836M vs. $45,310M (+10%); Managed: $50,536M
+- Net interest income: $25,366M vs. $23,273M (+9%)
+- Noninterest revenue: $24,470M vs. $22,037M (+11%)
+- Total noninterest expense: $26,850M vs. $23,597M (+14%)
+- Provision for credit losses: $2,507M vs. $3,305M (-24%); 4Q25 included $2.2B related to the Apple Card transaction
+- Net income: $16,494M vs. $14,643M (+13%)
+- Diluted EPS: $5.94 vs. $5.07 (+17%)
+- ROE: 19%; ROTCE: 23%; Overhead ratio (reported): 54%
+
+**Balance Sheet (period-end 3/31/26):**
+- Total assets: $4,900,475M (+12% YoY)
+- Total loans: $1,503,520M (+11% YoY)
+- Total deposits: $2,675,520M (+7% YoY)
+- Common stockholders' equity: $343,993M; Book value/share: $128.38; TBVPS: $108.87
+
+**Capital (estimated, 3/31/26):**
+- CET1 ratio (Standardized): 14.3% (vs. 14.6% 4Q25)
+- Tier 1 leverage: 6.6%; SLR: 5.6%
+- Standardized RWA: $2,041,683M
+
+**Segment Net Income (1Q26):**
+- CCB: $4,976M (+12% YoY); ROE 32%
+- CIB: $9,044M (+30% YoY); ROE 21%
+- AWM: $1,775M (+12% YoY); ROE 44%
+- Corporate: $699M
+
+**Selected Business Metrics:**
+- Investment banking fees: $2,883M (+28% YoY); Advisory $1,266M (+82%)
+- Fixed Income Markets: $7,078M (+21%); Equity Markets: $4,481M (+17%)
+- AWM AUM: $4,789B (+16% YoY); Client assets: $7,103B (+18%)
+- Card Services net charge-off rate: 3.47%
+- Total net charge-offs: $2,316M
+
+## 2. Management Drivers/Commentary
+Not applicable — the supplement contains only tabular financial data and footnotes; no management narrative is included.
+
+## 3. Forward Guidance
+No forward guidance is stated in the supplement. The only forward-looking disclosure: on January 7, 2026, JPMorganChase announced Chase will become the new issuer of Apple Card; the forward purchase commitment was entered December 30, 2025, with expected closing approximately 24 months thereafter. RWA impact updated to ~$30B (from ~$110B at 12/31/25).
+
+## 4. Analyst Q&A
+Not applicable — no Q&A is included in this document.
+
+**Other disclosures:** In 1Q26, Risk functions previously aligned with LOBs were centralized into Corporate (prior periods revised). Share repurchase program of up to $50B authorized effective July 1, 2025; 27.5M shares repurchased in 1Q26 at avg. $302.75 ($8,328M aggregate). Quarterly dividend: $1.50/share.

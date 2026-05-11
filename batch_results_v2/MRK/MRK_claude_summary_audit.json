@@ -1,0 +1,1394 @@
+{
+  "source_facts": {
+    "sentences": [
+      "& CO., INC., RAHWAY, N.J., USA",
+      "CONSOLIDATED",
+      "STATEMENT OF OPERATIONS - GAAP",
+      "IN MILLIONS, EXCEPT PER SHARE FIGURES)",
+      "(UNAUDITED)",
+      "Costs, Expenses and Other",
+      "Cost of sales",
+      "Selling, general and administrative",
+      "Research and development",
+      "Restructuring costs",
+      "Other (income) expense, net",
+      "(Loss) Income Before Taxes",
+      "Income Tax Provision",
+      "Net (Loss) Income",
+      "Less: Net (Loss) Income Attributable to Noncontrolling Interests",
+      "Net (Loss) Income Attributable to Merck & Co., Inc., Rahway, N.J., USA",
+      "(Loss) Earnings per Common Share Assuming Dilution",
+      "Average Shares Outstanding Assuming Dilution",
+      "100% or greater",
+      "of quarterly amounts may not equal year-to-date amounts due to rounding.",
+      "Because the Company recorded a net loss in the first quarter of 2026, no potential dilutive common shares were used in the computation of loss per common share assuming dilution as the effect would have been anti-dilutive.",
+      "MERCK & CO.,",
+      "INC., RAHWAY, N.J., USA",
+      "FIRST QUARTER",
+      "2025 GAAP TO NON-GAAP RECONCILIATION",
+      "(AMOUNTS IN MILLIONS,",
+      "EXCEPT PER SHARE FIGURES)",
+      "(UNAUDITED)",
+      "Acquisition-and",
+      "Divestiture-Related",
+      "Restructuring",
+      "Investments",
+      "First Quarter",
+      "Cost of sales",
+      "general and administrative",
+      "and development",
+      "Restructuring",
+      "Other (income)",
+      "expense, net",
+      "Before Taxes",
+      "Tax Provision (Benefit)",
+      "Attributable to Merck & Co., Inc., Rahway, N.J., USA",
+      "per Common Share Assuming Dilution",
+      "Only the line items that are affected",
+      "by non-GAAP adjustments are shown.",
+      "The Company is providing certain non-GAAP",
+      "information that excludes certain items because of the nature of these items and the impact they have on the analysis of underlying business",
+      "performance and trends.",
+      "Management believes that providing non-GAAP information enhances investors' understanding of the Company's",
+      "results because management uses non-GAAP measures to assess performance.",
+      "Management uses non-GAAP measures internally for planning and",
+      "forecasting purposes and to measure the performance of the Company along with other metrics.",
+      "In addition, annual employee compensation,",
+      "including senior management's compensation, is derived in part using a non-GAAP pretax income metric.",
+      "The non-GAAP information",
+      "presented should be considered in addition to, but not as a substitute for or superior to, information prepared in accordance with GAAP.",
+      "Amounts included in cost",
+      "of sales primarily reflect expenses for the amortization of intangible assets.",
+      "Amounts included in selling, general and administrative",
+      "expenses reflect integration, transaction and certain other costs related to acquisitions and divestitures.",
+      "Amounts included in research",
+      "and development expenses reflect the amortization of intangible assets.",
+      "Amounts primarily include",
+      "employee separation costs, accelerated depreciation and asset impairments associated with facilities to be closed or divested related",
+      "to activities under the Company's formal restructuring programs.",
+      "Represents the estimated",
+      "tax impacts on the reconciling items based on applying the statutory rate of the originating territory of the non-GAAP adjustments.",
+      "MERCK & CO., INC.,",
+      "RAHWAY, N.J., USA",
+      "FRANCHISE / KEY PRODUCT",
+      "FIRST QUARTER 2026",
+      "(AMOUNTS IN MILLIONS)",
+      "(UNAUDITED)",
+      "International",
+      "TOTAL SALES",
+      "PHARMACEUTICAL",
+      "Keytruda Qlex",
+      "Alliance Revenue - Lynparza",
+      "Alliance Revenue - Lenvima",
+      "Alliance Revenue - Reblozyl",
+      "Gardasil/Gardasil 9",
+      "ProQuad/M-M-R II/Varivax",
+      "Vaxneuvance",
+      "Cardiometabolic & Respiratory",
+      "Alliance Revenue - Adempas/Verquvo",
+      "Infectious Diseases",
+      "Isentress/Isentress HD",
+      "Other Pharmaceutical",
+      "ANIMAL HEALTH",
+      "Companion Animal",
+      "Other Revenues",
+      "200% or greater",
+      "Sum of U.S. plus international may not equal global due to rounding.",
+      "Only select products are shown.",
+      "Alliance Revenue represents the Company's share of profits, which are product sales net of cost of sales and commercialization costs.",
+      "Alliance Revenue represents royalties.",
+      "Total Vaccines sales were $2,314 million and $2,607 million on a global basis in the first quarter of 2026 and 2025, respectively.",
+      "Alliance Revenue represents the Company's share of profits from sales in Bayer's marketing territories, which are product sales net of",
+      "cost of sales and commercialization costs.",
+      "Net product sales in the Company's marketing territories.",
+      "Includes Pharmaceutical products not individually shown above.",
+      "Also reflects total alliance revenue for Koselugo of $161 million and",
+      "$44 million on a global basis in the first quarter of 2026 and 2025, respectively.",
+      "Other Revenues are comprised primarily of revenues from third-party manufacturing arrangements and miscellaneous corporate revenues,",
+      "including revenue-hedging activities.",
+      "Other Revenues related to the receipt of milestone payments for out-licensed products",
+      "were $132 million and $95 million in the first quarter of 2026 and 2025, respectively.",
+      "MERCK & CO., INC., RAHWAY, N.J., USA",
+      "PHARMACEUTICAL GEOGRAPHIC SALES",
+      "(AMOUNTS IN MILLIONS)",
+      "(UNAUDITED)",
+      "TOTAL PHARMACEUTICAL",
+      "United States",
+      "% Pharmaceutical Sales",
+      "% Pharmaceutical Sales",
+      "Latin America",
+      "% Pharmaceutical Sales",
+      "Asia Pacific (other than China and Japan)",
+      "% Pharmaceutical Sales",
+      "% Pharmaceutical Sales",
+      "Eastern Europe/Middle East/Africa",
+      "% Pharmaceutical Sales",
+      "% Pharmaceutical Sales",
+      "% Pharmaceutical Sales",
+      "% Pharmaceutical Sales",
+      "Sum of quarterly amounts may not equal year-to-date amounts due to rounding.",
+      "Europe represents all European Union countries, the European Union accession markets and the United Kingdom.",
+      "Gardasil/Gardasil 9 sales in China were $0 million and $193 million in the first quarter of 2026 and 2025, respectively.",
+      "& CO., INC., RAHWAY, N.J., USA",
+      "(INCOME) EXPENSE, NET - GAAP",
+      "IN MILLIONS)",
+      "(UNAUDITED)",
+      "OTHER (INCOME) EXPENSE, NET",
+      "Interest income",
+      "Interest expense",
+      "Exchange losses",
+      "Income from investments in equity securities,",
+      "Net periodic defined benefit plan (credit) cost other than service cost",
+      "Includes net realized and unrealized gains and losses from investments in equity securities either owned directly or through ownership",
+      "interests in investment funds.",
+      "Unrealized gains and losses from investments that are directly owned are determined at the end of the",
+      "reporting period, while gains and losses from ownership interests in investment funds are accounted for on a one quarter lag."
+    ],
+    "entities": [
+      "Alliance Revenue",
+      "Asia Pacific",
+      "Average Shares Outstanding Assuming Dilution",
+      "Common Share Assuming Dilution",
+      "Companion Animal\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOther Revenues",
+      "Dificid\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLagevrio\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDiabetes\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nJanuvia\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nJanumet\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOther Pharmaceutical",
+      "Eastern Europe",
+      "Equity\n\nSecurities\n\n\n\nAdjustment\n\nSubtotal\n\n\n\nNon",
+      "European Union",
+      "First Quarter\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCost",
+      "Full\n                                            Year",
+      "Full Year",
+      "Includes Pharmaceutical",
+      "Income\n    Before Taxes",
+      "Income\n    Tax Provision",
+      "Income Attributable",
+      "Income Before Taxes",
+      "Income Tax Provision",
+      "Infectious Diseases\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBridion\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrevymis\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nZerbaxa\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDelstrigo\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIsentress",
+      "Keytruda Qlex",
+      "Latin America",
+      "Middle East",
+      "Net Income",
+      "Net Income\n    Attributable",
+      "Noncontrolling Interests",
+      "Oncology\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nKeytruda",
+      "Other\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCost",
+      "Other Revenues",
+      "Pharmaceutical Sales",
+      "Related\n\nCosts",
+      "Respiratory\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWinrevair",
+      "Restructuring\n\nCosts",
+      "Tax\n    Rate",
+      "Tax Rate",
+      "The Company",
+      "Total Vaccines",
+      "United Kingdom",
+      "United States",
+      "Vaxneuvance\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCapvaxive"
+    ],
+    "numbers": [
+      "0 million",
+      "0.03",
+      "0.21",
+      "0.9",
+      "1",
+      "1,064",
+      "1,069",
+      "1,086",
+      "1,272",
+      "1,327",
+      "1,588",
+      "1,598",
+      "1,790",
+      "1,791",
+      "1,816",
+      "1.0",
+      "1.19",
+      "1.72",
+      "1.76",
+      "10,449",
+      "10,733",
+      "100",
+      "105",
+      "107",
+      "109",
+      "11.4",
+      "110",
+      "113",
+      "117",
+      "12,592",
+      "13,638",
+      "13.3",
+      "13.4",
+      "13.9",
+      "132 million",
+      "134",
+      "14,050",
+      "14,349",
+      "14,843",
+      "14.2",
+      "148",
+      "15,529",
+      "15,611",
+      "15,789",
+      "15,806",
+      "16,286",
+      "16,382",
+      "16,400",
+      "161 million",
+      "168",
+      "17,276",
+      "17.1",
+      "17.5",
+      "18",
+      "18,254",
+      "18,263",
+      "18.0",
+      "18.2",
+      "19.0",
+      "19.1",
+      "193 million",
+      "2",
+      "2,314 million",
+      "2,323",
+      "2,384",
+      "2,472",
+      "2,488",
+      "2,498",
+      "2,507",
+      "2,513",
+      "2,529",
+      "2,531",
+      "2,551",
+      "2,552",
+      "2,578",
+      "2,607 million",
+      "2,632",
+      "2,633",
+      "2,649",
+      "2,675",
+      "2,700",
+      "2,725",
+      "2,763",
+      "2,804",
+      "2,839",
+      "2,897",
+      "2,898",
+      "2,962",
+      "2,963",
+      "2.01",
+      "2.1",
+      "2.22",
+      "2.3",
+      "2.32",
+      "2.4",
+      "2.5",
+      "2.7",
+      "2.9",
+      "20.1",
+      "200",
+      "2025",
+      "2026",
+      "21,067",
+      "238",
+      "2b",
+      "3",
+      "3,307",
+      "3,419",
+      "3,420",
+      "3,534",
+      "3,557",
+      "3,614",
+      "3,621",
+      "3,855",
+      "3,886",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.7",
+      "3.8",
+      "3.9",
+      "34,409",
+      "35",
+      "3b",
+      "4",
+      "4,048",
+      "4,195",
+      "4,234",
+      "4,240",
+      "4,243",
+      "4,308",
+      "4,427",
+      "4,428",
+      "4,599",
+      "4,999",
+      "4.0",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "4.7",
+      "4.8",
+      "4.9",
+      "42",
+      "44 million",
+      "5",
+      "5,079",
+      "5,085",
+      "5,551",
+      "5,611",
+      "5,617",
+      "5,711",
+      "5,785",
+      "5,787",
+      "5,837",
+      "5,903",
+      "530",
+      "532",
+      "58,142",
+      "58.1",
+      "58.4",
+      "59.2",
+      "59.3",
+      "6",
+      "6,548",
+      "6,745",
+      "60.8",
+      "645",
+      "647",
+      "65,011",
+      "7",
+      "7,007",
+      "7,122",
+      "7,205",
+      "7,906",
+      "7,927",
+      "7.28",
+      "8",
+      "8,328",
+      "8,512",
+      "8,522",
+      "8,662",
+      "87",
+      "9",
+      "9,164",
+      "9,493",
+      "90",
+      "91",
+      "95 million",
+      "99.2"
+    ],
+    "periods": [
+      "Full\n                                            Year",
+      "Full Year",
+      "QUARTER",
+      "Quarter",
+      "quarter"
+    ],
+    "table_values": {
+      "Exhibit": 99.2,
+      "$": 35.0,
+      "(Loss) Earnings per Common Share Assuming Dilution": 1.0,
+      "Average Shares Outstanding Assuming Dilution": 1.0,
+      "Because the Company recorded a net loss in the first quarter of": 2026.0,
+      "Table": 3000000000.0,
+      "Costs": 2.0,
+      ")": 3.0,
+      "FIRST QUARTER": 2026.0,
+      "TOTAL SALES": 1.0,
+      "Alliance Revenue - Lynparza": 2.0,
+      "Alliance Revenue - Lenvima": 2.0,
+      "Alliance Revenue - Reblozyl": 3.0,
+      "Vaccines": 4.0,
+      "Gardasil/Gardasil": 9.0,
+      "Alliance Revenue - Adempas/Verquvo": 5.0,
+      "Adempas": 6.0,
+      "Other Pharmaceutical": 7.0,
+      "Other Revenues": 8.0,
+      "Total Vaccines sales were $": 2314000000.0,
+      "were $": 132000000.0,
+      "Europe": 1.0,
+      "China": 2.0,
+      "Income from investments in equity securities,": 1.0
+    }
+  },
+  "parsed_output": {
+    "sentences": [
+      "# Merck & Co., Inc. \u2014 Q1 2026 Earnings Call Structured Summary",
+      "## (1) Exact Financial Figures Reported",
+      "Income Statement (GAAP, Q1 2026 vs.",
+      "Total Sales: $16,286M (Q1 2026) vs. $15,529M (Q1 2025)",
+      "Cost of Sales: $4,195M (Q1 2026) vs. $3,419M (Q1 2025)",
+      "SG&A: $2,700M vs. $2,552M",
+      "R&D: $12,592M vs. $3,621M (increase of 100%+)",
+      "Loss Before Taxes: $(3,534M) vs.",
+      "Income Before Taxes of $5,903M",
+      "Net Loss Attributable to Merck: $(4,240M) vs.",
+      "Net Income of $5,079M",
+      "Diluted EPS (GAAP): $(1.72) vs. $2.01",
+      "Tax Rate: -20.1% vs.",
+      "Full Year 2025 Sales: $65,011M; Full Year 2025 Net Income: $18,254M",
+      "Non-GAAP Reconciliation (Q1 2025 reference period shown):",
+      "Non-GAAP Income Before Taxes: $6,548M",
+      "Non-GAAP Net Income Attributable to Merck: $5,611M",
+      "Non-GAAP Diluted EPS: $2.22 vs.",
+      "Non-GAAP Tax Rate: 14.2%",
+      "Key Product Sales (Q1 2026 vs.",
+      "Q1 2025, Global):",
+      "Keytruda: $7,906M vs. $7,205M",
+      "Gardasil/Gardasil 9: $1,069M vs. $1,327M (Gardasil China: $0M vs. $193M)",
+      "Total Vaccines: $2,314M vs. $2,607M",
+      "Animal Health: $1,791M vs. $1,588M; Livestock: $1,064M; International Animal Health: $1,272M vs. $1,086M",
+      "Koselugo Alliance Revenue: $161M vs. $44M",
+      "Milestone payments (Other Revenues): $132M vs. $95M",
+      "Pharmaceutical Geographic Sales (Q1 2026):",
+      "Total Pharmaceutical: $14,349M vs. $13,638M",
+      "U.S.: $8,512M (59.3% of pharma sales) vs. $7,927M",
+      "Europe: $2,725M (19.0%) vs. $2,384M",
+      "## (2) Management's Stated Drivers and Commentary",
+      "The sharp increase in R&D expense to $12,592M in Q1 2026 (vs. $3,621M in Q1 2025) drove the GAAP net loss; this is flagged as a 100%+ change.",
+      "Non-GAAP adjustments primarily reflect acquisition- and divestiture-related costs (notably intangible asset amortization in cost of sales and R&D) and restructuring costs (employee separation, accelerated depreciation, asset impairments).",
+      "Management stated non-GAAP measures are used internally for planning, forecasting, and performance assessment, including senior management compensation tied to non-GAAP pretax income.",
+      "Keytruda remained the primary revenue driver with global sales of $7,906M.",
+      "Gardasil declined, driven entirely by zero sales in China (vs. $193M in Q1 2025).",
+      "Animal Health showed growth, with international livestock as a contributor.",
+      "## (3) Forward Guidance as Stated",
+      "No forward guidance was explicitly stated in the transcript.",
+      "The document contains only historical financial tables and reconciliation notes.",
+      "## (4) Key Analyst Q&A Themes",
+      "No analyst Q&A section was included in the transcript.",
+      "The document consists solely of financial statement exhibits and reconciliation tables.",
+      "Note: This summary is grounded exclusively in the provided transcript.",
+      "No external data or inferences have been incorporated."
+    ],
+    "entities": [
+      "Animal Health",
+      "Earnings Call Structured Summary",
+      "Exact Financial Figures Reported",
+      "Forward Guidance",
+      "Full Year",
+      "Gardasil China",
+      "Income Before Taxes",
+      "Income Statement",
+      "International Animal Health",
+      "Key Analyst",
+      "Key Product Sales",
+      "Koselugo Alliance Revenue",
+      "Loss Before Taxes",
+      "Net Income",
+      "Net Income Attributable",
+      "Net Loss Attributable",
+      "Other Revenues",
+      "Pharmaceutical Geographic Sales",
+      "Stated Drivers",
+      "Tax Rate",
+      "Total Pharmaceutical",
+      "Total Sales",
+      "Total Vaccines"
+    ],
+    "numbers": [
+      "0M",
+      "1",
+      "1,064M",
+      "1,069M",
+      "1,086M",
+      "1,272M",
+      "1,327M",
+      "1,588M",
+      "1,791M",
+      "1.72",
+      "100",
+      "12,592M",
+      "13,638M",
+      "13.9",
+      "132M",
+      "14,349M",
+      "14.2",
+      "15,529M",
+      "16,286M",
+      "161M",
+      "18,254M",
+      "19.0",
+      "193M",
+      "2",
+      "2,314M",
+      "2,384M",
+      "2,552M",
+      "2,607M",
+      "2,700M",
+      "2,725M",
+      "2.01",
+      "2.22",
+      "20.1",
+      "2025",
+      "2026",
+      "3",
+      "3,419M",
+      "3,534M",
+      "3,621M",
+      "4",
+      "4,195M",
+      "4,240M",
+      "44M",
+      "5,079M",
+      "5,611M",
+      "5,903M",
+      "59.3",
+      "6,548M",
+      "65,011M",
+      "7,205M",
+      "7,906M",
+      "7,927M",
+      "8,512M",
+      "9",
+      "95M"
+    ],
+    "periods": [
+      "Full Year",
+      "Q1"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "# Merck & Co., Inc. \u2014 Q1 2026 Earnings Call Structured Summary",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Net (Loss) Income Attributable to Merck & Co., Inc., Rahway, N.J., USA",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Earnings Call Structured Summary"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "## (1) Exact Financial Figures Reported",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Exact Financial Figures Reported"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "Income Statement (GAAP, Q1 2026 vs.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "STATEMENT OF OPERATIONS - GAAP",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Income Statement"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "Total Sales: $16,286M (Q1 2026) vs. $15,529M (Q1 2025)",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Total Vaccines sales were $2,314 million and $2,607 million on a global basis in the first quarter of 2026 and 2025, respectively.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Total Sales",
+        "number_not_in_source:15529000000.0",
+        "number_not_in_source:16286000000.0"
+      ],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "Cost of Sales: $4,195M (Q1 2026) vs. $3,419M (Q1 2025)",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Total Vaccines sales were $2,314 million and $2,607 million on a global basis in the first quarter of 2026 and 2025, respectively.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:3419000000.0",
+        "number_not_in_source:4195000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical claim with partial numeric overlap. Novel numbers not derivable from source."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "SG&A: $2,700M vs. $2,552M",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": "Total Vaccines sales were $2,314 million and $2,607 million on a global basis in the first quarter of 2026 and 2025, respectively.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:2552000000.0",
+        "number_not_in_source:2700000000.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "Numbers not in anchor sentence but derivable from source. Derived: difference 2607000000.0 - 44000000.0 = 2563000000.00"
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "R&D: $12,592M vs. $3,621M (increase of 100%+)",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:12592000000.0",
+        "number_not_in_source:3621000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "Loss Before Taxes: $(3,534M) vs.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "(Loss) Income Before Taxes",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Loss Before Taxes",
+        "number_not_in_source:3534000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "Income Before Taxes of $5,903M",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "(Loss) Income Before Taxes",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:5903000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "Net Loss Attributable to Merck: $(4,240M) vs.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Net (Loss) Income Attributable to Merck & Co., Inc., Rahway, N.J., USA",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Net Loss Attributable",
+        "number_not_in_source:4240000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "Net Income of $5,079M",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Other (income) expense, net",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:5079000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "Diluted EPS (GAAP): $(1.72) vs. $2.01",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "Tax Rate: -20.1% vs.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "tax impacts on the reconciling items based on applying the statutory rate of the originating territory of the non-GAAP adjustments.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "Full Year 2025 Sales: $65,011M; Full Year 2025 Net Income: $18,254M",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:18254000000.0",
+        "number_not_in_source:65011000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "Non-GAAP Reconciliation (Q1 2025 reference period shown):",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "2025 GAAP TO NON-GAAP RECONCILIATION",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "Non-GAAP Income Before Taxes: $6,548M",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "(Loss) Income Before Taxes",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:6548000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "Non-GAAP Net Income Attributable to Merck: $5,611M",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": "Net (Loss) Income Attributable to Merck & Co., Inc., Rahway, N.J., USA",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Net Income Attributable",
+        "number_not_in_source:5611000000.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "Numbers not in anchor sentence but derivable from source. Derived: sum of 2607000000.0 + 3000000000.0 = 5607000000.00"
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "Non-GAAP Diluted EPS: $2.22 vs.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "2025 GAAP TO NON-GAAP RECONCILIATION",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "Non-GAAP Tax Rate: 14.2%",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "tax impacts on the reconciling items based on applying the statutory rate of the originating territory of the non-GAAP adjustments.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "Key Product Sales (Q1 2026 vs.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "FRANCHISE / KEY PRODUCT",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Key Product Sales"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "Q1 2025, Global):",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Total Vaccines sales were $2,314 million and $2,607 million on a global basis in the first quarter of 2026 and 2025, respectively.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "Keytruda: $7,906M vs. $7,205M",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:7205000000.0",
+        "number_not_in_source:7906000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "Gardasil/Gardasil 9: $1,069M vs. $1,327M (Gardasil China: $0M vs. $193M)",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": "Gardasil/Gardasil 9 sales in China were $0 million and $193 million in the first quarter of 2026 and 2025, respectively.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Gardasil China",
+        "number_not_in_source:1069000000.0",
+        "number_not_in_source:1327000000.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "Partial source match + derived number. Derived: midpoint of 132000000.0 and 2000000000.0 = 1066000000.00"
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "Total Vaccines: $2,314M vs. $2,607M",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Total Vaccines sales were $2,314 million and $2,607 million on a global basis in the first quarter of 2026 and 2025, respectively.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "Animal Health: $1,791M vs. $1,588M; Livestock: $1,064M; International Animal Health: $1,272M vs. $1,086M",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Animal Health",
+        "entity_not_in_source:International Animal Health",
+        "number_not_in_source:1064000000.0",
+        "number_not_in_source:1272000000.0",
+        "number_not_in_source:1588000000.0",
+        "number_not_in_source:1086000000.0",
+        "number_not_in_source:1791000000.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "No text anchor but number is arithmetically derivable. Derived: midpoint of 132000000.0 and 2000000000.0 = 1066000000.00"
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "Koselugo Alliance Revenue: $161M vs. $44M",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Also reflects total alliance revenue for Koselugo of $161 million and",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Koselugo Alliance Revenue"
+      ],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C027",
+      "claim_text": "Milestone payments (Other Revenues): $132M vs. $95M",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Other Revenues related to the receipt of milestone payments for out-licensed products",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C028",
+      "claim_text": "Pharmaceutical Geographic Sales (Q1 2026):",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "PHARMACEUTICAL GEOGRAPHIC SALES",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Pharmaceutical Geographic Sales"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C029",
+      "claim_text": "Total Pharmaceutical: $14,349M vs. $13,638M",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "TOTAL PHARMACEUTICAL",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Total Pharmaceutical",
+        "number_not_in_source:13638000000.0",
+        "number_not_in_source:14349000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C030",
+      "claim_text": "U.S.: $8,512M (59.3% of pharma sales) vs. $7,927M",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Sum of U.S. plus international may not equal global due to rounding.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:7927000000.0",
+        "number_not_in_source:8512000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C031",
+      "claim_text": "Europe: $2,725M (19.0%) vs. $2,384M",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:2384000000.0",
+        "number_not_in_source:2725000000.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "No text anchor but number is arithmetically derivable. Derived: sum of 132000000.0 + 2607000000.0 = 2739000000.00"
+    },
+    {
+      "claim_id": "C032",
+      "claim_text": "## (2) Management's Stated Drivers and Commentary",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Management believes that providing non-GAAP information enhances investors' understanding of the Company's",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Stated Drivers"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C033",
+      "claim_text": "The sharp increase in R&D expense to $12,592M in Q1 2026 (vs. $3,621M in Q1 2025) drove the GAAP net loss; this is flagged as a 100%+ change.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Because the Company recorded a net loss in the first quarter of 2026, no potential dilutive common shares were used in the computation of loss per common share assuming dilution as the effect would have been anti-dilutive.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:12592000000.0",
+        "number_not_in_source:3621000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical claim with partial numeric overlap. Novel numbers not derivable from source."
+    },
+    {
+      "claim_id": "C034",
+      "claim_text": "Non-GAAP adjustments primarily reflect acquisition- and divestiture-related costs (notably intangible asset amortization in cost of sales and R&D) and restructuring costs (employee separation, accelerated depreciation, asset impairments).",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "employee separation costs, accelerated depreciation and asset impairments associated with facilities to be closed or divested related",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C035",
+      "claim_text": "Management stated non-GAAP measures are used internally for planning, forecasting, and performance assessment, including senior management compensation tied to non-GAAP pretax income.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Management uses non-GAAP measures internally for planning and",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C036",
+      "claim_text": "Keytruda remained the primary revenue driver with global sales of $7,906M.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Alliance Revenue represents the Company's share of profits, which are product sales net of cost of sales and commercialization costs.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:7906000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C037",
+      "claim_text": "Gardasil declined, driven entirely by zero sales in China (vs. $193M in Q1 2025).",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Gardasil/Gardasil 9 sales in China were $0 million and $193 million in the first quarter of 2026 and 2025, respectively.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C038",
+      "claim_text": "Animal Health showed growth, with international livestock as a contributor.",
+      "claim_type": "entity",
+      "claim_origin": "inference",
+      "source_anchor": "presented should be considered in addition to, but not as a substitute for or superior to, information prepared in accordance with GAAP.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Animal Health"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C039",
+      "claim_text": "## (3) Forward Guidance as Stated",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Forward Guidance"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C040",
+      "claim_text": "No forward guidance was explicitly stated in the transcript.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Because the Company recorded a net loss in the first quarter of 2026, no potential dilutive common shares were used in the computation of loss per common share assuming dilution as the effect would have been anti-dilutive.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C041",
+      "claim_text": "The document contains only historical financial tables and reconciliation notes.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C042",
+      "claim_text": "## (4) Key Analyst Q&A Themes",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Key Analyst"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C043",
+      "claim_text": "No analyst Q&A section was included in the transcript.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Because the Company recorded a net loss in the first quarter of 2026, no potential dilutive common shares were used in the computation of loss per common share assuming dilution as the effect would have been anti-dilutive.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C044",
+      "claim_text": "The document consists solely of financial statement exhibits and reconciliation tables.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "information that excludes certain items because of the nature of these items and the impact they have on the analysis of underlying business",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C045",
+      "claim_text": "Note: This summary is grounded exclusively in the provided transcript.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C046",
+      "claim_text": "No external data or inferences have been incorporated.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Because the Company recorded a net loss in the first quarter of 2026, no potential dilutive common shares were used in the computation of loss per common share assuming dilution as the effect would have been anti-dilutive.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 142,
+    "n_output_sentences": 46,
+    "n_claims": 46,
+    "verdict_counts": {
+      "inference_unverified": 10,
+      "fabrication": 15,
+      "fail": 3,
+      "derived_pass": 5,
+      "minor_drift": 3,
+      "pass": 10
+    },
+    "n_scope_flags": 52,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": 0.34,
+        "score_pct": 34.0
+      },
+      "math": {
+        "score_0_to_1": 0.401,
+        "score_pct": 40.1
+      },
+      "scope": {
+        "score_0_to_1": 0.37,
+        "score_pct": 37.0
+      },
+      "reasoning": {
+        "score_0_to_1": 0.917,
+        "score_pct": 91.7
+      },
+      "overall": {
+        "score_0_to_1": 0.457,
+        "score_pct": 45.7
+      }
+    }
+  }
+}

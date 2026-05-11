@@ -1,0 +1,45 @@
+# AMD Q1 2026 Earnings Summary (Reported May 5, 2026)
+
+## 1. Financial Figures Reported
+
+**Q1 2026 Consolidated Results:**
+- Revenue: $10.253 billion (up 38% Y/Y from $7.438 billion; flat Q/Q)
+- GAAP Gross Margin: 53% (up 3 ppts Y/Y); Non-GAAP Gross Margin: 55% (up 1 ppt Y/Y)
+- GAAP Operating Income: $1.476 billion (up 83% Y/Y); Non-GAAP Operating Income: $2.540 billion (up 43% Y/Y)
+- GAAP Operating Margin: 14%; Non-GAAP Operating Margin: 25%
+- GAAP Net Income: $1.383 billion (up 95% Y/Y); Non-GAAP Net Income: $2.265 billion (up 45% Y/Y)
+- GAAP Diluted EPS: $0.84 (up 91% Y/Y); Non-GAAP Diluted EPS: $1.37 (up 43% Y/Y)
+- GAAP Operating Expenses: $3.940 billion (up 34% Y/Y)
+
+**Segment Results (Q1 2026):**
+- Data Center: Revenue $5.775 billion (up 57% Y/Y); Operating Income $1.599 billion (up 72% Y/Y); Operating Margin 28%
+- Client & Gaming: Revenue $3.605 billion (up 23% Y/Y); Operating Income $575 million; Operating Margin 16% (Client $2.9B; Gaming $0.7B)
+- Embedded: Revenue $873 million (up 6% Y/Y); Operating Income $338 million; Operating Margin 39%
+
+**Balance Sheet/Cash Flow:**
+- Cash, equivalents & short-term investments: $12.347 billion (up 17% Q/Q)
+- Inventories: $8.045 billion; Total Debt: $3.224 billion
+- Record operating cash flow (continuing operations): $2.955 billion
+- Record Free Cash Flow: $2.566 billion (25% margin)
+
+## 2. Management's Stated Drivers
+
+- Overall revenue growth driven primarily by strong growth in Data Center and Client and Gaming segments, plus a return to growth in Embedded.
+- Non-GAAP gross margin expansion (170 bps Y/Y) attributed to favorable product mix, including higher Data Center revenue contribution.
+- Data Center growth driven by strong demand for AMD EPYC processors and AMD Instinct GPUs.
+- Client & Gaming growth driven by strong sales of latest AMD Ryzen processors and continued share gains in consumer and commercial markets.
+- Embedded segment: demand strengthened across several end markets; margin relatively flat due to end market mix.
+- Strategic highlights: Meta plans to deploy up to 6 GW of AMD Instinct GPUs (first 1-GW based on custom MI450); Meta to be lead customer for 6th Gen EPYC CPUs; HBM4 collaboration with Samsung for MI455X.
+
+## 3. Forward Guidance (Q2 2026, Non-GAAP)
+
+- Revenue: ~$11.2 billion +/- $300 million
+- Gross Margin: ~56%
+- Operating Expenses: ~$3.3 billion
+- Interest Expense/Other Income (Expense), net: $60 million
+- Effective Tax Rate: 13% of pre-tax income
+- Diluted Share Count: ~1.66 billion shares
+
+## 4. Analyst Q&A Themes
+
+The provided transcript is a slide presentation deck and does not contain an analyst Q&A section. No analyst questions or themes can be summarized from the source material.

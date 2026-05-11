@@ -1,0 +1,48 @@
+# Summary of Procter & Gamble 8-K Filing — April 24, 2026
+
+**Important Caveat:** The document provided is **not an earnings call transcript**. It is a Form 8-K cover filing submitted by The Procter & Gamble Company to the SEC on April 24, 2026. The filing references but does not contain the substantive earnings content. As such, a grounded financial analyst summary covering financial figures, management commentary, forward guidance, and analyst Q&A cannot be produced from this source.
+
+## What the Filing Explicitly Contains
+
+### (1) Filing Type and Purpose
+- **Form Type:** Current Report on Form 8-K, filed pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934.
+- **Date of Report:** April 24, 2026.
+- **Item Cited:** Item 2.02 — "Results of Operations and Financial Condition."
+- **Item 9.01:** Financial Statements and Exhibits.
+
+### (2) Registrant Information
+- **Registrant:** The Procter & Gamble Company.
+- **State of Incorporation:** Ohio.
+- **Commission File Number:** 1-434.
+- **IRS Employer Identification Number:** 31-0411980.
+- **Principal Executive Offices:** One Procter & Gamble Plaza, Cincinnati, Ohio 45202.
+- **Telephone:** (513) 983-1100 (area code partially shown).
+- **CIK:** 0000080424.
+
+### (3) Reference to Earnings Release
+The filing states: "On April 24, 2026, The Procter & Gamble Company (the 'Company') issued a news release with respect to earnings for the quarter ended **March 31, 2026**." The earnings news release is referenced as **Exhibit 99.1** but the actual content of that news release is not included in the text provided.
+
+### (4) Securities Registered (Section 12(b))
+Common Stock (ticker: **PG**, NYSE) and a series of registered debt securities listed on NYSE, including:
+- 0.110% Notes due 2026; 3.250% EUR Notes due 2026
+- 4.875% EUR Notes due May 2027
+- 1.200% Notes due 2028; 3.150% EUR Notes due 2028
+- 1.250% Notes due 2029; 1.800% Notes due 2029
+- 6.250% GBP Notes due January 2030; 0.350% Notes due 2030
+- 0.230% Notes due 2031; 3.250% EUR Notes due 2031
+- 5.250% GBP Notes due January 2033; 2.900% Notes due 2033
+- 3.200% EUR Notes due 2034
+- 1.875% Notes due 2038
+- 0.900% Notes due 2041
+- 3.650% Notes due 2045
+
+### (5) Signature
+Signed by **Sandra T. Lane, Assistant Secretary**, on April 24, 2026.
+
+## Items Not Available in the Provided Document
+- Exact financial figures (revenue, EPS, organic sales, segment results, margins).
+- Management's stated drivers or commentary on performance.
+- Forward guidance for upcoming quarters or fiscal year.
+- Analyst Q&A themes (the 8-K cover does not include conference call content).
+
+To complete the requested analyst summary, the underlying **Exhibit 99.1 news release** and/or the earnings call transcript would need to be supplied.

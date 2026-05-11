@@ -1,0 +1,38 @@
+Structured Summary of Q1-2026 Earnings Call Transcript (Exhibit 99.1) – 440 words  
+
+1. Exact Financial Figures Reported  
+• Total revenues: $22.387 B (+16% YoY).  
+  – Automotive revenues $16.234 B, Energy Generation & Storage $2.408 B, Services & Other $3.745 B.  
+• Total gross profit: $4.720 B; GAAP gross margin 21.1% (↑478 bp YoY).  
+• GAAP operating income: $0.941 B; operating margin 4.2% (↑214 bp).  
+• GAAP net income attributable to common stockholders: $0.477 B; diluted EPS $0.13.  
+• Non-GAAP net income: $1.453 B; non-GAAP diluted EPS $0.41.  
+• Adjusted EBITDA: $3.668 B; margin 16.4%.  
+• Operating cash flow: $3.937 B.  
+• Free cash flow: $1.444 B.  
+• Quarter-end cash, cash equivalents and short-term investments: $44.743 B (↑$0.7 B sequentially).  
+• Capital expenditures: $2.493 B.  
+• Vehicle metrics – Q1-2026: production 408,386 units; deliveries 358,023 units (Model 3/Y 341,893; other models 16,130); days of supply 27; active FSD subscriptions 1.28 M (+51% YoY).  
+• Supercharger network: 8,463 stations / 79,918 connectors (each +19% YoY).  
+• Paid Robotaxi miles nearly doubled sequentially (exact miles not disclosed).  
+
+2. Management’s Stated Drivers & Commentary  
+• Demand: “continued growth in markets in APAC and South America” and a “rebound of demand in both EMEA and North America.”  
+• Profit tailwinds: higher vehicle ASP (ex-FX), one-time warranty and tariff benefits, growth in Services & Other, positive FX impact ($0.9 B on revenue; $0.2 B on operating income), lower average cost per vehicle from material cost reductions, increased FSD sales/subscriptions.  
+• Strategy: accelerating regionalization and vertical integration of supply chains amid “more uncertain” trade/geopolitics; heavy investment in AI compute (Cortex 2 now online), battery materials (LFP, cathode, lithium refining), and new factories (Megapack 3, Cybercab, Tesla Semi, Optimus).  
+• Competitive position: emphasis on “affordability and utility” of electric lineup as gasoline alternatives become costlier.  
+• Cash deployment: $2.0 B SpaceX equity investment offset by free cash flow generation and $1.2 B financing inflow.  
+
+3. Forward Guidance (as explicitly stated)  
+• Volume focus: “maximum capacity utilization” at existing plants; deliveries will depend on demand, supply-chain readiness and internal fleet allocation.  
+• Profit mix: over time, “hardware-related profits” are expected to be “accompanied by an acceleration of AI, software and fleet-based profits.”  
+• Product roadmap:  
+  – Manufacturing page: “We expect volume production of both Cybercab and the Tesla Semi this year.”  
+  – Outlook page: “Cybercab, Tesla Semi and Megapack 3 are on schedule for volume production starting in 2026.”  
+  – First-generation Optimus production lines are being installed; target capacity 1 M robots/yr in California, 10 M/yr second-gen line in Texas.  
+  – Expansion of Robotaxi service to additional U.S. metros; immediate unsupervised service already ramping in Austin, Dallas, Houston.  
+• Regional plans: intend to double service centres and expand Superchargers in Japan in 2026.  
+• Liquidity: company will “maintain sufficient liquidity to fund product roadmap, long-term capacity expansion and vertical integration.”  
+
+4. Key Analyst Q&A Themes  
+The provided transcript (Exhibit 99.1) contains management’s prepared remarks only; no analyst questions or answers were included.

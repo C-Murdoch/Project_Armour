@@ -1,0 +1,59 @@
+# Chevron Corporation – Q1 2026 Earnings Call Structured Summary
+
+---
+
+## (1) Key Financial Figures (Q1 2026 vs. Q1 2025)
+
+| Metric | Q1 2026 | Q1 2025 |
+|---|---|---|
+| Reported Earnings | $2.2B ($1.11/share diluted) | $3.5B ($2.00/share diluted) |
+| Adjusted Earnings | $2.8B ($1.41/share diluted) | $3.8B ($2.18/share diluted) |
+| Cash Flow from Operations (CFFO) | $2.5B | $5.2B |
+| CFFO Excl. Working Capital | $7.1B | $7.6B |
+| Free Cash Flow (FCF) | ($1.5B) | $1.3B |
+| Adjusted Free Cash Flow | $4.1B | $4.2B |
+| Capital Expenditures | $4.1B | $3.9B |
+| Net Oil-Equivalent Production | 3,858 MBOED | 3,353 MBOED |
+| U.S. Upstream Earnings | $2,112M | $1,858M |
+| International Upstream Earnings | $1,797M | $1,900M |
+| International Downstream Earnings | ($1,013M) | Not disclosed |
+| ROCE | 4.5% | 8.3% |
+| Debt-to-CFFO | 1.5x | 1.0x |
+| Net Debt-to-CFFO | 1.3x | 0.8x |
+| Shareholder Returns | $6.0B | Not stated |
+| Share Repurchases | $2.5B | Not stated |
+| Dividends Paid | $3.5B | $2.984B |
+| Legal Reserve (net loss included) | $360M | — |
+| Foreign Currency Earnings Impact | ($223M) | ($138M) |
+| Unfavorable Timing Effects | ~$2.9B | — |
+
+---
+
+## (2) Management's Stated Drivers and Commentary
+
+**CEO Mike Wirth** attributed Q1 2026 performance to the following:
+
+- **Production growth** driven by the **Hess Corporation acquisition**, Gulf of America project startups, and **Permian Basin growth**; U.S. production exceeded **2 million oil-equivalent barrels per day for the third consecutive quarter**
+- **Reported earnings decline** vs. Q1 2025 primarily due to **~$2.9 billion in unfavorable timing effects**, including mark-to-market of financial derivatives prior to physical hydrocarbon delivery and LIFO inventory accounting impacts
+- **Lower CFFO** attributed to higher working capital outflows from a **sharp increase in commodity prices in March 2026**; adjusted free cash flow benefited from a **$1 billion loan repayment from TCO (Tengizchevroil)**
+- **U.S. refinery crude throughput** exceeded 1 million barrels per day for the **fifth consecutive quarter**, achieving a **record in March 2026**, driven by the Light Tight Oil project ramp-up at the Pasadena, Texas refinery
+- **International upstream earnings** were lower due to unfavorable timing effects, higher DD&A, foreign currency headwinds, and **downtime at TCO** and curtailments in Israel and the Partitioned Zone
+- **International downstream losses** driven by lower margins, unfavorable timing effects, and higher transportation costs
+- **All Other charges** increased due to absence of prior-year favorable fair value adjustment on Hess shares and higher interest expense
+- **Structural cost reductions** described as "firmly on track"; capital spending stated to remain within guidance
+- **Middle East monitoring** cited as an ongoing priority for workforce safety and asset integrity
+
+---
+
+## (3) Forward Guidance (As Explicitly Stated)
+
+- **Capital spending** stated to remain "within guidance"; no specific updated figure provided in the transcript
+- **Structural cost reductions** described as "firmly on track" relative to 2024 levels
+- **Quarterly dividend declared**: **$1.78 per share**, payable **June 10, 2026**, to shareholders of record at close of business **May 19, 2026**
+- A **"Sensitivities and Forward Guidance"** document noted as updated quarterly and posted to the Chevron website the month prior to earnings calls; no additional quantitative guidance was stated in this transcript
+
+---
+
+## (4) Key Analyst Q&A Themes
+
+The transcript provided is a **press release only** and does not include analyst Q&A content. The earnings call with security analysts was scheduled for **Friday, May 1, 2026, at 10:00 a.m. CT** via webcast; no Q&A dialogue was included in this document.

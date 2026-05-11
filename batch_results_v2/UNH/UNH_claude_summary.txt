@@ -1,0 +1,70 @@
+# UnitedHealth Group Q1 2026 Earnings Call – Structured Summary
+
+---
+
+## 1. Exact Financial Figures Reported (Q1 2026)
+
+**Consolidated**
+- Total revenues: **$111.7 billion** (vs. $109.6 billion in Q1 2025; +2% YoY)
+- Earnings from operations: **$9.0 billion** (vs. $9.1 billion in Q1 2025)
+- Net margin: **5.6%** (vs. 5.7% in Q1 2025)
+- Diluted EPS: **$6.90** (vs. $6.85 in Q1 2025)
+- Adjusted EPS: **$7.23** (vs. $7.20 in Q1 2025)
+- Medical care ratio (MCR): **83.9%** (vs. 84.8% in Q1 2025; down 90 bps)
+- Operating cost ratio: **13.8%** (vs. 12.4% in Q1 2025)
+- Cash flows from operations: **$8.9 billion** (1.4x net income)
+- Debt-to-capital ratio: **42.9%** (vs. 43.9% in Q4 2025; vs. 44.6% in Q1 2025)
+- Days claims payable: **48.6** (vs. 44.1 in Q4 2025; vs. 45.5 in Q1 2025)
+- Days sales outstanding: **21.6** (vs. 18.8 in Q4 2025)
+
+**UnitedHealthcare**
+- Revenues: **$86.3 billion** (vs. $84.6 billion in Q1 2025)
+- Earnings from operations: **$5.7 billion** (vs. $5.2 billion in Q1 2025)
+- Operating margin: **6.6%** (vs. 6.2% in Q1 2025)
+- People served: **49.1 million**
+- Employer & Individual revenues: **$20.1 billion** (vs. $19.8 billion)
+- Medicare & Retirement revenues: **$42.1 billion** (+1% YoY)
+- Community & State revenues: **$24.1 billion** (+4% YoY)
+- Medicare Advantage seniors served declined by **965,000**
+
+**Optum**
+- Total revenues: **$63.7 billion** (vs. $63.9 billion in Q1 2025)
+- Earnings from operations: **$3.3 billion** (vs. $3.9 billion in Q1 2025)
+- Consumers supported: **more than 122 million**
+- Optum Health revenues: **$24.1 billion** (-3% YoY); operating earnings: **$1.1 billion** (4.7% margin); adjusted earnings: **$1.3 billion** (5.4% margin)
+- Optum Insight revenues: **$5.1 billion** (vs. $5.0 billion); earnings from operations: **$1.0 billion** (vs. $1.2 billion)
+- Optum Rx revenues: **$35.7 billion** (+2% YoY); earnings from operations: **$1.2 billion** (vs. $1.3 billion); adjusted scripts: **383 million** (vs. 408 million)
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+- **MCR improvement** attributed to strong medical cost management and favorable reserve development, partially offset by consistently elevated utilization and unit cost trends
+- **MCR included a 20 bps positive impact** from the previously disclosed Optum Health loss contracts reserve
+- **Operating cost ratio increase** (13.8% vs. 12.4%) driven by incremental investments in people, processes, technology, and artificial intelligence
+- **UnitedHealthcare margin expansion** primarily due to repricing across all lines of business in response to elevated but in-line cost trends
+- **Medicare & Retirement attrition** of 965,000 seniors; Community & State contraction of 220,000 driven by state eligibility changes
+- **Optum Health revenue decline** reflected fewer value-based care members
+- **Optum Rx revenue growth** driven by specialty pharmacy growth, partially offset by UHC membership attrition
+- **Strategic actions underway** included: refocusing on U.S. health care and exiting non-U.S. businesses; refreshing nearly half of top 100 leadership roles; accelerating AI and cybersecurity investments; advancing prior authorization and transparency changes; creating a Public Responsibility Committee of the Board
+- **Alegeus Technologies acquisition** agreed upon; expected to close in back half of 2026; expected to be earnings neutral to 2026
+- **Optum UK sale completed**; $400 million in net proceeds committed to United Health Foundation
+- **Share repurchase** of at least **$2.0 billion** expected to complete by end of Q2 2026
+
+---
+
+## 3. Forward Guidance (As Stated)
+
+- Full year 2026 GAAP diluted EPS: **greater than $17.35**
+- Full year 2026 adjusted EPS: **greater than $18.25**
+- Projected full year 2026 net earnings attributable to common shareholders: **greater than $15,800 million**
+- Projected full year 2026 adjusted net earnings: **greater than $16,610 million**
+- Debt-to-capital ratio target of approximately **40.0%** expected to be reached in the **back half of 2026**
+- Alegeus acquisition expected to close in the **back half of 2026** and be **earnings neutral to 2026**
+- Share repurchase of at least **$2.0 billion** expected to complete by **end of Q2 2026**
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+*The transcript provided does not include a record of the analyst question-and-answer session. No Q&A content can be reported.*

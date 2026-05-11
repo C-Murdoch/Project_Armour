@@ -1,0 +1,55 @@
+# Goldman Sachs 1Q26 Earnings Results – Structured Summary
+
+---
+
+## (1) Exact Financial Figures Reported
+
+**Consolidated (1Q26):**
+- Net Revenues: **$17.23 billion** (+14% YoY, +28% QoQ)
+- Net Earnings: **$5.63 billion** (+19% YoY, +22% QoQ)
+- Diluted EPS: **$17.55** (+24% YoY, +25% QoQ)
+- Annualized ROE: **19.8%** (+2.9pp YoY); Annualized ROTE: **21.3%** (+3.3pp YoY)
+- Book Value Per Share: **$361.19** (+1.0% QoQ); Tangible BVPS: **$336.28**
+- Provision for Credit Losses: **$315 million** (+10% YoY)
+- Operating Expenses: **$10.426 billion** (+14% YoY); Efficiency Ratio: **60.5%**
+- Pre-Tax Earnings: **$6.486 billion** (+15% YoY)
+- Effective Tax Rate: **13.2%** (vs. full-year 2025 rate of 21.4%)
+- Net Interest Income: **$3.56 billion** (+23% YoY)
+- Total Assets: **$2.062 trillion**; Deposits: **$561 billion**
+- Capital Returned to Common Shareholders: **$6.38 billion** (share repurchases: $5.00 billion; dividends: $1.38 billion)
+- Standardized CET1: **12.5%** (vs. 14.3% in 4Q25); SLR: **4.6%** (vs. 5.2% in 4Q25)
+
+**Segment Net Revenues (1Q26):**
+- Global Banking & Markets (GBM): **$12.738 billion** (+19% YoY)
+  - Investment Banking Fees: **$2.840 billion** (+48% YoY); Advisory: **$1.494 billion** (+89% YoY)
+  - FICC: **$4.011 billion** (-10% YoY); Equities: **$5.326 billion** (+27% YoY, record)
+- Asset & Wealth Management (AWM): **$4.078 billion** (+10% YoY)
+  - Management & Other Fees: **$3.077 billion** (+14% YoY); Incentive Fees: **$183 million** (+42% YoY)
+- Platform Solutions: **$411 million** (-33% YoY)
+
+**AUS:** Record **$3.65 trillion**; Long-term net inflows of **$62 billion**; Alternatives AUS: **$429 billion**
+
+---
+
+## (2) Management's Stated Drivers and Commentary
+
+- CEO David Solomon cited "very strong performance" amid increased market volatility, emphasizing client dependence on Goldman for "high quality execution and insights" and stressing that "disciplined risk management must remain core to how we operate."
+- GBM revenue growth driven by record Equities (particularly record prime financing), significantly higher Advisory (completed M&A volumes), and higher Equity underwriting (convertible offerings). FICC was lower YoY due to weaker interest rate products and mortgages, partially offset by higher commodities and currencies.
+- AWM revenue growth driven by higher average AUS supporting management fees; Private banking and lending declined due to lower deposit spreads on Marcus deposits.
+- Platform Solutions revenue decline primarily attributed to net markdowns on the Apple Card loan portfolio, which was transferred to held-for-sale in 2025.
+- Higher operating expenses reflected significantly higher transaction-based expenses and higher compensation tied to improved operating performance.
+- Lower effective tax rate (13.2%) primarily reflected increased tax benefits on settlement of employee share-based awards.
+
+---
+
+## (3) Forward Guidance as Stated
+
+- The Investment banking fees backlog **decreased slightly QoQ**, driven by a decrease in Advisory, partially offset by an increase in Debt underwriting. No specific quantitative forward guidance was provided.
+- The firm noted the Apple Card program transition is ongoing, with the transaction subject to closing conditions and timeline risk.
+- Forward-looking statements referenced risks including tariffs, geopolitical uncertainty, regulatory capital rule changes, and macroeconomic volatility. No explicit revenue or earnings targets were stated.
+
+---
+
+## (4) Key Analyst Q&A Themes
+
+The transcript provided is a **presentation document only** and does not contain an analyst Q&A section. No analyst questions or management responses are included in the available transcript.

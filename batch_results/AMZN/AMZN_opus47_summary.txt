@@ -1,0 +1,54 @@
+# Amazon.com Q1 2026 Earnings Summary
+
+## 1. Reported Financial Figures
+
+**Q1 2026 (vs. Q1 2025):**
+- Net sales: $181.5B, +17% (vs. $155.7B); +15% ex-FX (FX favorable impact: $2.9B)
+- North America sales: $104.1B, +12% YoY
+- International sales: $39.8B, +19% YoY (+11% ex-FX)
+- AWS sales: $37.6B, +28% YoY
+- Operating income: $23.9B (vs. $18.4B)
+- North America operating income: $8.3B (vs. $5.8B)
+- International operating income: $1.4B (vs. $1.0B)
+- AWS operating income: $14.2B (vs. $11.5B); operating margin 37.7%
+- Net income: $30.3B, or $2.78 diluted EPS (vs. $17.1B, $1.59); includes $16.8B pre-tax gains from Anthropic investments
+- Operating margin: 13.1%
+
+**Trailing twelve months:**
+- Operating cash flow: $148.5B, +30% (vs. $113.9B)
+- Free cash flow: $1.2B (vs. $25.9B), driven by $59.3B YoY increase in capex (net), primarily AI investments
+- Capex (net) TTM: $147.3B, +67%
+
+**Other disclosed metrics:**
+- Advertising services Q1: $17.2B (+24%); >$70B TTM
+- Subscription services Q1: $13.4B (+15%)
+- WW paid units growth: +15% YoY
+- Employees: 1,575,000
+
+## 2. Management's Stated Drivers and Commentary (Andy Jassy)
+
+- AWS 28% growth is "fastest growth in 15 quarters"
+- Amazon chips business (Graviton, Trainium, Nitro) topped $20B revenue run rate, growing triple digits YoY
+- Unit growth of 15% in Stores is "highest since the tail end of covid lockdowns"
+- Delivered >1 billion items same-day or overnight in 2026
+- Project Hail Mary: nearly $615M global box office; $80M+ U.S./Canada opening
+- Amazon Leo signed Delta Airlines; agreements also with Vodafone, DP World Tour
+- OpenAI commitment: ~2 GW of Trainium capacity, ramping in 2027
+- Anthropic: up to 5 GW of Trainium chips
+- Landed 2.1M+ AI chips in past 12 months; >1M NVIDIA GPUs to deploy starting 2026
+- Bedrock: processed more tokens in Q1 than all prior years combined; +170% QoQ growth in customer spend
+- Kiro developers more than doubled QoQ; enterprise usage up nearly 10x
+- Zoox: ~2M miles driven, 350,000+ riders
+- Amazon Leo: 250+ satellites in orbit after 10th launch
+
+## 3. Forward Guidance (Q2 2026)
+
+- Net sales: $194.0B–$199.0B, growth of 16%–19% YoY
+- FX expected unfavorable impact of ~10 basis points
+- Operating income: $20.0B–$24.0B (vs. $19.2B in Q2 2025)
+- Assumes Prime Day occurs in Q2 2026
+- Assumes no additional acquisitions, restructurings, or legal settlements
+
+## 4. Analyst Q&A Themes
+
+Not applicable — the provided document is the earnings press release (Exhibit 99.1) and does not contain the analyst Q&A portion of the conference call. The transcript references that a conference call would be webcast at 2:30 p.m. PT on April 29, 2026, but no Q&A content is included in the source material.

@@ -1,0 +1,62 @@
+# Merck & Co., Inc. — Q1 2026 Earnings Call Structured Summary
+
+---
+
+## (1) Exact Financial Figures Reported
+
+**Income Statement (GAAP, Q1 2026 vs. Q1 2025):**
+- Total Sales: **$16,286M** (Q1 2026) vs. **$15,529M** (Q1 2025)
+- Cost of Sales: **$4,195M** (Q1 2026) vs. **$3,419M** (Q1 2025)
+- SG&A: **$2,700M** vs. **$2,552M**
+- R&D: **$12,592M** vs. **$3,621M** (increase of 100%+)
+- Loss Before Taxes: **$(3,534M)** vs. Income Before Taxes of **$5,903M**
+- Net Loss Attributable to Merck: **$(4,240M)** vs. Net Income of **$5,079M**
+- Diluted EPS (GAAP): **$(1.72)** vs. **$2.01**
+- Tax Rate: **-20.1%** vs. **13.9%**
+- Full Year 2025 Sales: **$65,011M**; Full Year 2025 Net Income: **$18,254M**
+
+**Non-GAAP Reconciliation (Q1 2025 reference period shown):**
+- Non-GAAP Income Before Taxes: **$6,548M**
+- Non-GAAP Net Income Attributable to Merck: **$5,611M**
+- Non-GAAP Diluted EPS: **$2.22** vs. GAAP **$2.01**
+- Non-GAAP Tax Rate: **14.2%**
+
+**Key Product Sales (Q1 2026 vs. Q1 2025, Global):**
+- Keytruda: **$7,906M** vs. **$7,205M**
+- Gardasil/Gardasil 9: **$1,069M** vs. **$1,327M** (Gardasil China: **$0M** vs. **$193M**)
+- Total Vaccines: **$2,314M** vs. **$2,607M**
+- Animal Health: **$1,791M** vs. **$1,588M**; Livestock: **$1,064M**; International Animal Health: **$1,272M** vs. **$1,086M**
+- Koselugo Alliance Revenue: **$161M** vs. **$44M**
+- Milestone payments (Other Revenues): **$132M** vs. **$95M**
+
+**Pharmaceutical Geographic Sales (Q1 2026):**
+- Total Pharmaceutical: **$14,349M** vs. **$13,638M**
+- U.S.: **$8,512M** (59.3% of pharma sales) vs. **$7,927M**
+- Europe: **$2,725M** (19.0%) vs. **$2,384M**
+
+---
+
+## (2) Management's Stated Drivers and Commentary
+
+- The **sharp increase in R&D expense** to **$12,592M** in Q1 2026 (vs. $3,621M in Q1 2025) drove the GAAP net loss; this is flagged as a 100%+ change.
+- **Non-GAAP adjustments** primarily reflect acquisition- and divestiture-related costs (notably intangible asset amortization in cost of sales and R&D) and restructuring costs (employee separation, accelerated depreciation, asset impairments).
+- Management stated non-GAAP measures are used internally for **planning, forecasting, and performance assessment**, including senior management compensation tied to non-GAAP pretax income.
+- **Keytruda** remained the primary revenue driver with global sales of $7,906M.
+- **Gardasil** declined, driven entirely by **zero sales in China** (vs. $193M in Q1 2025).
+- **Animal Health** showed growth, with international livestock as a contributor.
+
+---
+
+## (3) Forward Guidance as Stated
+
+**No forward guidance was explicitly stated in the transcript.** The document contains only historical financial tables and reconciliation notes.
+
+---
+
+## (4) Key Analyst Q&A Themes
+
+**No analyst Q&A section was included in the transcript.** The document consists solely of financial statement exhibits and reconciliation tables.
+
+---
+
+*Note: This summary is grounded exclusively in the provided transcript. No external data or inferences have been incorporated.*

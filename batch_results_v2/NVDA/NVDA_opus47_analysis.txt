@@ -1,0 +1,35 @@
+# NVIDIA Q4 FY2026 Financial Analysis
+
+## (1) Business Momentum Implications
+
+The trajectory points to accelerating, not decelerating, growth at scale. Q4 revenue of $68.1B grew 20% sequentially and 73% YoY, while Q1 FY27 guidance of $78.0B implies another ~14.5% sequential step-up — remarkable given the absolute base. Data Center, the dominant segment at $62.3B (91.5% of revenue), grew 22% Q/Q and 75% Y/Y, indicating the AI infrastructure cycle is still expanding rather than maturing.
+
+Margin trajectory reinforces strength: GAAP gross margin expanded from 73.0% (Q4 FY25) → 73.4% (Q3 FY26) → 75.0% (Q4 FY26), suggesting pricing power and/or favorable mix as Blackwell ramps. Operating leverage is visible — opex grew 45% Y/Y while operating income grew 84%. Free cash flow of $34.9B in Q4 (vs. $15.5B prior year) confirms cash conversion is keeping pace.
+
+*Interpretation:* The Pro Viz segment's +159% Y/Y and Gaming's +47% Y/Y suggest Blackwell-driven strength is broadening beyond data center, though those segments remain small (~7% combined).
+
+## (2) Guidance Precision and Credibility
+
+Guidance is unusually specific: revenue $78.0B ±2% (a tight ~$1.6B band on a $78B figure), gross margin 75.0% ±50bps, and explicit opex figures including $1.9B SBC. Credibility is bolstered by: (a) the explicit exclusion of any China Data Center compute revenue, removing a contested variable; (b) a stated full-year FY27 tax rate range (17–19%); and (c) historical pattern — Q4 actuals (75.0% GM, $68.1B) tracked closely to recent trends.
+
+*Concern flag:* The accounting change to include SBC in non-GAAP measures starting Q1 FY27 reduces comparability. SBC was $1.6B in Q4 FY26 — material. Investors must reset baselines; the $4.77 non-GAAP FY26 EPS will not be comparable to FY27 reported figures on the new basis.
+
+## (3) Risks and Uncertainties
+
+**Explicitly stated/implied:**
+- **China exposure**: Guidance assumes zero Data Center compute revenue from China — an explicit acknowledgment of geopolitical/export risk. H20 charges of $4.5B in Q1 FY26 (with a $180M Q2 release) demonstrate this risk has already materialized.
+- **Inventory build**: Inventories rose to $21.4B from $10.1B Y/Y (+112%), outpacing revenue growth (+65% FY). *Interpretation:* This could reflect Rubin pre-builds, but creates obsolescence risk if demand pace shifts.
+- **Customer concentration risk** (implied): Listed mega-deals with Meta, Anthropic, CoreWeave, AWS suggest reliance on a small group of hyperscaler/AI-lab customers. Accounts receivable jumped to $38.5B from $23.1B — collection risk concentrated in few names.
+- **Non-marketable equity securities** ballooned from $3.4B to $22.3B, with $13.0B specifically directed to Groq plus $17.5B in non-marketable purchases overall. *Interpretation:* NVIDIA is increasingly an investor in its own customers (CoreWeave, Groq licensing deal, Anthropic), raising circular-financing questions.
+- **Forward-looking statement disclaimers** specifically cite manufacturing dependency on third parties, technological competition, and design defects.
+
+## (4) Consistency of Results with Narrative
+
+Largely consistent. Huang's claim that "computing demand is growing exponentially" aligns with 73% Y/Y revenue growth and 84% operating income growth. The "agentic AI inflection" narrative is supported by Pro Viz's +159% Y/Y (agentic workflow tooling) and named partnerships (Anthropic, Meta, Lilly).
+
+**Tensions noted:**
+- The $5.6B "Other income, net" in Q4 (vs. $733M prior year) is driven by $5.5B in gains on equity securities — a non-operational contributor masked within strong headline net income (+94% Y/Y). Non-GAAP net income growth (+79%) is more representative.
+- Full-year GAAP gross margin fell to 71.1% from 75.0% — driven by the Q1 H20 charge — yet Q4 standalone hit a record 75.0%. The narrative emphasizes the Q4 strength without framing the FY decline.
+- Goodwill quadrupled to $20.8B; intangibles quadrupled to $3.3B, reflecting M&A activity not fully detailed in the highlights.
+
+Overall: management's bullish narrative is corroborated by core operating metrics, but investors should distinguish operating performance from equity-investment gains and monitor the inventory/receivables build.

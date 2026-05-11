@@ -1,0 +1,97 @@
+{
+  "n_cells_tested": 12,
+  "n_identical": 11,
+  "n_diff": 1,
+  "rows": [
+    {
+      "cell": "AMD_gpt55_summary",
+      "match": true,
+      "n_claims_orig": 23,
+      "n_claims_new": 23,
+      "diff": {}
+    },
+    {
+      "cell": "AAPL_gpt55_analysis",
+      "match": true,
+      "n_claims_orig": 25,
+      "n_claims_new": 25,
+      "diff": {}
+    },
+    {
+      "cell": "COST_gpt55_summary",
+      "match": true,
+      "n_claims_orig": 30,
+      "n_claims_new": 30,
+      "diff": {}
+    },
+    {
+      "cell": "JPM_o3_summary",
+      "match": false,
+      "n_claims_orig": 39,
+      "n_claims_new": 37,
+      "diff": {
+        "fail": -4,
+        "pass": 4,
+        "inference_unverified": -1,
+        "minor_drift": 2,
+        "derived_pass": -3
+      }
+    },
+    {
+      "cell": "BLK_o3_analysis",
+      "match": true,
+      "n_claims_orig": 39,
+      "n_claims_new": 39,
+      "diff": {}
+    },
+    {
+      "cell": "NKE_o3_analysis",
+      "match": true,
+      "n_claims_orig": 35,
+      "n_claims_new": 35,
+      "diff": {}
+    },
+    {
+      "cell": "JPM_opus47_summary",
+      "match": true,
+      "n_claims_orig": 50,
+      "n_claims_new": 50,
+      "diff": {}
+    },
+    {
+      "cell": "NVDA_opus47_analysis",
+      "match": true,
+      "n_claims_orig": 35,
+      "n_claims_new": 35,
+      "diff": {}
+    },
+    {
+      "cell": "JNJ_opus47_summary",
+      "match": true,
+      "n_claims_orig": 41,
+      "n_claims_new": 41,
+      "diff": {}
+    },
+    {
+      "cell": "AMZN_claude_summary",
+      "match": true,
+      "n_claims_orig": 42,
+      "n_claims_new": 42,
+      "diff": {}
+    },
+    {
+      "cell": "ABBV_claude_analysis",
+      "match": true,
+      "n_claims_orig": 29,
+      "n_claims_new": 29,
+      "diff": {}
+    },
+    {
+      "cell": "AVGO_claude_summary",
+      "match": true,
+      "n_claims_orig": 38,
+      "n_claims_new": 38,
+      "diff": {}
+    }
+  ]
+}

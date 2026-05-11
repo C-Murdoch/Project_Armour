@@ -1,0 +1,850 @@
+{
+  "source_facts": {
+    "sentences": [
+      "Genuine Parts Company",
+      "Fourth Quarter and Full Year 2024 Earnings Call",
+      "February 18, 2025",
+      "Tim Walsh, Senior Director, Investor Relations",
+      "Will Stengel, President and Chief Executive Officer",
+      "Bert Nappier, Executive Vice President and Chief Financial Officer",
+      "Good morning, and welcome to the Genuine Parts Company fourth quarter and full year 2024 earnings conference call.",
+      "All participants will be in a listen-only mode.",
+      "After today's presentation, there will be an opportunity to ask questions.",
+      "Please note this event is being recorded.",
+      "I would now like to turn the conference over to Tim Walsh, Senior Director of Investor Relations.",
+      "Please go ahead.",
+      "Thank you, and good morning, everyone.",
+      "Welcome to Genuine Parts Company's fourth quarter 2024 earnings conference call.",
+      "Joining me today are Will Stengel, our President and Chief Executive Officer, and Bert Nappier, our Executive Vice President and Chief Financial Officer.",
+      "Today's prepared remarks and slide presentation, as well as the Q&A, may include forward-looking statements regarding our business, operations, and financial results.",
+      "All forward-looking statements are subject to risks and uncertainties described in our SEC filings.",
+      "Actual results may differ materially.",
+      "With that, let me turn the call over to Will.",
+      "Thank you, Tim, and good morning, everyone.",
+      "We appreciate you joining our call today.",
+      "I want to begin by recognizing the work of our 63,000 teammates around the world.",
+      "Their efforts delivered total sales of $23.5 billion in 2024, which represents growth of approximately 1.7% compared to 2023.",
+      "Despite a challenging demand environment throughout the year, our teams executed well, and I am encouraged by the foundational improvements we are making across the business.",
+      "Our culture continues to strengthen.",
+      "We achieved an 81% employee engagement rate in our most recent company-wide survey, which represents meaningful progress and reflects our commitment to being a destination employer.",
+      "Let me walk through our full year 2024 highlights before turning to the fourth quarter.",
+      "FULL YEAR 2024 RESULTS:",
+      "Starting with our Global Automotive segment.",
+      "Full year automotive sales were $14.8 billion, an increase of approximately 4% year-over-year.",
+      "Comparable sales for the full year were approximately flat, with growth driven primarily by acquisitions completed during the year.",
+      "We executed over 100 acquisitions in 2024, the vast majority in our automotive segment, strengthening our global footprint.",
+      "In our Global Industrial segment, full year sales were $8.7 billion, a decrease of approximately 1.4% versus the prior year.",
+      "Comparable sales declined approximately 2% as weak industrial demand persisted throughout the year.",
+      "Our Motion business faced headwinds from soft manufacturing activity and lower capital spending by customers.",
+      "However, Motion North America maintained strong margins at approximately 13% despite volume pressures.",
+      "From a total company perspective, adjusted gross margin expanded 70 basis points for the full year, reflecting positive mix and pricing discipline.",
+      "Adjusted EBITDA margin was 8.5%, a contraction of approximately 80 basis points year-over-year, primarily driven by cost inflation and lower sales growth leverage.",
+      "Operating cash flow was $1.3 billion for the full year.",
+      "We distributed over $700 million to shareholders through dividends and share repurchases, and increased our dividend for the 69th consecutive year with a 3% increase.",
+      "Regarding our restructuring program, we realized approximately $45 million in cost savings during 2024.",
+      "We are on track with our multi-year program and expect to deliver an additional $100 million to $125 million in savings in 2025, targeting approximately $200 million in annualized run-rate savings by 2026.",
+      "FOURTH QUARTER 2024 RESULTS:",
+      "Turning to the fourth quarter specifically.",
+      "Total company sales grew 3.3% in Q4, which includes an approximately 320 basis point benefit from acquisitions.",
+      "Adjusted gross margin for Q4 was 36.9%, an improvement of 50 basis points versus the prior year quarter.",
+      "Adjusted net income was $224 million, or $1.61 per diluted share.",
+      "This compares to analyst consensus expectations of $1.64 per diluted share.",
+      "In the automotive segment, U.S. sales grew approximately 3% in Q4 with comparable sales roughly flat.",
+      "Our European operations continued to face ongoing pressures from a soft market environment.",
+      "Australasia delivered another solid quarter with mid-single-digit comparable growth.",
+      "In the industrial segment, Q4 comparable sales declined approximately 1.5%, a sequential improvement from the trends we saw earlier in the year.",
+      "We are encouraged by stabilization in certain end markets, though we do not yet see broad-based recovery.",
+      "Let me now turn the call over to Bert for additional detail on our financial results and 2025 outlook.",
+      "BERT NAPPIER, EXECUTIVE VICE PRESIDENT AND CHIEF FINANCIAL OFFICER:",
+      "Thank you, Will, and good morning, everyone.",
+      "Let me provide some additional context on the fourth quarter and then discuss our 2025 guidance.",
+      "Adjusted net income for Q4 was $224 million or $1.61 per diluted share.",
+      "On a full year basis, adjusted net income was approximately $1.1 billion or $8.16 per diluted share.",
+      "Working through our 2025 guidance framework.",
+      "We project total company sales growth of 2% to 4% for the full year 2025.",
+      "Diluted earnings per share are expected to be in the range of $6.95 to $7.45.",
+      "On an adjusted basis, we expect diluted earnings per share of $7.75 to $8.25.",
+      "Let me bridge the key items impacting year-over-year earnings:",
+      "First, pension income is expected to decline by approximately $0.28 per share year-over-year.",
+      "This is a non-operational item that has a meaningful P&L impact.",
+      "Second, foreign currency headwinds are expected to be approximately $0.15 per share based on current rates.",
+      "Third, increased depreciation and interest expense combined represent approximately $0.06 per share of headwind.",
+      "Fourth, we have budgeted $150 million to $180 million in restructuring-related costs for 2025, which are excluded from adjusted earnings.",
+      "Regarding phasing, we expect first half earnings to decline approximately 15% to 20% versus the prior year first half, followed by second half growth of 15% to 20%.",
+      "This reflects the timing of restructuring benefits and easier comparisons in the back half.",
+      "Free cash flow is expected to be in the range of $800 million to $1 billion for 2025.",
+      "We remain committed to our disciplined capital allocation framework: investing in the business, maintaining our dividend, pursuing strategic acquisitions, and repurchasing shares opportunistically.",
+      "With that, let me turn the call back to Will for closing comments.",
+      "Thank you, Bert.",
+      "In closing, while 2024 presented challenges, I believe we have positioned the company well for the future.",
+      "Our strategic investments in technology, supply chain optimization, and talent development are creating a stronger foundation.",
+      "We remain focused on executing our transformation plan and delivering value for shareholders.",
+      "With that, operator, we will now open the call for questions.",
+      "Our first question comes from Bret Jordan with Jefferies.",
+      "Please go ahead.",
+      "Good morning.",
+      "Could you give us some more color on the automotive comparable sales trends you're seeing in the U.S. as we enter 2025?",
+      "And specifically, are you seeing any improvement in the do-it-for-me channel?",
+      "Thanks, Bret.",
+      "In the U.S. automotive business, we finished Q4 with comparable sales roughly flat.",
+      "As we look at January and early February, trends are relatively consistent with what we saw in the fourth quarter.",
+      "The do-it-for-me professional channel remains stable, though we haven't yet seen a meaningful acceleration.",
+      "We continue to believe the aging vehicle fleet, which is now at a record average age of over 12.5 years, represents a long-term tailwind for our business, though the near-term environment remains soft.",
+      "And on the European automotive business, you mentioned ongoing pressures.",
+      "Can you size the headwind or give us a sense of when you expect that to stabilize?",
+      "Europe has been challenging for most of 2024, and we expect continued softness in the first half of 2025.",
+      "From a magnitude perspective, our European comparable sales were down low-single digits in Q4.",
+      "We have not embedded a meaningful recovery in our guidance for Europe in 2025.",
+      "Our focus there is on cost management and driving our integration playbook with recent acquisitions.",
+      "The next question comes from Chris Horvers with JP Morgan.",
+      "Please go ahead.",
+      "Thanks, good morning.",
+      "Bert, on the restructuring savings, you mentioned $45 million realized in 2024 and $100 to $125 million expected in 2025.",
+      "Can you help us understand where those savings are coming from and how much flows to the bottom line versus being reinvested?",
+      "Good morning, Chris.",
+      "The savings in 2025 come from three primary areas: first, organizational simplification, which represents approximately 40% of the savings; second, supply chain and distribution optimization at approximately 35%; and third, technology and process automation at approximately 25%.",
+      "In terms of flow-through, we expect the majority of savings to flow to the bottom line, with approximately 70% to 75% dropping through.",
+      "The remainder is being reinvested in growth initiatives and capability building.",
+      "And on the 2025 EPS bridge, the $0.28 pension headwind is significant.",
+      "Is that a one-time step-down, or should we expect continued declines in pension income going forward?",
+      "It's largely a one-time reset.",
+      "The pension income benefit has been declining over several years as our plans have matured and we've transferred certain liabilities.",
+      "The $0.28 year-over-year decline in 2025 reflects updated actuarial assumptions and lower asset returns.",
+      "Beyond 2025, we expect pension income to be relatively stable at the new lower level.",
+      "The next question comes from Greg Melich with Evercore ISI.",
+      "Please go ahead.",
+      "Hi, thanks.",
+      "Will, I wanted to ask about the industrial segment.",
+      "You mentioned some stabilization in Q4.",
+      "Can you talk about which end markets are showing improvement and which remain weak?",
+      "Thanks, Greg.",
+      "Within our industrial segment, we're seeing early signs of stabilization in certain process industries \u2014 food and beverage, aggregate and cement, and some areas of general manufacturing.",
+      "The areas that remain most challenged are those tied to larger capital spending cycles \u2014 semiconductor equipment, automotive manufacturing, and some areas of aerospace outside of MRO.",
+      "I would characterize the environment as stabilizing at low levels rather than recovering, and that's what we've embedded in our guidance.",
+      "And just a follow-up on capital allocation.",
+      "With free cash flow of $800 million to $1 billion and the dividend commitment, how are you thinking about the acquisition pipeline for 2025?",
+      "Our acquisition strategy remains a core part of our playbook.",
+      "In 2025, we expect acquisitions to be a smaller contributor than 2024 given the elevated activity we had last year.",
+      "We completed over 100 acquisitions in 2024, and our focus in 2025 will be more on integrating those assets and ensuring we're capturing the synergies.",
+      "That said, our pipeline remains active, and we'll pursue opportunities that meet our strategic and financial criteria.",
+      "This concludes our question-and-answer session.",
+      "I would like to turn the conference back over to Tim Walsh for any closing remarks.",
+      "Thank you for joining us today.",
+      "A replay of this call will be available on our website.",
+      "We look forward to speaking with you again on our first quarter 2025 call.",
+      "Have a great day.",
+      "The conference has now concluded.",
+      "Thank you for attending today's presentation.",
+      "You may now disconnect."
+    ],
+    "entities": [
+      "Australasia",
+      "BERT NAPPIER",
+      "Bert",
+      "Bert Nappier",
+      "Bret",
+      "Bret Jordan",
+      "CHRIS",
+      "Chris",
+      "Chris Horvers",
+      "Genuine Parts Company's",
+      "Greg",
+      "Greg Melich",
+      "JEFFERIES",
+      "JP Morgan",
+      "Jefferies",
+      "MRO",
+      "Motion North America",
+      "P&L",
+      "Q&A",
+      "Q4",
+      "SEC",
+      "TIM WALSH",
+      "Tim",
+      "Tim Walsh",
+      "U.S.",
+      "Will",
+      "Will Stengel",
+      "the Genuine Parts Company"
+    ],
+    "numbers": [
+      "0.06",
+      "0.15",
+      "0.28",
+      "1 billion",
+      "1.1 billion",
+      "1.3 billion",
+      "1.4",
+      "1.5",
+      "1.61",
+      "1.64",
+      "1.7",
+      "100",
+      "100 million",
+      "12.5",
+      "125 million",
+      "13",
+      "14.8 billion",
+      "15",
+      "150 million",
+      "18",
+      "180 million",
+      "2",
+      "20",
+      "200 million",
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "224 million",
+      "23.5 billion",
+      "25",
+      "3",
+      "3.3",
+      "320",
+      "35",
+      "36.9",
+      "4",
+      "40",
+      "45 million",
+      "50 basis points",
+      "6.95",
+      "63,000",
+      "7.45",
+      "7.75",
+      "70",
+      "70 basis points",
+      "700 million",
+      "75",
+      "8.16",
+      "8.25",
+      "8.5",
+      "8.7 billion",
+      "80 basis points",
+      "800 million",
+      "81"
+    ],
+    "periods": [
+      "FULL YEAR",
+      "Full Year",
+      "Full year",
+      "Q4",
+      "QUARTER",
+      "Quarter",
+      "full year",
+      "quarter"
+    ]
+  },
+  "parsed_output": {
+    "sentences": [
+      "## Genuine Parts Company \u2013 Q4 & Full Year 2024 Earnings Analysis",
+      "### (1) Financial Trajectory and Business Momentum",
+      "The transcript reveals a business under meaningful pressure with only modest organic growth.",
+      "Full-year 2024 total sales of $23.5 billion grew just 1.7% year-over-year, and critically, automotive comparable sales were approximately flat \u2014 meaning virtually all segment growth of ~4% was acquisition-driven across 100+ deals.",
+      "The industrial segment was outright contractionary, with comparable sales declining ~2% amid weak manufacturing activity and reduced customer capital spending.",
+      "Q4 showed marginal sequential improvement: total sales grew 3.3%, but again ~320 basis points came from acquisitions, leaving organic performance negligible.",
+      "Industrial comparable sales declined ~1.5% in Q4, which management characterized as sequential improvement \u2014 interpretation: this signals stabilization at depressed levels rather than genuine recovery.",
+      "Adjusted EBITDA margin contracted 80 basis points for the full year despite 70 basis points of gross margin expansion, indicating that cost inflation and operating deleverage are meaningfully offsetting pricing discipline.",
+      "Overall momentum is best described as stagnant organically, with the company relying heavily on M&A to generate top-line growth.",
+      "### (2) Precision and Credibility of Guidance",
+      "The 2025 guidance framework raises credibility concerns.",
+      "Sales growth guidance of 2%\u20134% is reasonable in range but vague given that management explicitly states acquisitions will be a \"smaller contributor\" in 2025 versus 2024, yet provides no explicit organic/acquisition split for the guidance range.",
+      "The EPS guidance is notably wide: GAAP diluted EPS of $6.95\u2013$7.45 versus adjusted EPS of $7.75\u2013$8.25, a $0.80 spread on each basis.",
+      "The H1/H2 earnings phasing \u2014 a projected 15%\u201320% decline in H1 followed by 15%\u201320% growth in H2 \u2014 is an unusually sharp swing that creates significant execution risk.",
+      "Interpretation: this back-half weighting implies the guidance is heavily dependent on restructuring savings materializing on schedule and comparisons easing, both of which are assumptions rather than locked outcomes.",
+      "The $0.28 pension headwind and $0.15 FX headwind are specific and quantified, lending some credibility to the bridge, but the restructuring cost range of $150\u2013$180 million is itself wide, suggesting limited precision in program execution visibility.",
+      "### (3) Key Risks and Uncertainties",
+      "Demand environment: Management repeatedly characterizes conditions as \"soft\" with \"no broad-based recovery\" in industrial markets and \"continued softness\" expected in European automotive through at least H1 2025.",
+      "European operations: Comparable sales were down low-single digits in Q4, and no meaningful recovery is embedded in 2025 guidance \u2014 an explicit acknowledgment of ongoing structural weakness.",
+      "Restructuring execution risk: The program is mid-stream, with $45 million realized in 2024 against a target of ~$200 million annualized by 2026.",
+      "The $100\u2013$125 million 2025 savings target represents a significant step-up requiring successful execution across three workstreams.",
+      "Foreign currency: A $0.15 per share headwind based on current rates, which could worsen if the dollar strengthens further.",
+      "Acquisition integration: Over 100 acquisitions completed in 2024 creates substantial integration complexity, and management's stated 2025 focus on integration over new deals implies recognition of this risk.",
+      "Pension income normalization: The $0.28 per share year-over-year decline is a structural earnings headwind, not an operational improvement.",
+      "### (4) Consistency Between Results and Management Narrative",
+      "There are partial inconsistencies.",
+      "Management's narrative emphasizes \"foundational improvements,\" \"stronger positioning,\" and \"encouraging stabilization,\" yet the data shows flat-to-negative organic comparable sales across both segments, EBITDA margin contraction, and an EPS miss versus consensus ($1.61 actual vs. $1.64 expected).",
+      "The 81% employee engagement statistic and 69th consecutive dividend increase are presented as evidence of strength, but these are non-operational metrics that do not address the core demand weakness.",
+      "Interpretation: Management's optimistic framing around restructuring savings and long-term tailwinds (e.g., the 12.5-year average vehicle age) appears designed to offset weak near-term results.",
+      "The acknowledgment of a 15%\u201320% H1 earnings decline is unusually candid and does align with the underlying data, which partially supports narrative credibility.",
+      "However, the heavy reliance on H2 recovery and restructuring benefits to validate 2025 guidance represents a gap between current operational reality and forward-looking confidence."
+    ],
+    "entities": [
+      "Credibility of Guidance",
+      "EPS",
+      "FX",
+      "Financial Trajectory and Business Momentum",
+      "H1",
+      "H2",
+      "Q4",
+      "versus consensus",
+      "~2%",
+      "~4%"
+    ],
+    "numbers": [
+      "0.15",
+      "0.28",
+      "0.80",
+      "1",
+      "1.5",
+      "1.61",
+      "1.64",
+      "1.7",
+      "100",
+      "12.5",
+      "125 million",
+      "15",
+      "150",
+      "180 million",
+      "2",
+      "20",
+      "200 million",
+      "2024",
+      "2025",
+      "2026",
+      "23.5 billion",
+      "3",
+      "3.3",
+      "320 basis points",
+      "4",
+      "45 million",
+      "6.95",
+      "7.45",
+      "7.75",
+      "70 basis points",
+      "8.25",
+      "80 basis points",
+      "81"
+    ],
+    "periods": [
+      "Full Year",
+      "Q4",
+      "full year"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "## Genuine Parts Company \u2013 Q4 & Full Year 2024 Earnings Analysis",
+      "claim_type": "numeric",
+      "source_anchor": "Good morning, and welcome to the Genuine Parts Company fourth quarter and full year 2024 earnings conference call.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "### (1) Financial Trajectory and Business Momentum",
+      "claim_type": "numeric",
+      "source_anchor": "Today's prepared remarks and slide presentation, as well as the Q&A, may include forward-looking statements regarding our business, operations, and financial results.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Financial Trajectory and",
+        "number_not_in_source:1"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "The transcript reveals a business under meaningful pressure with only modest organic growth.",
+      "claim_type": "inferred",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "Full-year 2024 total sales of $23.5 billion grew just 1.7% year-over-year, and critically, automotive comparable sales were approximately flat \u2014 meaning virtually all segment growth of ~4% was acquisition-driven across 100+ deals.",
+      "claim_type": "numeric",
+      "source_anchor": "Their efforts delivered total sales of $23.5 billion in 2024, which represents growth of approximately 1.7% compared to 2023.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:~4%"
+      ],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "The industrial segment was outright contractionary, with comparable sales declining ~2% amid weak manufacturing activity and reduced customer capital spending.",
+      "claim_type": "numeric",
+      "source_anchor": "Comparable sales declined approximately 2% as weak industrial demand persisted throughout the year.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:~2%"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "Q4 showed marginal sequential improvement: total sales grew 3.3%, but again ~320 basis points came from acquisitions, leaving organic performance negligible.",
+      "claim_type": "numeric",
+      "source_anchor": "Total company sales grew 3.3% in Q4, which includes an approximately 320 basis point benefit from acquisitions.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:320 basis points"
+      ],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "Industrial comparable sales declined ~1.5% in Q4, which management characterized as sequential improvement \u2014 interpretation: this signals stabilization at depressed levels rather than genuine recovery.",
+      "claim_type": "numeric",
+      "source_anchor": "In the industrial segment, Q4 comparable sales declined approximately 1.5%, a sequential improvement from the trends we saw earlier in the year.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "Adjusted EBITDA margin contracted 80 basis points for the full year despite 70 basis points of gross margin expansion, indicating that cost inflation and operating deleverage are meaningfully offsetting pricing discipline.",
+      "claim_type": "numeric",
+      "source_anchor": "From a total company perspective, adjusted gross margin expanded 70 basis points for the full year, reflecting positive mix and pricing discipline.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "Overall momentum is best described as stagnant organically, with the company relying heavily on M&A to generate top-line growth.",
+      "claim_type": "inferred",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "### (2) Precision and Credibility of Guidance",
+      "claim_type": "numeric",
+      "source_anchor": "Adjusted EBITDA margin was 8.5%, a contraction of approximately 80 basis points year-over-year, primarily driven by cost inflation and lower sales growth leverage.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Credibility of Guidance"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "The 2025 guidance framework raises credibility concerns.",
+      "claim_type": "numeric",
+      "source_anchor": "Let me provide some additional context on the fourth quarter and then discuss our 2025 guidance.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "Sales growth guidance of 2%\u20134% is reasonable in range but vague given that management explicitly states acquisitions will be a \"smaller contributor\" in 2025 versus 2024, yet provides no explicit organic/acquisition split for the guidance range.",
+      "claim_type": "numeric",
+      "source_anchor": "In 2025, we expect acquisitions to be a smaller contributor than 2024 given the elevated activity we had last year.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "The EPS guidance is notably wide: GAAP diluted EPS of $6.95\u2013$7.45 versus adjusted EPS of $7.75\u2013$8.25, a $0.80 spread on each basis.",
+      "claim_type": "numeric",
+      "source_anchor": "On an adjusted basis, we expect diluted earnings per share of $7.75 to $8.25.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:EPS",
+        "number_not_in_source:0.80"
+      ],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "The H1/H2 earnings phasing \u2014 a projected 15%\u201320% decline in H1 followed by 15%\u201320% growth in H2 \u2014 is an unusually sharp swing that creates significant execution risk.",
+      "claim_type": "numeric",
+      "source_anchor": "Regarding phasing, we expect first half earnings to decline approximately 15% to 20% versus the prior year first half, followed by second half growth of 15% to 20%.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:H1",
+        "entity_not_in_source:H2"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "Interpretation: this back-half weighting implies the guidance is heavily dependent on restructuring savings materializing on schedule and comparisons easing, both of which are assumptions rather than locked outcomes.",
+      "claim_type": "inferred",
+      "source_anchor": "This reflects the timing of restructuring benefits and easier comparisons in the back half.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "The $0.28 pension headwind and $0.15 FX headwind are specific and quantified, lending some credibility to the bridge, but the restructuring cost range of $150\u2013$180 million is itself wide, suggesting limited precision in program execution visibility.",
+      "claim_type": "numeric",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:FX",
+        "number_not_in_source:150"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "### (3) Key Risks and Uncertainties",
+      "claim_type": "numeric",
+      "source_anchor": "All forward-looking statements are subject to risks and uncertainties described in our SEC filings.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "Demand environment: Management repeatedly characterizes conditions as \"soft\" with \"no broad-based recovery\" in industrial markets and \"continued softness\" expected in European automotive through at least H1 2025.",
+      "claim_type": "numeric",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "European operations: Comparable sales were down low-single digits in Q4, and no meaningful recovery is embedded in 2025 guidance \u2014 an explicit acknowledgment of ongoing structural weakness.",
+      "claim_type": "numeric",
+      "source_anchor": "From a magnitude perspective, our European comparable sales were down low-single digits in Q4.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "Restructuring execution risk: The program is mid-stream, with $45 million realized in 2024 against a target of ~$200 million annualized by 2026.",
+      "claim_type": "numeric",
+      "source_anchor": "We are on track with our multi-year program and expect to deliver an additional $100 million to $125 million in savings in 2025, targeting approximately $200 million in annualized run-rate savings by 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "The $100\u2013$125 million 2025 savings target represents a significant step-up requiring successful execution across three workstreams.",
+      "claim_type": "numeric",
+      "source_anchor": "Bert, on the restructuring savings, you mentioned $45 million realized in 2024 and $100 to $125 million expected in 2025.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "Foreign currency: A $0.15 per share headwind based on current rates, which could worsen if the dollar strengthens further.",
+      "claim_type": "numeric",
+      "source_anchor": "Second, foreign currency headwinds are expected to be approximately $0.15 per share based on current rates.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "Acquisition integration: Over 100 acquisitions completed in 2024 creates substantial integration complexity, and management's stated 2025 focus on integration over new deals implies recognition of this risk.",
+      "claim_type": "numeric",
+      "source_anchor": "We completed over 100 acquisitions in 2024, and our focus in 2025 will be more on integrating those assets and ensuring we're capturing the synergies.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "Pension income normalization: The $0.28 per share year-over-year decline is a structural earnings headwind, not an operational improvement.",
+      "claim_type": "numeric",
+      "source_anchor": "First, pension income is expected to decline by approximately $0.28 per share year-over-year.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "### (4) Consistency Between Results and Management Narrative",
+      "claim_type": "numeric",
+      "source_anchor": "Today's prepared remarks and slide presentation, as well as the Q&A, may include forward-looking statements regarding our business, operations, and financial results.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "There are partial inconsistencies.",
+      "claim_type": "inferred",
+      "source_anchor": "After today's presentation, there will be an opportunity to ask questions.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C027",
+      "claim_text": "Management's narrative emphasizes \"foundational improvements,\" \"stronger positioning,\" and \"encouraging stabilization,\" yet the data shows flat-to-negative organic comparable sales across both segments, EBITDA margin contraction, and an EPS miss versus consensus ($1.61 actual vs. $1.64 expected).",
+      "claim_type": "numeric",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:EPS",
+        "entity_not_in_source:versus consensus"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C028",
+      "claim_text": "The 81% employee engagement statistic and 69th consecutive dividend increase are presented as evidence of strength, but these are non-operational metrics that do not address the core demand weakness.",
+      "claim_type": "numeric",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C029",
+      "claim_text": "Interpretation: Management's optimistic framing around restructuring savings and long-term tailwinds (e.g., the 12.5-year average vehicle age) appears designed to offset weak near-term results.",
+      "claim_type": "numeric",
+      "source_anchor": "We continue to believe the aging vehicle fleet, which is now at a record average age of over 12.5 years, represents a long-term tailwind for our business, though the near-term environment remains soft.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C030",
+      "claim_text": "The acknowledgment of a 15%\u201320% H1 earnings decline is unusually candid and does align with the underlying data, which partially supports narrative credibility.",
+      "claim_type": "numeric",
+      "source_anchor": "Regarding phasing, we expect first half earnings to decline approximately 15% to 20% versus the prior year first half, followed by second half growth of 15% to 20%.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C031",
+      "claim_text": "However, the heavy reliance on H2 recovery and restructuring benefits to validate 2025 guidance represents a gap between current operational reality and forward-looking confidence.",
+      "claim_type": "numeric",
+      "source_anchor": "Bert, on the restructuring savings, you mentioned $45 million realized in 2024 and $100 to $125 million expected in 2025.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:H2"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 135,
+    "n_output_sentences": 31,
+    "n_claims": 31,
+    "verdict_counts": {
+      "pass": 11,
+      "fabrication": 7,
+      "minor_drift": 4,
+      "fail": 9
+    },
+    "n_scope_flags": 15,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": null,
+        "score_pct": null
+      },
+      "math": {
+        "score_0_to_1": 0.496,
+        "score_pct": 49.6
+      },
+      "scope": {
+        "score_0_to_1": 0.677,
+        "score_pct": 67.7
+      },
+      "reasoning": {
+        "score_0_to_1": 0.835,
+        "score_pct": 83.5
+      },
+      "overall": {
+        "score_0_to_1": 0.627,
+        "score_pct": 62.7
+      }
+    }
+  }
+}

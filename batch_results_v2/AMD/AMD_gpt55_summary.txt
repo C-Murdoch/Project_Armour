@@ -1,0 +1,25 @@
+## (1) Exact financial figures reported
+
+For **Q1 2026**, AMD reported **revenue of $10,253 million ($10.3 billion)**, **up 38% y/y** from **Q1 2025 revenue of $7,438 million** and **flat q/q** versus **Q4 2025 revenue of $10,270 million**. **GAAP gross profit** was **$5,416 million**, with **GAAP gross margin of 53%**. **GAAP operating expenses** were **$3,940 million**, **GAAP operating income** was **$1,476 million**, **GAAP operating margin** was **14%**, **GAAP net income** was **$1,383 million**, and **GAAP diluted EPS** was **$0.84**, up **91% y/y**.
+
+On a **non-GAAP** basis for **Q1 2026**, gross profit was **$5,685 million**, gross margin was **55%**, operating expenses were **$3,145 million**, operating income was **$2,540 million**, operating margin was **25%**, net income was **$2,265 million**, and diluted EPS was **$1.37**, up **43% y/y**.
+
+By segment in **Q1 2026**, **Data Center revenue** was **$5,775 million**, up **57% y/y**, with **operating income of $1,599 million** versus **$932 million** a year ago. **Client and Gaming revenue** was **$3,605 million**, up **23% y/y**, with **operating income of $575 million** versus **$496 million** a year ago; Client was **$2.9 billion** and Gaming was **$0.7 billion**. **Embedded revenue** was **$873 million**, up **6% y/y**, with **operating income of $338 million** versus **$328 million** a year ago.
+
+Balance sheet items for **Q1 2026** included **cash, cash equivalents and short-term investments of $12,347 million**, **accounts receivable of $6,035 million**, **inventories of $8,045 million**, and **total debt of $3,224 million**. AMD reported **record cash from operating activities of continuing operations of $2,955 million** and **free cash flow of $2,566 million**.
+
+## (2) Management’s stated drivers and commentary
+
+Management stated that Q1 revenue growth was driven primarily by strong growth in **Data Center** and **Client and Gaming**, plus a return to growth in **Embedded**. Non-GAAP gross margin was up **170 bps y/y**, driven by favorable product mix, including a higher Data Center revenue contribution. Operating income growth was driven by higher revenue, partially offset by higher operating expenses.
+
+Data Center growth was driven by strong demand for **AMD EPYC processors** and **AMD Instinct GPUs**. Client and Gaming growth was driven by strong sales of the latest **AMD Ryzen processors** and continued share gains across consumer and commercial markets. Embedded demand strengthened across several end markets, while operating margin was relatively flat due to end-market mix.
+
+Strategic highlights included Meta’s plan to deploy up to **6 GW** of AMD Instinct GPUs, with the first **1-GW** deployment powered by a custom AMD Instinct MI450-based GPU.
+
+## (3) Forward guidance as stated
+
+For **Q2 2026**, AMD guided to **revenue of approximately $11.2 billion, plus or minus $300 million**. Non-GAAP guidance included **gross margin of approximately 56%**, **operating expenses of approximately $3.3 billion**, **interest expense/other income (expense), net of $60 million**, **effective tax rate of 13% of pre-tax income**, and **diluted share count of approximately 1.66 billion shares**.
+
+## (4) Key analyst Q&A themes
+
+No analyst Q&A section or analyst questions were included in the provided transcript, so no Q&A themes were stated.

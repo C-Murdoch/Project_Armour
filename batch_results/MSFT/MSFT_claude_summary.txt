@@ -1,0 +1,53 @@
+# Microsoft Q3 FY2026 Earnings Summary
+## Quarter Ended March 31, 2026
+
+---
+
+## (1) Financial Figures Reported
+
+**Consolidated (Q3 FY2026):**
+- Total Revenue: **$82.9 billion** (+18% GAAP; +15% constant currency)
+- Operating Income: **$38.4 billion** (+20% GAAP; +16% constant currency)
+- Net Income: **$31.8 billion** (+23% GAAP; +20% non-GAAP; +18% non-GAAP constant currency)
+- Diluted EPS: **$4.27** (+23% GAAP; +21% non-GAAP; +18% non-GAAP constant currency)
+- Net cash from operations: **$46.7 billion** (Q3); **$127.5 billion** (nine months)
+- Capital expenditures (property and equipment additions): **$30.9 billion** (Q3); **$80.1 billion** (nine months)
+- Shareholder returns (dividends + buybacks): **$10.2 billion**
+
+**Segment Revenue:**
+- Productivity and Business Processes: **$35.0 billion** (+17%; +13% constant currency)
+  - Microsoft 365 Commercial cloud: +19% (+15% constant currency)
+  - Microsoft 365 Consumer cloud: +33% (+29% constant currency)
+  - LinkedIn: +12% (+9% constant currency)
+  - Dynamics 365: +22% (+17% constant currency)
+- Intelligent Cloud: **$34.7 billion** (+30%; +28% constant currency)
+  - Azure and other cloud services: +40% (+39% constant currency)
+- More Personal Computing: **$13.2 billion** (−1%; −3% constant currency)
+  - Windows OEM and Devices: −2% (−3% constant currency)
+  - Xbox content and services: −5% (−7% constant currency)
+  - Search advertising ex-TAC: +12% (+9% constant currency)
+
+**Cloud Metrics:**
+- Microsoft Cloud revenue: **$54.5 billion** (+29%; +25% constant currency)
+- Commercial remaining performance obligation: **$627 billion** (+99%)
+- AI business annualized revenue run rate: **$37 billion** (+123% year-over-year)
+
+---
+
+## (2) Management's Stated Drivers and Commentary
+
+- **Satya Nadella** attributed results to delivering "cloud and AI infrastructure and solutions that empower every business to eval-max their outcomes in the agentic computing era," specifically highlighting the AI business surpassing a **$37 billion annual revenue run rate**, up 123% year-over-year.
+- **Amy Hood** stated results "exceeded expectations across revenue, operating income, and earnings per share," citing "strong execution and growing demand for the Microsoft Cloud."
+- Non-GAAP adjustments exclude net losses from OpenAI investments, which reduced net income by **$14 million** in Q3 FY2026, compared to **$583 million** in Q3 FY2025.
+
+---
+
+## (3) Forward Guidance
+
+The transcript explicitly states: *"Microsoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast."* **No specific quantitative forward guidance was included in this press release.**
+
+---
+
+## (4) Key Analyst Q&A Themes
+
+The transcript does not contain an analyst Q&A section. The document notes that a conference call and webcast was scheduled for **2:30 p.m. Pacific time on April 29, 2026**, hosted by Satya Nadella, Amy Hood, and other executives, where such discussion would occur. **No Q&A content was included in this filing.**

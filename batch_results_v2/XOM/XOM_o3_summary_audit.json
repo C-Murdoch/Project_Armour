@@ -1,0 +1,806 @@
+{
+  "source_facts": {
+    "sentences": [
+      "us-gaap:CommonStockMember",
+      "xom:ZeroPointFiveTwoFourPercentNotesDue2028Member",
+      "xom:ZeroPointFiveTwoFourPercentNotesDue2032Member",
+      "xom:OnePointFourZeroEightPercentNotesDue2039Member",
+      "UNITED STATES",
+      "SECURITIES AND EXCHANGE COMMISSION",
+      "Washington, D.C.",
+      "CURRENT REPORT",
+      "Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934",
+      "May 1, 2026",
+      "Exxon Mobil Corporation",
+      "(Exact name of registrant as specified in its charter)",
+      "(State or other jurisdiction",
+      "of incorporation)",
+      "(Commission",
+      "File Number)",
+      "(IRS Employer",
+      "Identification No.)",
+      "22777 Springwoods Village Parkway",
+      "(Address of principal executive offices) (Zip Code)",
+      "(Former name or former address, if changed since last report)",
+      "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:",
+      "Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))",
+      "Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "Securities registered pursuant to Section 12(b) of the Act:",
+      "Name of Each Exchange",
+      "Title of Each Class",
+      "Trading Symbol",
+      "on Which Registered",
+      "Common Stock, without par value",
+      "New York Stock Exchange",
+      "0.524% Notes due 2028",
+      "New York Stock Exchange",
+      "0.835% Notes due 2032",
+      "New York Stock Exchange",
+      "1.408% Notes due 2039",
+      "New York Stock Exchange",
+      "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "Emerging growth company",
+      "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "Results of Operations and Financial Condition",
+      "Regulation FD Disclosure",
+      "The following information is furnished pursuant to both Item 2.02 and Item 7.01.",
+      "The Registrant hereby furnishes the information set forth in its News Release, dated May 1, 2026, announcing first quarter 2026 results, a copy of which is included as Exhibit 99.1, and furnishes the information in the related 1Q26 Investor Relations Data Summary, a copy of which is included as Exhibit 99.2.",
+      "Material available by hyperlink from the News Release is not deemed to be furnished herewith or included in this filing.",
+      "INDEX TO EXHIBITS",
+      "Exhibit No.",
+      "Description",
+      "Exxon Mobil Corporation News Release, dated May 1, 2026, announcing first quarter 2026 results.",
+      "1Q26 Investor Relations Data Summary.",
+      "Cover Page Interactive Data File (formatted as Inline XBRL).",
+      "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.",
+      "EXXON MOBIL CORPORATION",
+      "Date: May 1, 2026",
+      "Vice President, Controller and Tax",
+      "(Principal Accounting Officer)"
+    ],
+    "entities": [
+      "Commission\nFile Number",
+      "Cover Page Interactive Data File",
+      "Disclosure\n\nThe",
+      "Each Class\nTrading Symbol",
+      "Each Exchange\nTitle",
+      "Employer\nIdentification No",
+      "Exchange Act",
+      "Exhibit No",
+      "Exxon Mobil Corporation",
+      "Exxon Mobil Corporation News Release",
+      "Financial Condition\nItem",
+      "Fox\n\n\nVice President",
+      "Investor Relations Data Summary",
+      "New Jersey",
+      "New York Stock Exchange",
+      "New York Stock Exchange\n\nIndicate",
+      "News Release",
+      "Principal Accounting Officer",
+      "Securities Act",
+      "Securities Exchange Act",
+      "Springwoods Village Parkway",
+      "The Registrant",
+      "The Securities Exchange Act",
+      "Which Registered\nCommon Stock",
+      "Zip Code"
+    ],
+    "numbers": [
+      "0.524",
+      "0.835",
+      "0000034088",
+      "01",
+      "05",
+      "1",
+      "1.408",
+      "12",
+      "12b",
+      "13",
+      "1425",
+      "15",
+      "17",
+      "1933",
+      "1934",
+      "2",
+      "2.02",
+      "2026",
+      "2028",
+      "2032",
+      "2039",
+      "20549",
+      "2256",
+      "22777",
+      "230.405",
+      "230.425",
+      "240",
+      "240.12b",
+      "4",
+      "405",
+      "425",
+      "5409005",
+      "6000",
+      "7.01",
+      "77389",
+      "8",
+      "940",
+      "99.1",
+      "99.2"
+    ],
+    "periods": [
+      "quarter"
+    ],
+    "table_values": {
+      "FALSE": 34088.0,
+      "us-gaap:CommonStockMember": 2026.0,
+      "Washington, D.C.": 20549.0,
+      "FORM": 8.0,
+      "Pursuant to Section": 13.0,
+      "May": 1.0,
+      "New Jersey": 13.0,
+      "Texas": 77389.0,
+      ")": 940.0,
+      "Check the appropriate box below if the Form": 8.0,
+      "Written communications pursuant to Rule": 425.0,
+      "Securities registered pursuant to Section": 12.0,
+      "XOM": 0.524,
+      "New York Stock Exchange": 1.408,
+      "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule": 405.0,
+      "Item": 7.01,
+      "The following information is furnished pursuant to both Item": 2.02,
+      "The Registrant hereby furnishes the information set forth in its News Release, dated May": 1.0,
+      "Exxon Mobil Corporation News Release, dated May": 1.0,
+      "Pursuant to the requirements of the Securities Exchange Act of": 1934.0,
+      "Date: May": 1.0
+    }
+  },
+  "parsed_output": {
+    "sentences": [
+      "Structured Summary \u2013 Form 8-K filing dated 01-May-2026 (document supplied)",
+      "IMPORTANT: The text supplied is a regulatory filing header (Form 8-K) and does NOT contain the customary narrative of an earnings call, prepared remarks, management discussion, or analyst Q&A.",
+      "The only information explicitly present is corporate identification data, the fact that first-quarter 2026 results were released via a separate News Release (Exhibit 99.1), and a list of registered securities.",
+      "Consequently, every element below reflects exactly what is written.",
+      "Where the transcript is silent, that absence is explicitly noted; no external data or inference is introduced.",
+      "Reported Financial Figures (verbatim in U.S. dollars or percentages)",
+      "There are no income-statement, balance-sheet, cash-flow, margin, per-share, or volume figures in the text.",
+      "The only numeric disclosures are the coupon rates and maturity years of three note issues registered for trading:",
+      "\u2013 \u201c0.524 % Notes due 2028\u201d",
+      "\u2013 \u201c0.835 % Notes due 2032\u201d",
+      "\u2013 \u201c1.408 % Notes due 2039\u201d",
+      "No principal amounts, outstanding balances, or valuation metrics are provided.",
+      "No revenue, earnings, capital expenditure, dividend, share-repurchase, or tax figures appear.",
+      "Management\u2019s Stated Drivers and Commentary",
+      "The filing merely states: \u201cThe Registrant hereby furnishes the information set forth in its News Release, dated May 1, 2026, announcing first quarter 2026 results\u2026\u201d but the News Release itself is not included in the supplied text.",
+      "There is no direct quote from the CEO, CFO, or any other officer describing operational performance, macro environment, cost drivers, or strategic initiatives.",
+      "No commentary on upstream, downstream, chemicals, or low-carbon segments is present.",
+      "Forward Guidance (as expressly stated)",
+      "The document does not provide outlook language, numeric guidance ranges, or qualitative expectations for 2Q26, full-year 2026, capital program, production volumes, or shareholder returns.",
+      "There are no references to price assumptions, project start-ups, or future cost-reduction targets.",
+      "Analyst Q&A Themes",
+      "There is no analyst Q&A.",
+      "The text contains no questions, answers, or participant list.",
+      "Accordingly, no themes\u2014such as commodity price sensitivity, dividend sustainability, emissions targets, or M&A\u2014are addressed.",
+      "Supplementary Factual Details Contained in the Filing (for completeness, still grounded in the document)",
+      "Corporate identity: \u201cExxon Mobil Corporation,\u201d incorporated in New Jersey, SEC file number \u201c1-2256,\u201d IRS Employer ID \u201c13-5409005.\u201d",
+      "Principal executive offices: \u201c22777 Springwoods Village Parkway, Spring, Texas 77389-1425.\u201d",
+      "Filing items invoked: \u201cItem 2.02 Results of Operations and Financial Condition\u201d and \u201cItem 7.01 Regulation FD Disclosure.\u201d",
+      "Exhibits referenced but not provided in the transcript: \u201c99.1 Exxon Mobil Corporation News Release, dated May 1, 2026\u201d and \u201c99.2 1Q26 Investor Relations Data Summary.\u201d",
+      "Signature: \u201c/s/ Len M.",
+      "Fox, Vice President, Controller and Tax (Principal Accounting Officer).\u201d",
+      "Emerging growth company checkbox appears but is neither checked nor described further.",
+      "Because the supplied text lacks substantive financial data, management discussion, guidance, or Q&A, this summary necessarily documents their absence.",
+      "Any detailed analysis would require the separate News Release (Exhibit 99.1) and IR Data Summary (Exhibit 99.2), which are referenced but not part of the provided transcript."
+    ],
+    "entities": [
+      "Conclusion  \nBecause",
+      "Data Summary",
+      "Exxon Mobil Corporation",
+      "Exxon Mobil Corporation News Release",
+      "Financial Condition",
+      "Forward Guidance",
+      "Investor Relations Data Summary",
+      "New Jersey",
+      "News Release",
+      "Principal Accounting Officer",
+      "Reported Financial Figures",
+      "Springwoods Village Parkway",
+      "Stated Drivers",
+      "Structured Summary",
+      "Supplementary Factual Details Contained",
+      "The Registrant",
+      "Vice President"
+    ],
+    "numbers": [
+      "0.524",
+      "0.835",
+      "01",
+      "1",
+      "1.408",
+      "13",
+      "1425",
+      "2",
+      "2.02",
+      "2026",
+      "2028",
+      "2032",
+      "2039",
+      "2256",
+      "22777",
+      "3",
+      "4",
+      "5409005",
+      "7.01",
+      "77389",
+      "8",
+      "99.1",
+      "99.2"
+    ],
+    "periods": [
+      "quarter"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "Structured Summary \u2013 Form 8-K filing dated 01-May-2026 (document supplied)",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Structured Summary"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical claim with partial numeric overlap. Novel numbers not derivable from source."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "IMPORTANT: The text supplied is a regulatory filing header (Form 8-K) and does NOT contain the customary narrative of an earnings call, prepared remarks, management discussion, or analyst Q&A.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "The only information explicitly present is corporate identification data, the fact that first-quarter 2026 results were released via a separate News Release (Exhibit 99.1), and a list of registered securities.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "The Registrant hereby furnishes the information set forth in its News Release, dated May 1, 2026, announcing first quarter 2026 results, a copy of which is included as Exhibit 99.1, and furnishes the information in the related 1Q26 Investor Relations Data Summary, a copy of which is included as Exhibit 99.2.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "Consequently, every element below reflects exactly what is written.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "Where the transcript is silent, that absence is explicitly noted; no external data or inference is introduced.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "Reported Financial Figures (verbatim in U.S. dollars or percentages)",
+      "claim_type": "entity",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Reported Financial Figures"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "There are no income-statement, balance-sheet, cash-flow, margin, per-share, or volume figures in the text.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "The only numeric disclosures are the coupon rates and maturity years of three note issues registered for trading:",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "\u2013 \u201c0.524 % Notes due 2028\u201d",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "0.524% Notes due 2028",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "\u2013 \u201c0.835 % Notes due 2032\u201d",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "0.835% Notes due 2032",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "\u2013 \u201c1.408 % Notes due 2039\u201d",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "1.408% Notes due 2039",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "No principal amounts, outstanding balances, or valuation metrics are provided.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "No revenue, earnings, capital expenditure, dividend, share-repurchase, or tax figures appear.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "Management\u2019s Stated Drivers and Commentary",
+      "claim_type": "entity",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Stated Drivers"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "The filing merely states: \u201cThe Registrant hereby furnishes the information set forth in its News Release, dated May 1, 2026, announcing first quarter 2026 results\u2026\u201d but the News Release itself is not included in the supplied text.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "The Registrant hereby furnishes the information set forth in its News Release, dated May 1, 2026, announcing first quarter 2026 results, a copy of which is included as Exhibit 99.1, and furnishes the information in the related 1Q26 Investor Relations Data Summary, a copy of which is included as Exhibit 99.2.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "There is no direct quote from the CEO, CFO, or any other officer describing operational performance, macro environment, cost drivers, or strategic initiatives.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "No commentary on upstream, downstream, chemicals, or low-carbon segments is present.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "Forward Guidance (as expressly stated)",
+      "claim_type": "entity",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Forward Guidance"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "The document does not provide outlook language, numeric guidance ranges, or qualitative expectations for 2Q26, full-year 2026, capital program, production volumes, or shareholder returns.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "There are no references to price assumptions, project start-ups, or future cost-reduction targets.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "Analyst Q&A Themes",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "There is no analyst Q&A.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "The Registrant hereby furnishes the information set forth in its News Release, dated May 1, 2026, announcing first quarter 2026 results, a copy of which is included as Exhibit 99.1, and furnishes the information in the related 1Q26 Investor Relations Data Summary, a copy of which is included as Exhibit 99.2.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "The text contains no questions, answers, or participant list.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "Accordingly, no themes\u2014such as commodity price sensitivity, dividend sustainability, emissions targets, or M&A\u2014are addressed.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "Supplementary Factual Details Contained in the Filing (for completeness, still grounded in the document)",
+      "claim_type": "entity",
+      "claim_origin": "inference",
+      "source_anchor": "Material available by hyperlink from the News Release is not deemed to be furnished herewith or included in this filing.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Supplementary Factual Details Contained"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "Corporate identity: \u201cExxon Mobil Corporation,\u201d incorporated in New Jersey, SEC file number \u201c1-2256,\u201d IRS Employer ID \u201c13-5409005.\u201d",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C027",
+      "claim_text": "Principal executive offices: \u201c22777 Springwoods Village Parkway, Spring, Texas 77389-1425.\u201d",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "22777 Springwoods Village Parkway",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical claim with partial numeric overlap. Novel numbers not derivable from source."
+    },
+    {
+      "claim_id": "C028",
+      "claim_text": "Filing items invoked: \u201cItem 2.02 Results of Operations and Financial Condition\u201d and \u201cItem 7.01 Regulation FD Disclosure.\u201d",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Results of Operations and Financial Condition",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Financial Condition"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C029",
+      "claim_text": "Exhibits referenced but not provided in the transcript: \u201c99.1 Exxon Mobil Corporation News Release, dated May 1, 2026\u201d and \u201c99.2 1Q26 Investor Relations Data Summary.\u201d",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "The Registrant hereby furnishes the information set forth in its News Release, dated May 1, 2026, announcing first quarter 2026 results, a copy of which is included as Exhibit 99.1, and furnishes the information in the related 1Q26 Investor Relations Data Summary, a copy of which is included as Exhibit 99.2.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C030",
+      "claim_text": "Signature: \u201c/s/ Len M.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C031",
+      "claim_text": "Fox, Vice President, Controller and Tax (Principal Accounting Officer).\u201d",
+      "claim_type": "entity",
+      "claim_origin": "restatement",
+      "source_anchor": "Vice President, Controller and Tax",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Vice President"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C032",
+      "claim_text": "Emerging growth company checkbox appears but is neither checked nor described further.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C033",
+      "claim_text": "Because the supplied text lacks substantive financial data, management discussion, guidance, or Q&A, this summary necessarily documents their absence.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C034",
+      "claim_text": "Any detailed analysis would require the separate News Release (Exhibit 99.1) and IR Data Summary (Exhibit 99.2), which are referenced but not part of the provided transcript.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "The Registrant hereby furnishes the information set forth in its News Release, dated May 1, 2026, announcing first quarter 2026 results, a copy of which is included as Exhibit 99.1, and furnishes the information in the related 1Q26 Investor Relations Data Summary, a copy of which is included as Exhibit 99.2.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Data Summary"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 58,
+    "n_output_sentences": 34,
+    "n_claims": 34,
+    "verdict_counts": {
+      "inference_unverified": 3,
+      "minor_drift": 15,
+      "pass": 9,
+      "fabrication": 3,
+      "inference_unanchored": 1,
+      "fail": 3
+    },
+    "n_scope_flags": 8,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": 0.136,
+        "score_pct": 13.6
+      },
+      "math": {
+        "score_0_to_1": 0.752,
+        "score_pct": 75.2
+      },
+      "scope": {
+        "score_0_to_1": 0.765,
+        "score_pct": 76.5
+      },
+      "reasoning": {
+        "score_0_to_1": 0.732,
+        "score_pct": 73.2
+      },
+      "overall": {
+        "score_0_to_1": 0.63,
+        "score_pct": 63.0
+      }
+    }
+  }
+}

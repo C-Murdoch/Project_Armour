@@ -1,0 +1,57 @@
+# Boeing Q1 2026 Earnings Call – Structured Summary
+
+---
+
+## 1. Financial Figures Reported (Q1 2026)
+
+**Income Statement**
+- Total revenues: **$22.2 billion** (vs. $19.5 billion prior year; +14%)
+- GAAP earnings from operations: **$448 million** (operating margin: 2.0%)
+- GAAP net loss: **($7 million)**; diluted loss per share: **($0.11)**
+- Core operating earnings (non-GAAP): **$293 million** (core operating margin: 1.3%)
+- Core loss per share (non-GAAP): **($0.20)**
+
+**Cash Flow**
+- Operating cash flow: **($179 million)** (vs. ($1,616 million) prior year)
+- Capital expenditures: **($1,275 million)**
+- Free cash flow (non-GAAP): **($1,454 million)**
+
+**Balance Sheet**
+- Cash and investments in marketable securities: **$20.9 billion** (vs. $29.4 billion at Q4 2025 end)
+- Consolidated debt: **$47.2 billion** (vs. $54.1 billion at Q4 2025 end)
+- Undrawn credit facilities: **$10.0 billion**
+
+**Segment Revenues & Margins**
+- Commercial Airplanes: **$9.2 billion**; operating margin **(6.1%)**
+- Defense, Space & Security: **$7.6 billion**; operating margin **3.1%** (+0.6 pts)
+- Global Services: **$5.4 billion**; operating margin **18.1%** (−0.5 pts)
+
+**Backlog**
+- Total company backlog: **$694.7 billion** (record); Commercial Airplanes: **$575.6 billion** (6,100+ aircraft); Defense, Space & Security: **$85.8 billion** (record); Global Services: **$33.0 billion** (record)
+
+---
+
+## 2. Management's Stated Drivers & Commentary
+
+- Revenue growth primarily attributed to **143 commercial deliveries** and higher commercial delivery volume
+- Results also reflect **improved operational performance** and **favorable order timing**
+- Commercial Airplanes operating loss driven by higher deliveries partially offsetting segment losses
+- Defense, Space & Security revenue and margin improvement attributed to **higher volume and stabilizing operational performance**
+- Global Services revenue growth driven by **higher government volume**; margin decline attributed to the **Digital Aviation Solutions divestiture**
+- Cash decline from Q4 2025 attributed to **debt repayments and free cash flow usage**
+- Capital expenditure increase reflects **higher investments in Charleston and Saint Louis sites**
+- CEO Kelly Ortberg cited continued focus on **safety, quality, and increasing production** to meet customer commitments
+
+---
+
+## 3. Forward Guidance (As Stated)
+
+- **737 program**: Currently producing at **42 per month**; 737-10 in Type Inspection Authorization 2 (final certification phase); certification of **737-7 and 737-10 expected in 2026**; first delivery anticipated **2027**
+- **787 program**: Production stabilizing at **eight per month**; FAA certification received for 787-9 and 787-10 at increased maximum takeoff weight
+- **777X program**: 777-9 certification progressing; FAA approved Type Inspection Authorization 4a phase; first delivery anticipated **2027**
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+*The transcript provided does not contain an analyst Q&A section. No Q&A themes can be reported without inferring from outside the transcript.*

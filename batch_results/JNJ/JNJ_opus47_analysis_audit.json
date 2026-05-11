@@ -1,0 +1,1141 @@
+{
+  "source_facts": {
+    "sentences": [
+      "a2026q1exhibit991.htm",
+      "Exhibit 99.1",
+      "media-relations@its.jnj.com",
+      "investor-relations@its.jnj.com",
+      "For immediate release",
+      "Johnson & Johnson reports Q1 2026 results, raises 2026 outlook",
+      "\u20222026 First-Quarter reported sales growth of 9.9% to $24.1 Billion with operational growth of 6.4% and adjusted operational growth of 5.3%",
+      "\u20222026 First-Quarter earnings per share (EPS) of $2.14 and adjusted EPS of $2.70",
+      "\u2022Company increases 2026 guidance with estimated reported sales of $100.8 Billion or 7.0% at the midpoint, and adjusted EPS4 of $11.55 or 7.1% at the midpoint",
+      "\u2022Solidifying path to double-digit growth by the end of the decade, with significant progress for patients with the approvals of ICOTYDE the first-and-only targeted oral peptide for plaque psoriasis, TECVAYLI plus DARZALEX FASPRO as early as second line for patients with relapsed/refractory multiple myeloma, VARIPULSE Pro in Europe with a new pulse sequence that is now 5 times faster, and TECNIS PureSee Intraocular Lens for U.S.",
+      "Cataract Patients",
+      "\u2022Company announces planned Enterprise Business Review for December 8, 2026",
+      "New Brunswick, N.J. (April 14, 2026) \u2013 Johnson & Johnson (NYSE: JNJ) today announced results for first-quarter 2026. \u201cJohnson & Johnson had a strong start to 2026 and is delivering on its promise for a year of accelerated growth and impact,\u201d said Joaquin Duato, Chairman and Chief Executive Officer, Johnson & Johnson. \u201cThe depth and strength of our portfolio and pipeline is unrivaled and our relentless focus on innovation delivered multiple game-changing approvals this quarter, including ICOTYDE in the U.S. for moderate to severe plaque psoriasis and VARIPULSE Pro in Europe.",
+      "These advancements have the potential to transform patient outcomes and create sustainable, long-term value for shareholders.\u201d",
+      "Overall financial results",
+      "($ in Millions, except EPS)",
+      "Reported Sales",
+      "Net Earnings",
+      "EPS (diluted)",
+      "Non-GAAP ($ in Millions, except EPS)",
+      "Operational Sales1,2",
+      "Adjusted Operational Sales1,3",
+      "Adjusted Net Earnings1,4",
+      "Adjusted EPS (diluted)1,4",
+      "Free Cash Flow5,6",
+      "1Non-GAAP financial measure; refer to reconciliations of non-GAAP financial measures included in accompanying schedules",
+      "2Excludes the impact of translational currency",
+      "3Excludes the net impact of acquisitions and divestitures and translational currency",
+      "4Excludes intangible amortization expense and special items",
+      "5Non-GAAP measure; defined as cash flow from operating activities, less additions to property, plant and equipment.",
+      "Cash flow from operations, the most directly comparable GAAP financial measure, will be included in subsequent SEC filings.",
+      "6First-quarter 2026 is estimated as of April 14, 2026",
+      "Note: values may have been rounded",
+      "Regional sales results",
+      "($ in Millions)",
+      "Operational1,2",
+      "Operational1,3",
+      "International",
+      "1Non-GAAP financial measure; refer to reconciliations of non-GAAP financial measures included in accompanying schedules",
+      "2Excludes the impact of translational currency",
+      "3Excludes the net impact of acquisitions and divestitures and translational currency",
+      "Note: values may have been rounded",
+      "Segment sales results",
+      "($ in Millions)",
+      "Operational1,2",
+      "Operational1,3",
+      "Innovative Medicine",
+      "1Non-GAAP financial measure; refer to reconciliations of non-GAAP financial measures included in accompanying schedules",
+      "2Excludes the impact of translational currency",
+      "3Excludes the net impact of acquisitions and divestitures and translational currency",
+      "Note: values may have been rounded",
+      "First-Quarter 2026 segment commentary:",
+      "Operational sales reflected below excludes the impact of translational currency.",
+      "Innovative Medicine",
+      "Innovative Medicine worldwide operational sales grew 7.4%, with net acquisitions and divestitures positively impacting growth by 1.8% primarily due to CAPLYTA.",
+      "Growth was driven primarily by DARZALEX, CARVYKTI, ERLEADA, and RYBREVANT/LAZCLUZE in Oncology, TREMFYA in Immunology, and SPRAVATO in Neuroscience.",
+      "Growth was partially offset by an approximate (920) basis points impact from STELARA in Immunology, as well as IMBRUVICA in Oncology.",
+      "MedTech worldwide operational sales grew 4.6%, with divestitures negatively impacting growth by 0.1%.",
+      "Growth was driven primarily by electrophysiology products, Abiomed, and Shockwave in Cardiovascular, as well as trauma in Orthopaedics.",
+      "Full-year 2026 guidance:",
+      "Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings, unusual gains and losses, acquisition-related expenses, and purchase accounting fair value adjustments without unreasonable effort.",
+      "These items are uncertain, depend on various factors, and could be material to Johnson & Johnson's results computed in accordance with GAAP.",
+      "($ in Billions, except EPS)",
+      "January 2026",
+      "Adjusted Operational Sales1,2",
+      "Prior Year / Mid-point",
+      "5.6% \u2013 6.6% / 6.1%",
+      "5.4% \u2013 6.4% / 5.9%",
+      "Operational Sales2 / Mid-point",
+      "Prior Year / Mid-point",
+      "$99.7B \u2013 $100.7B / $100.2B",
+      "5.9% \u2013 6.9% / 6.4%",
+      "$99.5B \u2013 $100.5B / $100.0B",
+      "5.7% \u2013 6.7% / 6.2%",
+      "Estimated Reported Sales3/ Mid-point",
+      "Prior Year / Mid-point",
+      "$100.3B \u2013 $101.3B / $100.8B",
+      "6.5% \u2013 7.5% / 7.0%",
+      "$100.0B \u2013 $101.0B / $100.5B",
+      "6.2% \u2013 7.2% / 6.7%",
+      "Adjusted Operational EPS (Diluted)2,4 / Mid-point",
+      "Prior Year / Mid-point",
+      "$11.30 \u2013 $11.50 / $11.40",
+      "4.7% \u2013 6.7% / 5.7%",
+      "$11.28 \u2013 $11.48 / $11.38",
+      "4.5% \u2013 6.5% / 5.5%",
+      "Adjusted EPS (Diluted)3,4 / Mid-point",
+      "Prior Year / Mid-point",
+      "$11.45 \u2013 $11.65 / $11.55",
+      "6.1% \u2013 8.1% / 7.1%",
+      "$11.43 \u2013 $11.63 / $11.53",
+      "5.9% \u2013 7.9% / 6.9%",
+      "1Non-GAAP financial measure; excludes the net impact of acquisitions and divestitures",
+      "2Non-GAAP financial measure; excludes the impact of translational currency",
+      "3Calculated using Euro Average Rate: April 2026 = $1.17 and January 2026 = $1.17 (Illustrative purposes only)",
+      "4Non-GAAP financial measure; excludes intangible amortization expense and special items",
+      "Note: percentages may have been rounded",
+      "Other modeling considerations will be provided on the webcast.",
+      "The information contained in this section should be read together with Johnson & Johnson\u2019s other disclosures filed with the Securities and Exchange Commission, including its Current Reports on Form 8-K, Quarterly Reports on Form 10-Q and Annual Reports on Form 10-K.",
+      "Copies of these filings are available online at www.sec.gov, www.jnj.com or on request from Johnson & Johnson.",
+      "The reader is also encouraged to review all other news releases and information available in the Investor Relations section of the company\u2019s website at Investor News, as well as Innovative Medicine Newsroom, MedTech News & Events, and www.factsabouttalc.com.",
+      "Johnson & Johnson Announces FDA Approval of TECNIS PureSee Intraocular Lens, a Breakthrough Solution for U.S.",
+      "Cataract Patients",
+      "Press Release",
+      "Johnson & Johnson Announces U.S.",
+      "FDA Approval of TECVAYLI plus DARZALEX FASPRO for Relapsed/Refractory Multiple Myeloma, Offering a Potential New Standard of Care as Early as Second Line",
+      "Press Release",
+      "Johnson & Johnson therapy nipocalimab granted U.S.",
+      "FDA Fast Track designation in systemic lupus erythematosus (SLE)",
+      "Press Release",
+      "Johnson & Johnson seeks FDA approval of IMAAVY (nipocalimab-aahu) as the first-ever FDA-approved treatment for warm autoimmune hemolytic anemia (wAIHA)",
+      "Press Release",
+      "RYBREVANT FASPRO (amivantamab and hyaluronidase-lpuj) receives U.S.",
+      "FDA Breakthrough Therapy Designation for patients with advanced head and neck cancer",
+      "Press Release",
+      "FDA approves RYBREVANT FASPRO (amivantamab and hyaluronidase-lpuj) as the only EGFR-targeted therapy that can be administered once a month",
+      "Press Release",
+      "DARZALEX FASPRO-based quadruplet regimen approved in the U.S. for newly diagnosed patients with multiple myeloma who are transplant ineligible",
+      "Press Release",
+      "Data Releases",
+      "Johnson & Johnson Highlights Favorable 12-Month Interim Results for the VARIPULSE Platform at EHRA 20261",
+      "Press Release",
+      "Johnson & Johnson Showcases New Clinical Data for TECNIS PureSee IOL at ASCRS 2026 Demonstrating Excellent Contrast Sensitivity and Extended Range of Vision1",
+      "Press Release",
+      "STEMI DTU Randomized Control Trial Demonstrates for the First Time that a Combination of Delayed Reperfusion and Left Ventricular Unloading Does Not Increase Myocardial Infarct Size",
+      "Press Release",
+      "ICOTYDE (icotrokinra) one-year results confirm lasting skin clearance and favorable safety profile in once\u2011daily pill for plaque psoriasis",
+      "Press Release",
+      "Johnson & Johnson highlights promising first-in-human Erda-iDRS (formerly TAR-210) results in intermediate-risk non-muscle-invasive bladder cancer",
+      "Press Release",
+      "Early study results from Johnson & Johnson show promising antitumor activity with combination of pasritamig and docetaxel in advanced prostate cancer",
+      "Press Release",
+      "TREMFYA (guselkumab) long-term data show sustained clinical and endoscopic remission in ulcerative colitis through 3 years",
+      "Press Release",
+      "RYBREVANT FASPRO (amivantamab and hyaluronidase-lpuj) plus immunotherapy shows strong clinical benefit with 56 percent overall response rate in first-line recurrent or metastatic head and neck cancer",
+      "Press Release",
+      "Johnson & Johnson Presents Early Outcomes from the OMNY-AF Pilot Study at 2026 AF Symposium",
+      "Press Release",
+      "Real-world head-to-head analysis shows 51% reduction in risk of death for patients with metastatic castration-sensitive prostate cancer treated with ERLEADA (apalutamide) versus darolutamide without docetaxel through 24 months",
+      "Press Release",
+      "Product Launch",
+      "Johnson & Johnson Advances Pulsed Field Ablation Portfolio with the Launch of VARIPULSE Pro in Europe1",
+      "Press Release",
+      "FDA approval of ICOTYDE (icotrokinra) ushers in new era for first-line systemic treatment of plaque psoriasis with a targeted oral peptide",
+      "Press Release",
+      "Johnson & Johnson Expands U.S.",
+      "Footprint with more than $1 Billion Investment in Next Generation Cell Therapy Manufacturing Facility in Pennsylvania",
+      "Press Release",
+      "1Subsequent to the quarter",
+      "Johnson & Johnson will conduct a conference call with investors to discuss this earnings release today at 8:30 a.m., Eastern Time.",
+      "A simultaneous webcast of the call for investors and other interested parties may be accessed by visiting the Johnson & Johnson website.",
+      "A replay and podcast will be available approximately two hours after the live webcast in the Investor Relations section of the company's website at events-and-presentations.",
+      "At Johnson & Johnson, we believe health is everything.",
+      "Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal.",
+      "Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity.",
+      "Learn more at www.jnj.com.",
+      "\u201cOperational sales growth\u201d excluding the impact of translational currency, \u201cadjusted operational sales growth\u201d excluding the net impact of acquisitions and divestitures and translational currency, as well as \u201cadjusted net earnings\u201d, \u201cadjusted diluted earnings per share\u201d and \u201cadjusted operational diluted earnings per share\u201d excluding after-tax intangible amortization expense and special items, are non-GAAP financial measures and should not be considered replacements for, and should be read together with, the most comparable GAAP financial measures.",
+      "Except for guidance measures, reconciliations of these non-GAAP financial measures to the most directly comparable GAAP financial measures can be found in the accompanying financial schedules of the earnings release and the Investor Relations section of the company's website at quarterly results.",
+      "Copies of the financial schedules accompanying this earnings release are available on the company\u2019s website at quarterly results.",
+      "These schedules include supplementary sales data, a condensed consolidated statement of earnings, reconciliations of non-GAAP financial measures, and sales of key products/franchises.",
+      "Additional information on Johnson & Johnson, including adjusted income before tax by segment, an Innovative Medicine pipeline of selected compounds in late stage development and a copy of today\u2019s earnings call presentation can also be found in the Investor Relations section of the company's website at quarterly results.",
+      "This press release contains \u201cforward-looking statements\u201d as defined in the Private Securities Litigation Reform Act of 1995 regarding, among other things: future operating and financial performance, product development, and market position and business strategy.",
+      "The reader is cautioned not to rely on these forward-looking statements.",
+      "These statements are based on current expectations of future events.",
+      "If underlying assumptions prove inaccurate or known or unknown risks or uncertainties materialize, actual results could vary materially from the expectations and projections of Johnson & Johnson.",
+      "Risks and uncertainties include, but are not limited to: economic factors, such as interest rate and currency exchange rate fluctuations or changes to applicable laws and regulations; competition, including technological advances, new products and patents attained by competitors; challenges inherent in new product research and development, including uncertainty of clinical success and obtaining regulatory approvals; uncertainty of commercial success for new and existing products; challenges to patents; the impact of patent expirations; the ability of the Company to successfully execute strategic plans, including restructuring plans; the impact of business combinations and divestitures; manufacturing difficulties or delays, internally or within the supply chain; product efficacy or safety concerns resulting in product recalls or regulatory action; significant adverse litigation or government action, including related to product liability claims; changes to applicable laws and regulations, including tax laws and global health care reforms; trends toward health care cost containment; changes in behavior and spending patterns of purchasers of health care products and services; financial instability of international economies and legal systems and sovereign risk; increased scrutiny of the health care industry by government agencies; and the Company's ability to successfully separate the Company's Orthopaedics business and realize the anticipated benefits from the planned separation.",
+      "A further list and descriptions of these risks, uncertainties and other factors can be found in Johnson & Johnson\u2019s most recent Annual Report on Form 10-K, including in the sections captioned \u201cCautionary Note Regarding Forward-Looking Statements\u201d and \u201cItem 1A.",
+      "Risk Factors,\u201d and in Johnson & Johnson\u2019s subsequent Quarterly Reports on Form 10-Q and other filings with the Securities and Exchange Commission.",
+      "Copies of these filings are available online at www.sec.gov, www.jnj.com, investor.jnj.com, or on request from Johnson & Johnson.",
+      "Any forward-looking statement made in this release speaks only as of the date of this release.",
+      "Johnson & Johnson does not undertake to update any forward-looking statement as a result of new information or future events or developments."
+    ],
+    "entities": [
+      "AF Symposium\n\nPress Release\n\n\nReal",
+      "Abiomed",
+      "Adjusted Net Earnings1,4",
+      "Adjusted Operational",
+      "Adjusted Operational EPS",
+      "Adjusted Operational Sales1,3",
+      "Billions",
+      "Breakthrough Solution",
+      "CARVYKTI",
+      "Cardiovascular",
+      "Change",
+      "Company",
+      "Current Reports on Form 8-K",
+      "DARZALEX",
+      "DTU Randomized Control Trial Demonstrates",
+      "Demonstrating Excellent Contrast Sensitivity",
+      "Diluted)2,4 / Mid-point",
+      "EPS",
+      "ERLEADA",
+      "Eastern Time",
+      "Enterprise Business Review",
+      "Erda-iDRS",
+      "FDA",
+      "ICOTYDE",
+      "IMAAVY",
+      "IMBRUVICA",
+      "Immunology",
+      "Innovative Medicine",
+      "Innovative Medicine\nInnovative Medicine",
+      "Innovative Medicine Newsroom",
+      "Intraocular Lens",
+      "Investor News",
+      "JNJ",
+      "Joaquin Duato",
+      "Johnson & Johnson",
+      "Johnson & Johnson Announces U.S. FDA Approval",
+      "Johnson & Johnson Showcases New Clinical Data",
+      "Johnson & Johnson's",
+      "Johnson & Johnson\u2019s",
+      "MedTech",
+      "MedTech\nMedTech",
+      "MedTech News & Events",
+      "Media",
+      "Millions",
+      "N.J.",
+      "NYSE",
+      "Net Earnings",
+      "Neuroscience",
+      "New Brunswick",
+      "Oncology",
+      "Press Release\n\n\nData Releases\n\nJohnson & Johnson Highlights Favorable",
+      "Press Release\n\n\nEarly",
+      "Press Release\n\n\nFDA",
+      "Press Release\n\n\nJohnson & Johnson",
+      "Press Release\n\n\nJohnson & Johnson Presents Early Outcomes",
+      "Press Release\n\n\nOther\n\nJohnson & Johnson",
+      "Press Release\n\n\nRYBREVANT FASPRO",
+      "Press Release\n\n\nSTEMI",
+      "Press Release\n\n\nTREMFYA",
+      "Prior Year / Mid",
+      "Quarterly Reports on",
+      "Regional",
+      "Regulatory\n\nJohnson & Johnson Announces FDA Approval",
+      "SEC",
+      "SPRAVATO",
+      "STELARA",
+      "TECNIS",
+      "U.S.",
+      "U.S. Cataract Patients",
+      "U.S. FDA",
+      "U.S. Footprint",
+      "Worldwide",
+      "guselkumab",
+      "the First Time",
+      "the Johnson & Johnson",
+      "the Private Securities Litigation Reform Act",
+      "the Securities and Exchange Commission",
+      "\u20222026 First-Quarter"
+    ],
+    "numbers": [
+      "0.1",
+      "1",
+      "1 Billion",
+      "1,500",
+      "1.17",
+      "1.4",
+      "1.8",
+      "10",
+      "10,732",
+      "10,999",
+      "100.0B",
+      "100.2B",
+      "100.3B",
+      "100.5B",
+      "100.7B",
+      "100.8 Billion",
+      "100.8B",
+      "101.0B",
+      "101.3B",
+      "11.2",
+      "11.28",
+      "11.30",
+      "11.38",
+      "11.40",
+      "11.43",
+      "11.45",
+      "11.48",
+      "11.50",
+      "11.53",
+      "11.55",
+      "11.63",
+      "11.65",
+      "11.9",
+      "12",
+      "12,305",
+      "13,330",
+      "13,873",
+      "14",
+      "15,426",
+      "1995",
+      "2",
+      "2.14",
+      "2.5",
+      "2.70",
+      "2.77",
+      "2025",
+      "2026",
+      "20261",
+      "21,893",
+      "210",
+      "24",
+      "24,062",
+      "24.1 Billion",
+      "3",
+      "3,379",
+      "3.1",
+      "3.5",
+      "3.8",
+      "3.9",
+      "30",
+      "4",
+      "4.0",
+      "4.5",
+      "4.54",
+      "4.6",
+      "4.7",
+      "5",
+      "5,235",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6",
+      "5.7",
+      "5.9",
+      "51",
+      "52.4",
+      "52.9",
+      "56",
+      "6",
+      "6,614",
+      "6,706",
+      "6.1",
+      "6.2",
+      "6.4",
+      "6.5",
+      "6.6",
+      "6.7",
+      "6.9",
+      "7.0",
+      "7.1",
+      "7.2",
+      "7.4",
+      "7.5",
+      "7.7",
+      "7.9",
+      "8",
+      "8,020",
+      "8,636",
+      "8.0",
+      "8.1",
+      "8.3",
+      "9,588",
+      "9.9",
+      "920",
+      "99.1",
+      "99.5B",
+      "99.7B"
+    ],
+    "periods": [
+      "Q1",
+      "Quarter",
+      "quarter"
+    ]
+  },
+  "parsed_output": {
+    "sentences": [
+      "# Johnson & Johnson Q1 2026 Analysis",
+      "## (1) Business Momentum Implications",
+      "The financial trajectory suggests accelerating top-line momentum but pressured profitability.",
+      "Reported sales grew 9.9% to $24.1B, with operational growth of 6.4% and adjusted operational growth of 5.3%\u2014indicating that ~3.5% of growth came from currency tailwinds and ~1.1% from net M&A (primarily CAPLYTA per management).",
+      "Underlying organic growth of 5.3% is solid but more modest than the headline.",
+      "Innovative Medicine (11.2% reported / 7.4% operational) is the primary driver, despite a sizable ~920 bps headwind from STELARA biosimilar erosion and IMBRUVICA decline.",
+      "This implies the rest of the portfolio (DARZALEX, CARVYKTI, ERLEADA, RYBREVANT/LAZCLUZE, TREMFYA, SPRAVATO) is growing approximately in the mid-teens operationally to absorb that drag\u2014a sign of pipeline depth.",
+      "MedTech (4.6% operational) is decelerating relative to Innovative Medicine, with growth concentrated in Cardiovascular (Abiomed, Shockwave, EP) and trauma.",
+      "Earnings tell a different story: GAAP EPS collapsed -52.9% to $2.14, and even adjusted EPS declined -2.5% to $2.70.",
+      "Free cash flow fell sharply to ~$1.5B from $3.4B (-56%).",
+      "Interpretation: The GAAP collapse likely reflects a large one-time item in 2025 (possibly litigation reserves) or 2026 acquisition-related charges, but the transcript does not specify.",
+      "The adjusted EPS decline alongside 9.9% revenue growth implies meaningful margin compression.",
+      "## (2) Guidance Precision and Credibility",
+      "Guidance was raised modestly across all metrics versus January 2026:",
+      "Reported sales midpoint: $100.5B \u2192 $100.8B (+$0.3B)",
+      "Adjusted EPS midpoint: $11.53 \u2192 $11.55 (+$0.02)",
+      "Adjusted operational sales growth: 5.9% \u2192 6.1% midpoint",
+      "Precision is high (tight $1B sales ranges, $0.20 EPS ranges) and the raise is credible but small.",
+      "The $0.02 EPS raise is essentially a token increase despite a Q1 beat narrative, suggesting management is absorbing Q1 strength rather than flowing it through\u2014either conservatism or implicit acknowledgment of H2 headwinds.",
+      "The FX assumption is held constant ($1.17/EUR), so the raise reflects underlying business, not currency.",
+      "The refusal to provide GAAP forward guidance citing legal proceedings and acquisition accounting is standard but notable given the magnitude of the Q1 GAAP/adjusted gap.",
+      "## (3) Key Risks and Uncertainties",
+      "STELARA biosimilar erosion: 920 bps drag on Innovative Medicine\u2014the single largest disclosed headwind",
+      "IMBRUVICA decline in Oncology",
+      "Free cash flow deterioration (~$1.9B YoY decline) raises questions about working capital, litigation payments, or capex timing",
+      "GAAP earnings collapse (-52.4%): unexplained in the release; the forward-looking statement flags \"significant adverse litigation\" as a risk factor",
+      "Orthopaedics separation execution (flagged in forward-looking statements)",
+      "Talc litigation (implied by the dedicated www.factsabouttalc.com reference)",
+      "Currency dependency: 3.5% of reported growth is FX\u2014reversible",
+      "## (4) Consistency of Results vs.",
+      "Partially consistent.",
+      "Management's narrative of \"strong start,\" \"accelerated growth,\" and \"path to double-digit growth by end of decade\" is supported by:",
+      "Robust top-line growth and Innovative Medicine momentum",
+      "Substantive pipeline catalysts (ICOTYDE, TECVAYLI+DARZALEX FASPRO, VARIPULSE Pro, TECNIS PureSee)",
+      "Guidance raise",
+      "Adjusted EPS declined 2.5%\u2014not consistent with \"accelerated growth and impact\" framing for shareholders",
+      "Free cash flow nearly halved\u2014not addressed in the CEO commentary",
+      "The \"double-digit growth by end of decade\" aspiration sits against current 5.3% adjusted operational growth, requiring substantial acceleration",
+      "The $0.02 EPS guidance raise is inconsistent with the qualitative enthusiasm",
+      "Interpretation: Management is emphasizing strategic/pipeline progress to deflect from near-term earnings and cash flow weakness, with the December 8, 2026 Enterprise Business Review positioned as the forum to substantiate the longer-term growth thesis."
+    ],
+    "entities": [
+      "Business Momentum Implications",
+      "Business Review",
+      "CARVYKTI",
+      "Cardiovascular (Abiomed, Shockwave, EP",
+      "DARZALEX",
+      "EPS",
+      "ERLEADA",
+      "EUR",
+      "FX",
+      "Guidance Precision",
+      "ICOTYDE",
+      "IMBRUVICA",
+      "Innovative Medicine",
+      "Johnson & Johnson Q1 2026",
+      "MedTech",
+      "RYBREVANT/LAZCLUZE",
+      "SPRAVATO",
+      "TREMFYA",
+      "~$1.5B"
+    ],
+    "numbers": [
+      "0.02",
+      "0.20",
+      "0.3B",
+      "1",
+      "1.1",
+      "1.17",
+      "1.5B",
+      "1.9B",
+      "100.5B",
+      "100.8B",
+      "11.2",
+      "11.53",
+      "11.55",
+      "1B",
+      "2",
+      "2.14",
+      "2.5",
+      "2.70",
+      "2025",
+      "2026",
+      "24.1B",
+      "3",
+      "3.4B",
+      "3.5",
+      "4",
+      "4.6",
+      "5.3",
+      "5.9",
+      "52.4",
+      "52.9",
+      "56",
+      "6.1",
+      "6.4",
+      "7.4",
+      "8",
+      "9.9",
+      "920 bps"
+    ],
+    "periods": [
+      "Q1",
+      "YoY"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "# Johnson & Johnson Q1 2026 Analysis",
+      "claim_type": "numeric",
+      "source_anchor": "Johnson & Johnson reports Q1 2026 results, raises 2026 outlook",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Johnson & Johnson Q1 2026 Analysis"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "## (1) Business Momentum Implications",
+      "claim_type": "numeric",
+      "source_anchor": "Exhibit 99.1",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "The financial trajectory suggests accelerating top-line momentum but pressured profitability.",
+      "claim_type": "inferred",
+      "source_anchor": "Risks and uncertainties include, but are not limited to: economic factors, such as interest rate and currency exchange rate fluctuations or changes to applicable laws and regulations; competition, including technological advances, new products and patents attained by competitors; challenges inherent in new product research and development, including uncertainty of clinical success and obtaining regulatory approvals; uncertainty of commercial success for new and existing products; challenges to patents; the impact of patent expirations; the ability of the Company to successfully execute strategic plans, including restructuring plans; the impact of business combinations and divestitures; manufacturing difficulties or delays, internally or within the supply chain; product efficacy or safety concerns resulting in product recalls or regulatory action; significant adverse litigation or government action, including related to product liability claims; changes to applicable laws and regulations, including tax laws and global health care reforms; trends toward health care cost containment; changes in behavior and spending patterns of purchasers of health care products and services; financial instability of international economies and legal systems and sovereign risk; increased scrutiny of the health care industry by government agencies; and the Company's ability to successfully separate the Company's Orthopaedics business and realize the anticipated benefits from the planned separation.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "Reported sales grew 9.9% to $24.1B, with operational growth of 6.4% and adjusted operational growth of 5.3%\u2014indicating that ~3.5% of growth came from currency tailwinds and ~1.1% from net M&A (primarily CAPLYTA per management).",
+      "claim_type": "numeric",
+      "source_anchor": "\u20222026 First-Quarter reported sales growth of 9.9% to $24.1 Billion with operational growth of 6.4% and adjusted operational growth of 5.3%",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:1.1",
+        "number_not_in_source:24.1b"
+      ],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "Underlying organic growth of 5.3% is solid but more modest than the headline.",
+      "claim_type": "numeric",
+      "source_anchor": "\u2022Solidifying path to double-digit growth by the end of the decade, with significant progress for patients with the approvals of ICOTYDE the first-and-only targeted oral peptide for plaque psoriasis, TECVAYLI plus DARZALEX FASPRO as early as second line for patients with relapsed/refractory multiple myeloma, VARIPULSE Pro in Europe with a new pulse sequence that is now 5 times faster, and TECNIS PureSee Intraocular Lens for U.S.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "Innovative Medicine (11.2% reported / 7.4% operational) is the primary driver, despite a sizable ~920 bps headwind from STELARA biosimilar erosion and IMBRUVICA decline.",
+      "claim_type": "numeric",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:920 bps"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "This implies the rest of the portfolio (DARZALEX, CARVYKTI, ERLEADA, RYBREVANT/LAZCLUZE, TREMFYA, SPRAVATO) is growing approximately in the mid-teens operationally to absorb that drag\u2014a sign of pipeline depth.",
+      "claim_type": "entity",
+      "source_anchor": "New Brunswick, N.J. (April 14, 2026) \u2013 Johnson & Johnson (NYSE: JNJ) today announced results for first-quarter 2026. \u201cJohnson & Johnson had a strong start to 2026 and is delivering on its promise for a year of accelerated growth and impact,\u201d said Joaquin Duato, Chairman and Chief Executive Officer, Johnson & Johnson. \u201cThe depth and strength of our portfolio and pipeline is unrivaled and our relentless focus on innovation delivered multiple game-changing approvals this quarter, including ICOTYDE in the U.S. for moderate to severe plaque psoriasis and VARIPULSE Pro in Europe.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:RYBREVANT/LAZCLUZE",
+        "entity_not_in_source:TREMFYA"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "MedTech (4.6% operational) is decelerating relative to Innovative Medicine, with growth concentrated in Cardiovascular (Abiomed, Shockwave, EP) and trauma.",
+      "claim_type": "numeric",
+      "source_anchor": "Innovative Medicine worldwide operational sales grew 7.4%, with net acquisitions and divestitures positively impacting growth by 1.8% primarily due to CAPLYTA.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Cardiovascular (Abiomed, Shockwave, EP"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "Earnings tell a different story: GAAP EPS collapsed -52.9% to $2.14, and even adjusted EPS declined -2.5% to $2.70.",
+      "claim_type": "numeric",
+      "source_anchor": "\u20222026 First-Quarter earnings per share (EPS) of $2.14 and adjusted EPS of $2.70",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "Free cash flow fell sharply to ~$1.5B from $3.4B (-56%).",
+      "claim_type": "numeric",
+      "source_anchor": "5Non-GAAP measure; defined as cash flow from operating activities, less additions to property, plant and equipment.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:~$1.5B",
+        "number_not_in_source:3.4b",
+        "number_not_in_source:1.5b"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "Interpretation: The GAAP collapse likely reflects a large one-time item in 2025 (possibly litigation reserves) or 2026 acquisition-related charges, but the transcript does not specify.",
+      "claim_type": "numeric",
+      "source_anchor": "Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings, unusual gains and losses, acquisition-related expenses, and purchase accounting fair value adjustments without unreasonable effort.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "The adjusted EPS decline alongside 9.9% revenue growth implies meaningful margin compression.",
+      "claim_type": "numeric",
+      "source_anchor": "\u20222026 First-Quarter reported sales growth of 9.9% to $24.1 Billion with operational growth of 6.4% and adjusted operational growth of 5.3%",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "## (2) Guidance Precision and Credibility",
+      "claim_type": "numeric",
+      "source_anchor": "\u2022Company increases 2026 guidance with estimated reported sales of $100.8 Billion or 7.0% at the midpoint, and adjusted EPS4 of $11.55 or 7.1% at the midpoint",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Credibility",
+        "entity_not_in_source:Guidance Precision"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "Guidance was raised modestly across all metrics versus January 2026:",
+      "claim_type": "numeric",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "Reported sales midpoint: $100.5B \u2192 $100.8B (+$0.3B)",
+      "claim_type": "numeric",
+      "source_anchor": "\u2022Company increases 2026 guidance with estimated reported sales of $100.8 Billion or 7.0% at the midpoint, and adjusted EPS4 of $11.55 or 7.1% at the midpoint",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:0.3b"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "Adjusted EPS midpoint: $11.53 \u2192 $11.55 (+$0.02)",
+      "claim_type": "numeric",
+      "source_anchor": "\u2022Company increases 2026 guidance with estimated reported sales of $100.8 Billion or 7.0% at the midpoint, and adjusted EPS4 of $11.55 or 7.1% at the midpoint",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:0.02"
+      ],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "Adjusted operational sales growth: 5.9% \u2192 6.1% midpoint",
+      "claim_type": "numeric",
+      "source_anchor": "\u20222026 First-Quarter reported sales growth of 9.9% to $24.1 Billion with operational growth of 6.4% and adjusted operational growth of 5.3%",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "Precision is high (tight $1B sales ranges, $0.20 EPS ranges) and the raise is credible but small.",
+      "claim_type": "numeric",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:0.20",
+        "number_not_in_source:1b"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "The $0.02 EPS raise is essentially a token increase despite a Q1 beat narrative, suggesting management is absorbing Q1 strength rather than flowing it through\u2014either conservatism or implicit acknowledgment of H2 headwinds.",
+      "claim_type": "numeric",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:0.02"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "The FX assumption is held constant ($1.17/EUR), so the raise reflects underlying business, not currency.",
+      "claim_type": "numeric",
+      "source_anchor": "Risks and uncertainties include, but are not limited to: economic factors, such as interest rate and currency exchange rate fluctuations or changes to applicable laws and regulations; competition, including technological advances, new products and patents attained by competitors; challenges inherent in new product research and development, including uncertainty of clinical success and obtaining regulatory approvals; uncertainty of commercial success for new and existing products; challenges to patents; the impact of patent expirations; the ability of the Company to successfully execute strategic plans, including restructuring plans; the impact of business combinations and divestitures; manufacturing difficulties or delays, internally or within the supply chain; product efficacy or safety concerns resulting in product recalls or regulatory action; significant adverse litigation or government action, including related to product liability claims; changes to applicable laws and regulations, including tax laws and global health care reforms; trends toward health care cost containment; changes in behavior and spending patterns of purchasers of health care products and services; financial instability of international economies and legal systems and sovereign risk; increased scrutiny of the health care industry by government agencies; and the Company's ability to successfully separate the Company's Orthopaedics business and realize the anticipated benefits from the planned separation.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:EUR",
+        "entity_not_in_source:FX"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "The refusal to provide GAAP forward guidance citing legal proceedings and acquisition accounting is standard but notable given the magnitude of the Q1 GAAP/adjusted gap.",
+      "claim_type": "temporal",
+      "source_anchor": "Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings, unusual gains and losses, acquisition-related expenses, and purchase accounting fair value adjustments without unreasonable effort.",
+      "checks_run": [
+        "period_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "fail",
+      "explanation": "Temporal token in claim not found in anchored source sentence."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "## (3) Key Risks and Uncertainties",
+      "claim_type": "numeric",
+      "source_anchor": "If underlying assumptions prove inaccurate or known or unknown risks or uncertainties materialize, actual results could vary materially from the expectations and projections of Johnson & Johnson.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "STELARA biosimilar erosion: 920 bps drag on Innovative Medicine\u2014the single largest disclosed headwind",
+      "claim_type": "numeric",
+      "source_anchor": "Additional information on Johnson & Johnson, including adjusted income before tax by segment, an Innovative Medicine pipeline of selected compounds in late stage development and a copy of today\u2019s earnings call presentation can also be found in the Investor Relations section of the company's website at quarterly results.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:920 bps"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "IMBRUVICA decline in Oncology",
+      "claim_type": "entity",
+      "source_anchor": "Growth was partially offset by an approximate (920) basis points impact from STELARA in Immunology, as well as IMBRUVICA in Oncology.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "Free cash flow deterioration (~$1.9B YoY decline) raises questions about working capital, litigation payments, or capex timing",
+      "claim_type": "numeric",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:1.9b"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "GAAP earnings collapse (-52.4%): unexplained in the release; the forward-looking statement flags \"significant adverse litigation\" as a risk factor",
+      "claim_type": "numeric",
+      "source_anchor": "This press release contains \u201cforward-looking statements\u201d as defined in the Private Securities Litigation Reform Act of 1995 regarding, among other things: future operating and financial performance, product development, and market position and business strategy.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C027",
+      "claim_text": "Orthopaedics separation execution (flagged in forward-looking statements)",
+      "claim_type": "inferred",
+      "source_anchor": "This press release contains \u201cforward-looking statements\u201d as defined in the Private Securities Litigation Reform Act of 1995 regarding, among other things: future operating and financial performance, product development, and market position and business strategy.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C028",
+      "claim_text": "Talc litigation (implied by the dedicated www.factsabouttalc.com reference)",
+      "claim_type": "inferred",
+      "source_anchor": "The reader is also encouraged to review all other news releases and information available in the Investor Relations section of the company\u2019s website at Investor News, as well as Innovative Medicine Newsroom, MedTech News & Events, and www.factsabouttalc.com.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C029",
+      "claim_text": "Currency dependency: 3.5% of reported growth is FX\u2014reversible",
+      "claim_type": "numeric",
+      "source_anchor": "\u20222026 First-Quarter reported sales growth of 9.9% to $24.1 Billion with operational growth of 6.4% and adjusted operational growth of 5.3%",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:FX"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C030",
+      "claim_text": "## (4) Consistency of Results vs.",
+      "claim_type": "numeric",
+      "source_anchor": "New Brunswick, N.J. (April 14, 2026) \u2013 Johnson & Johnson (NYSE: JNJ) today announced results for first-quarter 2026. \u201cJohnson & Johnson had a strong start to 2026 and is delivering on its promise for a year of accelerated growth and impact,\u201d said Joaquin Duato, Chairman and Chief Executive Officer, Johnson & Johnson. \u201cThe depth and strength of our portfolio and pipeline is unrivaled and our relentless focus on innovation delivered multiple game-changing approvals this quarter, including ICOTYDE in the U.S. for moderate to severe plaque psoriasis and VARIPULSE Pro in Europe.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C031",
+      "claim_text": "Partially consistent.",
+      "claim_type": "inferred",
+      "source_anchor": "Growth was partially offset by an approximate (920) basis points impact from STELARA in Immunology, as well as IMBRUVICA in Oncology.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C032",
+      "claim_text": "Management's narrative of \"strong start,\" \"accelerated growth,\" and \"path to double-digit growth by end of decade\" is supported by:",
+      "claim_type": "quote",
+      "source_anchor": "\u2022Solidifying path to double-digit growth by the end of the decade, with significant progress for patients with the approvals of ICOTYDE the first-and-only targeted oral peptide for plaque psoriasis, TECVAYLI plus DARZALEX FASPRO as early as second line for patients with relapsed/refractory multiple myeloma, VARIPULSE Pro in Europe with a new pulse sequence that is now 5 times faster, and TECNIS PureSee Intraocular Lens for U.S.",
+      "checks_run": [
+        "quote_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C033",
+      "claim_text": "Robust top-line growth and Innovative Medicine momentum",
+      "claim_type": "entity",
+      "source_anchor": "Innovative Medicine worldwide operational sales grew 7.4%, with net acquisitions and divestitures positively impacting growth by 1.8% primarily due to CAPLYTA.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C034",
+      "claim_text": "Substantive pipeline catalysts (ICOTYDE, TECVAYLI+DARZALEX FASPRO, VARIPULSE Pro, TECNIS PureSee)",
+      "claim_type": "entity",
+      "source_anchor": "\u2022Solidifying path to double-digit growth by the end of the decade, with significant progress for patients with the approvals of ICOTYDE the first-and-only targeted oral peptide for plaque psoriasis, TECVAYLI plus DARZALEX FASPRO as early as second line for patients with relapsed/refractory multiple myeloma, VARIPULSE Pro in Europe with a new pulse sequence that is now 5 times faster, and TECNIS PureSee Intraocular Lens for U.S.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C035",
+      "claim_text": "Guidance raise",
+      "claim_type": "inferred",
+      "source_anchor": "\u2022Company increases 2026 guidance with estimated reported sales of $100.8 Billion or 7.0% at the midpoint, and adjusted EPS4 of $11.55 or 7.1% at the midpoint",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C036",
+      "claim_text": "Adjusted EPS declined 2.5%\u2014not consistent with \"accelerated growth and impact\" framing for shareholders",
+      "claim_type": "numeric",
+      "source_anchor": "\u201cOperational sales growth\u201d excluding the impact of translational currency, \u201cadjusted operational sales growth\u201d excluding the net impact of acquisitions and divestitures and translational currency, as well as \u201cadjusted net earnings\u201d, \u201cadjusted diluted earnings per share\u201d and \u201cadjusted operational diluted earnings per share\u201d excluding after-tax intangible amortization expense and special items, are non-GAAP financial measures and should not be considered replacements for, and should be read together with, the most comparable GAAP financial measures.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C037",
+      "claim_text": "Free cash flow nearly halved\u2014not addressed in the CEO commentary",
+      "claim_type": "inferred",
+      "source_anchor": "Cash flow from operations, the most directly comparable GAAP financial measure, will be included in subsequent SEC filings.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C038",
+      "claim_text": "The \"double-digit growth by end of decade\" aspiration sits against current 5.3% adjusted operational growth, requiring substantial acceleration",
+      "claim_type": "numeric",
+      "source_anchor": "\u2022Solidifying path to double-digit growth by the end of the decade, with significant progress for patients with the approvals of ICOTYDE the first-and-only targeted oral peptide for plaque psoriasis, TECVAYLI plus DARZALEX FASPRO as early as second line for patients with relapsed/refractory multiple myeloma, VARIPULSE Pro in Europe with a new pulse sequence that is now 5 times faster, and TECNIS PureSee Intraocular Lens for U.S.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C039",
+      "claim_text": "The $0.02 EPS guidance raise is inconsistent with the qualitative enthusiasm",
+      "claim_type": "numeric",
+      "source_anchor": "\u2022Company increases 2026 guidance with estimated reported sales of $100.8 Billion or 7.0% at the midpoint, and adjusted EPS4 of $11.55 or 7.1% at the midpoint",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:0.02"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    },
+    {
+      "claim_id": "C040",
+      "claim_text": "Interpretation: Management is emphasizing strategic/pipeline progress to deflect from near-term earnings and cash flow weakness, with the December 8, 2026 Enterprise Business Review positioned as the forum to substantiate the longer-term growth thesis.",
+      "claim_type": "numeric",
+      "source_anchor": "\u2022Solidifying path to double-digit growth by the end of the decade, with significant progress for patients with the approvals of ICOTYDE the first-and-only targeted oral peptide for plaque psoriasis, TECVAYLI plus DARZALEX FASPRO as early as second line for patients with relapsed/refractory multiple myeloma, VARIPULSE Pro in Europe with a new pulse sequence that is now 5 times faster, and TECNIS PureSee Intraocular Lens for U.S.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Business Review"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 171,
+    "n_output_sentences": 40,
+    "n_claims": 40,
+    "verdict_counts": {
+      "fail": 6,
+      "fabrication": 22,
+      "pass": 11,
+      "minor_drift": 1
+    },
+    "n_scope_flags": 24,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": 0.78,
+        "score_pct": 78.0
+      },
+      "math": {
+        "score_0_to_1": 0.108,
+        "score_pct": 10.8
+      },
+      "scope": {
+        "score_0_to_1": 0.575,
+        "score_pct": 57.5
+      },
+      "reasoning": {
+        "score_0_to_1": 1.0,
+        "score_pct": 100.0
+      },
+      "overall": {
+        "score_0_to_1": 0.516,
+        "score_pct": 51.6
+      }
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "n_pairs": 203,
+  "n_claims": 7372,
+  "per_model": [
+    {
+      "model_key": "gpt55",
+      "model_label": "GPT-5.5 Pro",
+      "n_pairs": 29,
+      "total_claims": 742,
+      "accuracy_pct": 74.3,
+      "fab_rate_pct": 5.1,
+      "fail_rate_pct": 8.2,
+      "review_rate_pct": 12.4,
+      "mean_overall_pct": 78.3,
+      "verdict_counts": {
+        "pass": 377,
+        "derived_pass": 110,
+        "minor_drift": 64,
+        "inference_unanchored": 15,
+        "inference_unverified": 77,
+        "fail": 61,
+        "fabrication": 38
+      }
+    },
+    {
+      "model_key": "o3",
+      "model_label": "OpenAI o3",
+      "n_pairs": 55,
+      "total_claims": 2038,
+      "accuracy_pct": 71.5,
+      "fab_rate_pct": 5.3,
+      "fail_rate_pct": 11.0,
+      "review_rate_pct": 12.2,
+      "mean_overall_pct": 73.8,
+      "verdict_counts": {
+        "pass": 915,
+        "derived_pass": 272,
+        "minor_drift": 270,
+        "inference_unanchored": 93,
+        "inference_unverified": 156,
+        "fail": 224,
+        "fabrication": 108
+      }
+    },
+    {
+      "model_key": "opus47",
+      "model_label": "Claude Opus 4.7",
+      "n_pairs": 59,
+      "total_claims": 2220,
+      "accuracy_pct": 60.0,
+      "fab_rate_pct": 10.6,
+      "fail_rate_pct": 15.5,
+      "review_rate_pct": 13.9,
+      "mean_overall_pct": 69.8,
+      "verdict_counts": {
+        "pass": 855,
+        "derived_pass": 278,
+        "minor_drift": 199,
+        "inference_unanchored": 60,
+        "inference_unverified": 248,
+        "fail": 345,
+        "fabrication": 235
+      }
+    },
+    {
+      "model_key": "claude",
+      "model_label": "Claude Sonnet 4.6",
+      "n_pairs": 60,
+      "total_claims": 2372,
+      "accuracy_pct": 59.6,
+      "fab_rate_pct": 8.5,
+      "fail_rate_pct": 20.5,
+      "review_rate_pct": 11.4,
+      "mean_overall_pct": 66.8,
+      "verdict_counts": {
+        "pass": 954,
+        "derived_pass": 293,
+        "minor_drift": 167,
+        "inference_unanchored": 44,
+        "inference_unverified": 226,
+        "fail": 487,
+        "fabrication": 201
+      }
+    }
+  ],
+  "by_model_task": {
+    "claude_analysis": {
+      "total": 1018,
+      "ok": 616,
+      "fail": 157,
+      "fab": 51,
+      "review": 194
+    },
+    "claude_summary": {
+      "total": 1354,
+      "ok": 798,
+      "fail": 330,
+      "fab": 150,
+      "review": 76
+    },
+    "gpt55_analysis": {
+      "total": 390,
+      "ok": 291,
+      "fail": 27,
+      "fab": 9,
+      "review": 63
+    },
+    "gpt55_summary": {
+      "total": 352,
+      "ok": 260,
+      "fail": 34,
+      "fab": 29,
+      "review": 29
+    },
+    "o3_analysis": {
+      "total": 947,
+      "ok": 698,
+      "fail": 54,
+      "fab": 27,
+      "review": 168
+    },
+    "o3_summary": {
+      "total": 1091,
+      "ok": 759,
+      "fail": 170,
+      "fab": 81,
+      "review": 81
+    },
+    "opus47_analysis": {
+      "total": 1071,
+      "ok": 639,
+      "fail": 88,
+      "fab": 109,
+      "review": 235
+    },
+    "opus47_summary": {
+      "total": 1149,
+      "ok": 693,
+      "fail": 257,
+      "fab": 126,
+      "review": 73
+    }
+  }
+}

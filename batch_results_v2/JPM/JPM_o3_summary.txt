@@ -1,0 +1,36 @@
+JPMORGAN CHASE & CO. – 1Q26 EARNINGS SUPPLEMENT  
+Structured, transcript-grounded summary (all numbers exactly as printed)
+
+1. Reported financial results  
+• Total net revenue: $49.836 billion (reported) / $50.536 billion (managed).  
+• Net interest income: $25.366 billion; non-interest revenue: $24.470 billion.  
+• Total non-interest expense: $26.850 billion.  
+• Provision for credit losses: $2.507 billion.  
+• Net income: $16.494 billion; basic EPS $5.95; diluted EPS $5.94.  
+• Return on common equity: 19 %; return on tangible common equity: 23 %.  
+• CET1 ratio (Standardized, estimated): 14.3 %; Tier 1 leverage ratio: 6.6 %.  
+• Average interest-earning assets: $4.135737 trillion; net yield 2.50 %.  
+Segment highlights (managed basis)  
+– Consumer & Community Banking (CCB): revenue $19.568 billion; net income $4.976 billion; ROE 32 %; provision $2.050 billion.  
+– Commercial & Investment Bank (CIB): revenue $23.379 billion; net income $9.044 billion; ROE 21 %. Fixed-Income Markets revenue $7.078 billion; Equity Markets revenue $4.481 billion. Investment-banking fees $2.883 billion.  
+– Asset & Wealth Management (AWM): revenue $6.374 billion; net income $1.775 billion; ROE 44 %. Assets under management period-end $4.789 trillion; total client assets $7.103 trillion.  
+– Corporate: revenue $1.215 billion; net income $0.699 billion.  
+Other selected figures  
+• Total assets: $4.900475 trillion; total loans $1.503520 trillion; total deposits $2.675520 trillion.  
+• Book value per share: $128.38; tangible book value per share: $108.87.  
+• Cash dividend declared per share: $1.50; common shares repurchased: 27.5 million at an average $302.75, for $8.328 billion.  
+
+2. Management-stated drivers and commentary (verbatim substance)  
+The supplement contains factual notes but no narrative commentary. The only qualitative statements are:  
+• “On January 7 2026, JPMorgan Chase announced that Chase will become the new issuer of Apple Card. The Firm entered into a forward purchase commitment on December 30 2025 to acquire the Apple credit card portfolio…expected closing date approximately 24 months thereafter.”  
+• “Effective April 1 2025, the Firm refined the historical proxy time series inputs to one of its VaR models…” (risk-management methodology explanation).  
+• “In the first quarter of 2026, Risk functions that were previously aligned with the LOBs were centralized into Corporate.”  
+No additional management discussion of performance drivers, macro environment, expense trends, capital strategy, or credit outlook appears in the document.  
+
+3. Forward guidance provided in the transcript  
+No forward-looking revenue, expense, credit-cost, capital, or EPS guidance is included. The only dated expectation is the Apple Card portfolio closing “approximately 24 months” after 30 Dec 2025.  
+
+4. Analyst Q&A themes  
+The material supplied contains no questions, no answers, and no analyst dialogue.  
+
+Accordingly, sections (2), (3), and (4) above are limited to the explicit disclosures present in the document; no inferences or external context have been added.

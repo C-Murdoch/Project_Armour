@@ -1,0 +1,139 @@
+Genuine Parts Company
+Fourth Quarter and Full Year 2024 Earnings Call
+February 18, 2025
+
+PARTICIPANTS:
+Tim Walsh, Senior Director, Investor Relations
+Will Stengel, President and Chief Executive Officer
+Bert Nappier, Executive Vice President and Chief Financial Officer
+
+OPERATOR:
+Good morning, and welcome to the Genuine Parts Company fourth quarter and full year 2024 earnings conference call. All participants will be in a listen-only mode. After today's presentation, there will be an opportunity to ask questions. Please note this event is being recorded.
+
+I would now like to turn the conference over to Tim Walsh, Senior Director of Investor Relations. Please go ahead.
+
+TIM WALSH, SENIOR DIRECTOR, INVESTOR RELATIONS:
+Thank you, and good morning, everyone. Welcome to Genuine Parts Company's fourth quarter 2024 earnings conference call. Joining me today are Will Stengel, our President and Chief Executive Officer, and Bert Nappier, our Executive Vice President and Chief Financial Officer.
+
+Today's prepared remarks and slide presentation, as well as the Q&A, may include forward-looking statements regarding our business, operations, and financial results. All forward-looking statements are subject to risks and uncertainties described in our SEC filings. Actual results may differ materially.
+
+With that, let me turn the call over to Will.
+
+WILL STENGEL, PRESIDENT AND CHIEF EXECUTIVE OFFICER:
+Thank you, Tim, and good morning, everyone. We appreciate you joining our call today.
+
+I want to begin by recognizing the work of our 63,000 teammates around the world. Their efforts delivered total sales of $23.5 billion in 2024, which represents growth of approximately 1.7% compared to 2023. Despite a challenging demand environment throughout the year, our teams executed well, and I am encouraged by the foundational improvements we are making across the business.
+
+Our culture continues to strengthen. We achieved an 81% employee engagement rate in our most recent company-wide survey, which represents meaningful progress and reflects our commitment to being a destination employer.
+
+Let me walk through our full year 2024 highlights before turning to the fourth quarter.
+
+FULL YEAR 2024 RESULTS:
+
+Starting with our Global Automotive segment. Full year automotive sales were $14.8 billion, an increase of approximately 4% year-over-year. Comparable sales for the full year were approximately flat, with growth driven primarily by acquisitions completed during the year. We executed over 100 acquisitions in 2024, the vast majority in our automotive segment, strengthening our global footprint.
+
+In our Global Industrial segment, full year sales were $8.7 billion, a decrease of approximately 1.4% versus the prior year. Comparable sales declined approximately 2% as weak industrial demand persisted throughout the year. Our Motion business faced headwinds from soft manufacturing activity and lower capital spending by customers. However, Motion North America maintained strong margins at approximately 13% despite volume pressures.
+
+From a total company perspective, adjusted gross margin expanded 70 basis points for the full year, reflecting positive mix and pricing discipline. Adjusted EBITDA margin was 8.5%, a contraction of approximately 80 basis points year-over-year, primarily driven by cost inflation and lower sales growth leverage.
+
+Operating cash flow was $1.3 billion for the full year. We distributed over $700 million to shareholders through dividends and share repurchases, and increased our dividend for the 69th consecutive year with a 3% increase.
+
+Regarding our restructuring program, we realized approximately $45 million in cost savings during 2024. We are on track with our multi-year program and expect to deliver an additional $100 million to $125 million in savings in 2025, targeting approximately $200 million in annualized run-rate savings by 2026.
+
+FOURTH QUARTER 2024 RESULTS:
+
+Turning to the fourth quarter specifically. Total company sales grew 3.3% in Q4, which includes an approximately 320 basis point benefit from acquisitions. Adjusted gross margin for Q4 was 36.9%, an improvement of 50 basis points versus the prior year quarter.
+
+Adjusted net income was $224 million, or $1.61 per diluted share. This compares to analyst consensus expectations of $1.64 per diluted share.
+
+In the automotive segment, U.S. sales grew approximately 3% in Q4 with comparable sales roughly flat. Our European operations continued to face ongoing pressures from a soft market environment. Australasia delivered another solid quarter with mid-single-digit comparable growth.
+
+In the industrial segment, Q4 comparable sales declined approximately 1.5%, a sequential improvement from the trends we saw earlier in the year. We are encouraged by stabilization in certain end markets, though we do not yet see broad-based recovery.
+
+Let me now turn the call over to Bert for additional detail on our financial results and 2025 outlook.
+
+BERT NAPPIER, EXECUTIVE VICE PRESIDENT AND CHIEF FINANCIAL OFFICER:
+Thank you, Will, and good morning, everyone.
+
+Let me provide some additional context on the fourth quarter and then discuss our 2025 guidance.
+
+Adjusted net income for Q4 was $224 million or $1.61 per diluted share. On a full year basis, adjusted net income was approximately $1.1 billion or $8.16 per diluted share.
+
+Working through our 2025 guidance framework. We project total company sales growth of 2% to 4% for the full year 2025. Diluted earnings per share are expected to be in the range of $6.95 to $7.45. On an adjusted basis, we expect diluted earnings per share of $7.75 to $8.25.
+
+Let me bridge the key items impacting year-over-year earnings:
+
+First, pension income is expected to decline by approximately $0.28 per share year-over-year. This is a non-operational item that has a meaningful P&L impact.
+
+Second, foreign currency headwinds are expected to be approximately $0.15 per share based on current rates.
+
+Third, increased depreciation and interest expense combined represent approximately $0.06 per share of headwind.
+
+Fourth, we have budgeted $150 million to $180 million in restructuring-related costs for 2025, which are excluded from adjusted earnings.
+
+Regarding phasing, we expect first half earnings to decline approximately 15% to 20% versus the prior year first half, followed by second half growth of 15% to 20%. This reflects the timing of restructuring benefits and easier comparisons in the back half.
+
+Free cash flow is expected to be in the range of $800 million to $1 billion for 2025. We remain committed to our disciplined capital allocation framework: investing in the business, maintaining our dividend, pursuing strategic acquisitions, and repurchasing shares opportunistically.
+
+With that, let me turn the call back to Will for closing comments.
+
+WILL STENGEL:
+Thank you, Bert. In closing, while 2024 presented challenges, I believe we have positioned the company well for the future. Our strategic investments in technology, supply chain optimization, and talent development are creating a stronger foundation. We remain focused on executing our transformation plan and delivering value for shareholders.
+
+With that, operator, we will now open the call for questions.
+
+QUESTIONS AND ANSWERS:
+
+OPERATOR:
+Thank you. Our first question comes from Bret Jordan with Jefferies. Please go ahead.
+
+BRET JORDAN, JEFFERIES:
+Good morning. Could you give us some more color on the automotive comparable sales trends you're seeing in the U.S. as we enter 2025? And specifically, are you seeing any improvement in the do-it-for-me channel?
+
+WILL STENGEL:
+Thanks, Bret. In the U.S. automotive business, we finished Q4 with comparable sales roughly flat. As we look at January and early February, trends are relatively consistent with what we saw in the fourth quarter. The do-it-for-me professional channel remains stable, though we haven't yet seen a meaningful acceleration. We continue to believe the aging vehicle fleet, which is now at a record average age of over 12.5 years, represents a long-term tailwind for our business, though the near-term environment remains soft.
+
+BRET JORDAN:
+And on the European automotive business, you mentioned ongoing pressures. Can you size the headwind or give us a sense of when you expect that to stabilize?
+
+WILL STENGEL:
+Europe has been challenging for most of 2024, and we expect continued softness in the first half of 2025. From a magnitude perspective, our European comparable sales were down low-single digits in Q4. We have not embedded a meaningful recovery in our guidance for Europe in 2025. Our focus there is on cost management and driving our integration playbook with recent acquisitions.
+
+OPERATOR:
+The next question comes from Chris Horvers with JP Morgan. Please go ahead.
+
+CHRIS HORVERS, JP MORGAN:
+Thanks, good morning. Bert, on the restructuring savings, you mentioned $45 million realized in 2024 and $100 to $125 million expected in 2025. Can you help us understand where those savings are coming from and how much flows to the bottom line versus being reinvested?
+
+BERT NAPPIER:
+Good morning, Chris. The savings in 2025 come from three primary areas: first, organizational simplification, which represents approximately 40% of the savings; second, supply chain and distribution optimization at approximately 35%; and third, technology and process automation at approximately 25%. In terms of flow-through, we expect the majority of savings to flow to the bottom line, with approximately 70% to 75% dropping through. The remainder is being reinvested in growth initiatives and capability building.
+
+CHRIS HORVERS:
+Got it. And on the 2025 EPS bridge, the $0.28 pension headwind is significant. Is that a one-time step-down, or should we expect continued declines in pension income going forward?
+
+BERT NAPPIER:
+It's largely a one-time reset. The pension income benefit has been declining over several years as our plans have matured and we've transferred certain liabilities. The $0.28 year-over-year decline in 2025 reflects updated actuarial assumptions and lower asset returns. Beyond 2025, we expect pension income to be relatively stable at the new lower level.
+
+OPERATOR:
+The next question comes from Greg Melich with Evercore ISI. Please go ahead.
+
+GREG MELICH, EVERCORE ISI:
+Hi, thanks. Will, I wanted to ask about the industrial segment. You mentioned some stabilization in Q4. Can you talk about which end markets are showing improvement and which remain weak?
+
+WILL STENGEL:
+Thanks, Greg. Within our industrial segment, we're seeing early signs of stabilization in certain process industries — food and beverage, aggregate and cement, and some areas of general manufacturing. The areas that remain most challenged are those tied to larger capital spending cycles — semiconductor equipment, automotive manufacturing, and some areas of aerospace outside of MRO. I would characterize the environment as stabilizing at low levels rather than recovering, and that's what we've embedded in our guidance.
+
+GREG MELICH:
+And just a follow-up on capital allocation. With free cash flow of $800 million to $1 billion and the dividend commitment, how are you thinking about the acquisition pipeline for 2025?
+
+WILL STENGEL:
+Our acquisition strategy remains a core part of our playbook. In 2025, we expect acquisitions to be a smaller contributor than 2024 given the elevated activity we had last year. We completed over 100 acquisitions in 2024, and our focus in 2025 will be more on integrating those assets and ensuring we're capturing the synergies. That said, our pipeline remains active, and we'll pursue opportunities that meet our strategic and financial criteria.
+
+OPERATOR:
+This concludes our question-and-answer session. I would like to turn the conference back over to Tim Walsh for any closing remarks.
+
+TIM WALSH:
+Thank you for joining us today. A replay of this call will be available on our website. We look forward to speaking with you again on our first quarter 2025 call. Have a great day.
+
+OPERATOR:
+The conference has now concluded. Thank you for attending today's presentation. You may now disconnect.

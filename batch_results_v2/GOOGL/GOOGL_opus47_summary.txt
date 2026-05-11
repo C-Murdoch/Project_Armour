@@ -1,0 +1,54 @@
+# Alphabet Q1 2026 Earnings Summary
+
+## (1) Reported Financial Figures (Quarter Ended March 31, 2026)
+
+**Consolidated:**
+- Revenues: $109.9B (+22% YoY; +19% constant currency); 11th consecutive quarter of double-digit growth
+- Operating income: $39.7B (+30% YoY); operating margin 36.1% (+2 ppts)
+- Other income, net: $37.7B (includes $36.9B net gain on equity securities)
+- Net income: $62.6B (+81%); Diluted EPS: $5.11 (+82%)
+- Equity securities gain contribution: $28.7B to net income; $2.35 to diluted EPS
+
+**Segment Revenue:**
+- Google Services: $89.6B (+16%)
+  - Google Search & other: $60.4B (+19%)
+  - YouTube ads: $9.9B (+11%)
+  - Google Network: $7.0B
+  - Subscriptions, platforms, devices: $12.4B (+19%)
+- Google Cloud: $20.0B (+63%)
+- Other Bets: $411M
+- Hedging losses: $(180)M
+
+**Segment Operating Income:**
+- Google Services: $40.6B
+- Google Cloud: $6.6B
+- Other Bets: $(2.1)B
+- Alphabet-level activities: $(5.4)B
+
+**Cash Flow / Balance Sheet:**
+- Operating cash flow: $45.8B; CapEx: $35.7B; Free cash flow: $10.1B (TTM FCF: $64.4B)
+- Senior unsecured notes issued: $31.1B net proceeds
+- Total assets: $703.9B; Long-term debt: $77.5B
+- Employees: 194,668 (vs. 185,719 prior year)
+
+**Capital Return:**
+- Quarterly dividend raised 5% to $0.22/share
+
+## (2) Management Commentary / Drivers (Sundar Pichai)
+
+- AI investments and "full stack approach" cited as driving performance across the business
+- Search: AI experiences driving usage; queries at all-time high; 19% revenue growth
+- Google Cloud: 63% growth; backlog nearly doubled QoQ to over $460B; growth led by enterprise AI Solutions, enterprise AI Infrastructure, and core GCP services
+- Strongest quarter ever for consumer AI plans, driven by Gemini App
+- Paid subscriptions reached 350 million (drivers: YouTube and Google One)
+- Gemini Enterprise: 40% QoQ growth in paid monthly active users
+- Waymo: surpassed 500,000 fully autonomous rides per week
+- Gemini first-party models processing >16 billion tokens/minute via direct API (+60% QoQ)
+
+## (3) Forward Guidance
+
+No explicit forward financial guidance was provided in the transcript. Management noted that fluctuations in equity securities values "could significantly contribute to the volatility of OI&E in future periods." Standard forward-looking statement disclaimers were included referencing risks in the 10-K.
+
+## (4) Analyst Q&A Themes
+
+The transcript provided is a press release; no analyst Q&A session is included. A live earnings call webcast was scheduled for 1:30 PM PT / 4:30 PM ET on April 29, 2026, but Q&A content is not part of this transcript.

@@ -1,0 +1,62 @@
+# JPMorgan Chase & Co. — 1Q26 Earnings Supplement Summary
+
+**Note:** The provided document is the Earnings Release Financial Supplement (Exhibit 99.2), not an earnings call transcript. It contains no management commentary, forward guidance, or analyst Q&A. The summary below reflects only the quantitative disclosures and footnoted explanations available.
+
+## (1) Reported Financial Figures — 1Q26
+
+**Consolidated (Reported)**
+- Total net revenue: $49,836M (1Q26) vs. $45,310M (1Q25); +10% YoY
+- Total noninterest expense: $26,850M; +14% YoY
+- Pre-provision profit: $22,986M; +6% YoY
+- Provision for credit losses: $2,507M; -24% YoY (vs. 4Q25 $4,655M which included $2.2B for Apple Card transaction)
+- Net income: $16,494M; +13% YoY
+- Diluted EPS: $5.94 vs. $5.07 (1Q25)
+- ROE: 19%; ROTCE: 23%; ROA: 1.41%
+- Effective tax rate: 19.5%
+
+**Capital (period-end, estimated)**
+- CET1 ratio (Standardized): 14.3% (vs. 14.6% 4Q25, 15.4% 1Q25)
+- Tier 1 leverage: 6.6%; SLR: 5.6%
+- TBVPS: $108.87; Book value/share: $128.38
+
+**Balance Sheet (period-end)**
+- Total assets: $4,900,475M (+12% YoY)
+- Total loans: $1,503,520M (+11% YoY)
+- Total deposits: $2,675,520M (+7% YoY)
+- Long-term debt: $448,764M
+
+**Segment Net Income (1Q26)**
+- CCB: $4,976M (+12% YoY); ROE 32%
+- CIB: $9,044M (+30% YoY); ROE 21%
+- AWM: $1,775M (+12% YoY); ROE 44%
+- Corporate: $699M (-59% YoY)
+
+**CIB Revenue Detail**
+- Investment banking fees: $2,883M (+28% YoY); Advisory $1,266M (+82%)
+- Fixed Income Markets: $7,078M (+21%); Equity Markets: $4,481M (+17%)
+- Securities Services: $1,499M (+18%)
+
+**AWM**
+- Total client assets: $7,103B (+18% YoY)
+- AUM: $4,789B (+16% YoY)
+
+**Credit**
+- Total net charge-offs: $2,316M (NCO rate 0.67%)
+- Allowance for credit losses: $31,097M
+- Nonaccrual loans: $9,583M
+
+## (2) Stated Drivers / Commentary (per footnotes)
+
+- **Apple Card transaction** (announced Jan 7, 2026; forward purchase commitment Dec 30, 2025; closing ~24 months thereafter): drove $2.2B provision in 4Q25; RWA impact updated to ~$30B at 3/31/26 vs. ~$110B at 12/31/25.
+- **Risk function centralization (1Q26):** Risk employees/compensation moved from LOBs into Corporate, with offsetting allocation back to LOB noncompensation expense; no net impact on total noninterest expense. Prior periods restated.
+- **3Q25 transfer:** $44.1B of investment securities transferred AFS→HTM for asset-liability management.
+- **2Q25:** Included $774M income tax benefit from resolution of tax audits and FX translation tax regulations.
+- **4Q25 & 1Q25:** Included FDIC special assessment accrual releases of $326M and $323M, respectively.
+
+## (3) Forward Guidance
+
+None provided in this document.
+
+## (4) Analyst Q&A Themes
+
+None — document contains no Q&A section.

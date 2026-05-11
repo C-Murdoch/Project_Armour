@@ -1,0 +1,40 @@
+{
+  "requested_tickers": [
+    "MSFT",
+    "TSLA",
+    "NVDA"
+  ],
+  "forms": [
+    "6-K",
+    "8-K",
+    "8-K/A"
+  ],
+  "summary": {
+    "total_candidates": 3,
+    "accepted": 0,
+    "rejected": 0,
+    "ingest_failed": 0,
+    "download_failed": 0,
+    "no_target_filings": 0,
+    "no_candidate_files": 0,
+    "sec_request_failed": 3,
+    "ticker_not_found": 0
+  },
+  "rows": [
+    {
+      "ticker": "MSFT",
+      "status": "sec_request_failed",
+      "error": "404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK789019.json"
+    },
+    {
+      "ticker": "TSLA",
+      "status": "sec_request_failed",
+      "error": "404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1318605.json"
+    },
+    {
+      "ticker": "NVDA",
+      "status": "sec_request_failed",
+      "error": "404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1045810.json"
+    }
+  ]
+}

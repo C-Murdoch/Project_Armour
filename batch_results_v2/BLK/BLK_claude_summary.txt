@@ -1,0 +1,57 @@
+# BlackRock Q1 2026 Earnings Release Supplement – Structured Summary
+
+**Report Date:** April 14, 2026 | **Period:** Quarter Ended March 31, 2026
+
+---
+
+## 1. Financial Figures Reported
+
+| Metric | Q1 2026 Value | YoY Change | Sequential Change |
+|---|---|---|---|
+| Assets Under Management | $13.9 trillion | — | — |
+| Base Fees & Securities Lending Revenue | $5.4 billion | — | — |
+| Total Revenue | — | +27% | -4% |
+| Base Fees | — | +24% | +3% |
+| Securities Lending Revenue | — | +14% | +3% |
+| Performance Fees | — | +353% | -64% |
+| Tech Services & Subscription Revenue | — | +22% | 0% |
+| Distribution Fees | — | +21% | +8% |
+| Advisory & Other Revenue | — | +19% | -20% |
+| Total Expenses (as adjusted) | — | +24% | -3% |
+| Employee Comp. & Benefits | — | +27% | -6% |
+| Sales, Asset & Account Expense | — | +25% | +3% |
+| General & Administration | — | +14% | -3% |
+
+- Q1 2026 vs. Q1 2025 revenue variance: **+$1,422 million**
+- Q1 2026 vs. Q4 2025 revenue variance: **-$310 million**
+- Q1 2026 vs. Q1 2025 expense variance: **+$785 million**
+- Q1 2026 vs. Q4 2025 expense variance: **-$131 million**
+- Q1 2026 vs. Q1 2025 advisory/investment fee variance: **+$1,037 million**
+- Q1 2026 vs. Q4 2025 advisory/investment fee variance: **+$160 million**
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+- BlackRock described itself as **"a broadly diversified business across clients, products and geographies."**
+- Base fees are defined as including **investment advisory, administration fees, and securities lending revenue**, with regional data based on client domicile.
+- **LTM organic asset growth rates** and **LTM organic base fee growth rates** were presented across segments including Retail, Institutional Long-term (Active and Index), ETFs, Long-term, and Cash, ranging from **-2% to +13%** and **-1% to +12%** respectively across periods shown.
+- The **Alternatives** segment was highlighted, with client assets and fee-paying AUM disclosed across multi-alternatives, real estate, private equity, private credit, infrastructure, liquid alternatives, and liquid credit — with Q1 2025 vs. Q1 2026 comparisons presented.
+- Notable acquisitions referenced as impacting share counts: **GIP Transaction (October 2024)** adding 6.9 million shares; **HPS Transaction (July 2025)** adding approximately 8.5 million Class B-2 Subco Units.
+- Non-GAAP adjustments include amortization of intangibles, acquisition-related compensation and transaction costs, restructuring charges, and a charitable contribution, among others.
+
+---
+
+## 3. Forward Guidance as Stated
+
+**No explicit forward financial guidance was provided in this transcript.** The document contains only a standard forward-looking statements disclaimer noting that such statements are subject to "numerous assumptions, risks and uncertainties" and that "there is no guarantee that any forecasts made will come to pass." Management explicitly stated it "assumes no duty to and does not undertake to update forward-looking statements."
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+**No analyst Q&A section was included in this transcript.** The document is identified as an **Earnings Release Supplement (Exhibit 99.2)** — a statistical/financial data supplement — and does not contain a question-and-answer component.
+
+---
+
+*This summary is grounded exclusively in the provided transcript. No external data or inferences have been incorporated.*

@@ -1,0 +1,27 @@
+## Scope note
+The provided transcript is BlackRock’s “Q1 2026 Earnings Release Supplement” dated April 14, 2026, not a full earnings call transcript. It contains no analyst Q&A dialogue.
+
+## 1) Exact financial figures reported
+- Assets under management were **$13.9 trillion at March 31, 2026**.
+- **Q1 2026 base fees and securities lending revenue** were **$5.4 billion**.
+- Quarterly revenue exhibit, **$ in millions**:
+  - **Q1 2026 compared to Q1 2025:** **$1,422**.
+  - **Q1 2026 compared to Q4 2025:** **$(310)**.
+  - Percentage changes: base fees **24% year-over-year / 3% sequential**; securities lending revenue **14% / 3%**; performance fees **353% / (64)%**; tech services & subscription revenue **22% / -%**; distribution fees **21% / 8%**; advisory & other revenue **19% / (20)%**; total revenue **27% / (4)%**.
+- Quarterly investment advisory, administration fees and securities lending revenue, **$ in millions**:
+  - **Q1 2026 compared to Q1 2025:** **$1,037**.
+  - **Q1 2026 compared to Q4 2025:** **$160**.
+- Quarterly expense, as adjusted, **$ in millions**:
+  - **Q1 2026 compared to Q1 2025:** **$785**.
+  - **Q1 2026 compared to Q4 2025:** **$(131)**.
+  - Percentage changes: employee compensation & benefits **27% year-over-year / (6)% sequential**; sales, asset & account **25% / 3%**; general & administration **14% / (3)%**; total expense, as adjusted **24% / (3)%**.
+- Capital management notes: **Q4 2024 weighted-average diluted shares** include **6.9 million shares** issued for the acquisition of Global Infrastructure Management, LLC in **October 2024**. **Q3 2025 weighted-average diluted shares** include approximately **8.5 million Class B-2 common units** issued for the acquisition of HPS Investment Partners in **July 2025**.
+
+## 2) Management’s stated drivers and commentary
+The supplement describes BlackRock as “a broadly diversified business across clients, products and geographies.” It states that base fees include investment advisory, administration fees and securities lending revenue, and that base fees and AUM by region are based on client domicile. It also states that beginning in **Q1 2025**, BlackRock updated the presentation of AUM line items and net flows to separately disclose realizations, defined as return of capital/return on investments.
+
+## 3) Forward guidance as stated
+No specific numerical guidance, outlook, or forecast is provided in the transcript. The supplement includes standard forward-looking statement language, noting that such statements are subject to assumptions, risks and uncertainties and that there is “no guarantee that any forecasts made will come to pass.”
+
+## 4) Key analyst Q&A themes
+No analyst Q&A is included in the provided transcript; therefore, no Q&A themes were stated.

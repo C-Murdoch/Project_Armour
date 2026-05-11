@@ -1,0 +1,51 @@
+# NVIDIA Q4 and Fiscal 2026 Earnings Summary
+
+**Note:** The provided document is an earnings press release, not an earnings call transcript. Therefore, sections requiring management Q&A or extended call commentary cannot be populated. Below is a structured summary of explicitly stated content.
+
+## 1. Reported Financial Figures
+
+**Q4 FY26 (quarter ended January 25, 2026):**
+- Revenue: $68.1 billion (+20% Q/Q, +73% Y/Y)
+- GAAP gross margin: 75.0%; Non-GAAP: 75.2%
+- GAAP operating income: $44,299M; Non-GAAP: $46,107M
+- GAAP net income: $42,960M; Non-GAAP: $39,552M
+- GAAP diluted EPS: $1.76; Non-GAAP: $1.62
+- Free cash flow: $34,902M
+
+**Full-Year FY26:**
+- Revenue: $215.9 billion (+65% Y/Y)
+- GAAP gross margin: 71.1%; Non-GAAP: 71.3%
+- GAAP diluted EPS: $4.90; Non-GAAP: $4.77
+- Free cash flow: $96,575M
+- Capital returned to shareholders: $41.1 billion (repurchases + dividends)
+- Remaining buyback authorization: $58.5 billion
+
+**Segment Revenue (Q4 / FY26):**
+- Data Center: $62.3B (+22% Q/Q, +75% Y/Y) / FY $193.7B (+68%)
+- Gaming: $3.7B (+47% Y/Y, -13% Q/Q) / FY $16.0B (+41%)
+- Professional Visualization: $1.3B (+74% Q/Q, +159% Y/Y) / FY $3.2B (+70%)
+- Automotive: $604M (+2% Q/Q, +6% Y/Y) / FY $2.3B (+39%)
+
+## 2. Management's Stated Drivers and Commentary
+
+CEO Jensen Huang stated: "Computing demand is growing exponentially — the agentic AI inflection point has arrived. Grace Blackwell with NVLink is the king of inference today — delivering an order-of-magnitude lower cost per token — and Vera Rubin will extend that leadership even further." He added that "enterprise adoption of agents is skyrocketing" and customers are "racing to invest in AI compute."
+
+Stated drivers by segment:
+- **Data Center:** Major platform shifts — accelerated computing and AI
+- **Gaming:** Strong Blackwell demand; Q/Q decline tied to channel inventory moderating after holiday season
+- **ProViz:** Exceptional demand for Blackwell
+- **Automotive:** Continued adoption of NVIDIA self-driving platforms
+
+Notable announcements: Rubin platform (up to 10x inference token cost reduction vs. Blackwell); multiyear partnership with Meta including millions of Blackwell and Rubin GPUs; Anthropic investment/partnership; Groq licensing agreement; CoreWeave 5+ GW AI factory buildout by 2030.
+
+## 3. Forward Guidance (Q1 FY2027)
+
+- Revenue: $78.0 billion, ±2%; **no Data Center compute revenue from China assumed**
+- GAAP gross margin: 74.9%; Non-GAAP: 75.0% (±50 bps), inclusive of 0.1% SBC impact
+- GAAP operating expenses: ~$7.7B; Non-GAAP: ~$7.5B (includes $1.9B SBC)
+- Full-year FY27 GAAP and non-GAAP tax rate: 17.0%–19.0%
+- Beginning Q1 FY27, non-GAAP measures will include stock-based compensation expense
+
+## 4. Analyst Q&A Themes
+
+Not applicable — the document is a press release and contains no analyst Q&A. A conference call was scheduled for the same day at 2 p.m. Pacific, but its content is not included in this transcript.

@@ -1,0 +1,82 @@
+# Wells Fargo & Company — 1Q26 Quarterly Supplement: Structured Summary
+
+---
+
+## 1. Exact Financial Figures Reported (1Q26, Quarter Ended March 31, 2026)
+
+**Income Statement**
+- Total revenue: $21,446M (vs. $21,292M in 4Q25; $20,149M in 1Q25)
+- Net interest income: $12,096M (vs. $12,331M in 4Q25; $11,495M in 1Q25)
+- Total noninterest income: $9,350M (vs. $8,961M in 4Q25; $8,654M in 1Q25)
+- Total noninterest expense: $14,330M (vs. $13,726M in 4Q25; $13,891M in 1Q25)
+- Pre-tax pre-provision profit (PTPP): $7,116M (vs. $7,566M in 4Q25; $6,258M in 1Q25)
+- Provision for credit losses: $1,135M (vs. $1,040M in 4Q25)
+- Wells Fargo net income: $5,253M (vs. $5,361M in 4Q25; $4,894M in 1Q25)
+- Net income applicable to common stock: $5,000M (vs. $5,114M in 4Q25; $4,616M in 1Q25)
+- Diluted EPS: $1.60 (vs. $1.62 in 4Q25; $1.39 in 1Q25)
+- Dividends declared per common share: $0.45
+
+**Balance Sheet (Period-End)**
+- Total assets: $2,205,752M
+- Total loans: $1,016,787M
+- Total deposits: $1,454,939M
+- Allowance for credit losses for loans: $14,374M (1.41% of total loans)
+- Common stockholders' equity: $163,188M
+- Book value per common share: $53.25
+- Tangible book value per common share: $44.98
+
+**Performance Ratios**
+- ROA: 0.98%
+- ROE: 12.2%
+- ROTCE: 14.5%
+- Net interest margin (taxable-equivalent): 2.47% (vs. 2.60% in 4Q25; 2.67% in 1Q25)
+- Average deposit cost: 1.43% (vs. 1.44% in 4Q25; 1.58% in 1Q25)
+
+**Capital Ratios (Standardized Approach, Preliminary)**
+- CET1: 10.3% (vs. 10.6% in 4Q25; 11.1% in 1Q25)
+- Tier 1 capital ratio: 11.4%
+- Total capital ratio: 13.8%
+- Standardized RWAs: $1,315.6B
+
+**Credit Quality**
+- Total net loan charge-offs: $1,100M (0.45% annualized of average loans)
+- Total nonperforming assets: $8,768M (0.86% of total loans)
+- Total nonaccrual loans: $8,469M (0.83% of total loans)
+
+**Headcount:** 200,999 (period-end), down from 215,367 in 1Q25
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+- **Revenue growth year-over-year:** Total revenue increased from $20,149M in 1Q25 to $21,446M in 1Q26, driven by higher noninterest income ($8,654M to $9,350M) and net interest income growth ($11,495M to $12,096M).
+- **NIM compression quarter-over-quarter:** Net interest margin declined to 2.47% from 2.60% in 4Q25, with average loan yields falling from 5.78% to 5.62% and total interest-earning asset yields declining from 4.75% to 4.58%.
+- **Expense increase:** Noninterest expense rose to $14,330M from $13,726M in 4Q25, driven primarily by personnel costs ($9,593M vs. $9,077M), partially offset by lower professional and outside services ($1,066M vs. $1,236M).
+- **Loan growth:** Period-end loans grew to $1,016,787M from $986,167M in 4Q25, led by commercial and industrial loans ($481,915M vs. $452,068M) and auto loans ($53,794M vs. $50,487M).
+- **Capital allocation methodology update:** In 1Q26, the company updated assumptions and methodologies used to allocate capital across segments, resulting in a notable reduction in Consumer Banking and Lending allocated capital (to $33,000M from $45,500M) and an increase in Corporate and Investment Banking (to $46,500M from $44,000M).
+- **Segment reorganization:** In 1Q26, revenue, expense, loans, and deposits associated with clients receiving wealth management and financial planning services in consumer bank branches were moved from Wealth and Investment Management to Consumer, Small and Business Banking. Prior periods were revised accordingly.
+- **Merchant services acquisition:** In April 2025, Wells Fargo completed its acquisition of the remaining interest in its merchant services joint venture; revenue is now included in card fees.
+- **CIB Markets strength:** Corporate and Investment Banking total revenue rose to $5,278M from $4,616M in 4Q25, with FICC revenue of $1,583M and total Markets revenue of $2,173M.
+- **WIM client assets:** Total company-wide client assets were $2,483B at period-end, down from $2,509B in 4Q25.
+- **Share repurchases:** Common shares outstanding declined to 3,064.3M from 3,261.7M in 1Q25, reflecting ongoing buyback activity (treasury stock increased to $131,477M).
+- **Net interest income excluding Markets:** $11,615M in 1Q26, down from $11,973M in 4Q25 and up from $11,364M in 1Q25.
+
+---
+
+## 3. Forward Guidance as Stated
+
+**The transcript (quarterly supplement) contains no explicit forward guidance statements.** The document notes: *"Financial results reported in this document are preliminary. Final financial results and other disclosures will be reported in our Quarterly Report on Form 10-Q for the quarter ended March 31, 2026, and may differ materially from the results and disclosures in this document due to, among other things, the completion of final review procedures, the occurrence of subsequent events, or the discovery of additional information."*
+
+No quantitative or qualitative forward-looking guidance for future periods was provided in this document.
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+**This document is a quarterly financial data supplement (Exhibit 99.2) and does not contain an earnings call transcript or analyst Q&A section.** No analyst questions or management responses are included. Key topics that the financial data would likely invite scrutiny on — based solely on figures disclosed — include:
+
+- The sequential decline in net interest margin (2.60% to 2.47%) and net interest income ($12,331M to $12,096M)
+- The sequential increase in noninterest expense ($13,726M to $14,330M), particularly personnel costs
+- The decline in CET1 ratio (10.6% to 10.3%) alongside rising RWAs ($1,294.6B to $1,315.6B)
+- The rationale and impact of the 1Q26 capital allocation methodology update
+- Continued commercial and industrial loan growth and associated credit quality trends

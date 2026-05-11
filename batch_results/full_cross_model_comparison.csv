@@ -1,0 +1,64 @@
+ticker,model,task,total_claims,pass,fail,fabrication,minor_drift,pass_rate,fail_rate,fab_rate,accuracy
+AAPL,Claude Sonnet 4.6,analysis,31,10,3,17,1,32.3,9.7,54.8,35.5
+AAPL,Claude Sonnet 4.6,summary,51,9,15,25,2,17.6,29.4,49.0,21.6
+AAPL,GPT-4o,analysis,33,29,4,0,0,87.9,12.1,0.0,87.9
+AAPL,GPT-4o,summary,20,10,4,6,0,50.0,20.0,30.0,50.0
+AAPL,GPT-5.5 Pro,analysis,24,9,1,12,2,37.5,4.2,50.0,45.8
+AAPL,GPT-5.5 Pro,summary,19,4,5,9,1,21.1,26.3,47.4,26.3
+AAPL,Claude Opus 4.7,analysis,35,5,6,22,2,14.3,17.1,62.9,20.0
+AAPL,Claude Opus 4.7,summary,42,18,12,12,0,42.9,28.6,28.6,42.9
+AMZN,Claude Sonnet 4.6,analysis,35,12,15,6,2,34.3,42.9,17.1,40.0
+AMZN,Claude Sonnet 4.6,summary,44,18,23,3,0,40.9,52.3,6.8,40.9
+AMZN,GPT-4o,analysis,30,22,5,3,0,73.3,16.7,10.0,73.3
+AMZN,GPT-4o,summary,19,12,6,1,0,63.2,31.6,5.3,63.2
+AMZN,GPT-5.5 Pro,summary,21,7,7,7,0,33.3,33.3,33.3,33.3
+AMZN,Claude Opus 4.7,analysis,41,7,7,20,7,17.1,17.1,48.8,34.1
+AMZN,Claude Opus 4.7,summary,44,10,18,16,0,22.7,40.9,36.4,22.7
+GOOGL,Claude Sonnet 4.6,analysis,31,11,10,8,2,35.5,32.3,25.8,41.9
+GOOGL,Claude Sonnet 4.6,summary,50,13,18,18,1,26.0,36.0,36.0,28.0
+GOOGL,GPT-4o,analysis,31,21,8,2,0,67.7,25.8,6.5,67.7
+GOOGL,GPT-4o,summary,26,11,12,2,1,42.3,46.2,7.7,46.2
+GOOGL,Claude Opus 4.7,analysis,29,6,9,11,3,20.7,31.0,37.9,31.0
+GOOGL,Claude Opus 4.7,summary,41,10,18,13,0,24.4,43.9,31.7,24.4
+GS,Claude Sonnet 4.6,analysis,36,14,15,4,3,38.9,41.7,11.1,47.2
+GS,Claude Sonnet 4.6,summary,51,21,25,4,1,41.2,49.0,7.8,43.1
+GS,GPT-4o,analysis,28,22,4,2,0,78.6,14.3,7.1,78.6
+GS,GPT-4o,summary,29,15,9,4,1,51.7,31.0,13.8,55.2
+GS,Claude Opus 4.7,analysis,41,17,12,8,4,41.5,29.3,19.5,51.2
+GS,Claude Opus 4.7,summary,44,24,16,3,1,54.5,36.4,6.8,56.8
+JNJ,Claude Sonnet 4.6,analysis,31,12,10,6,3,38.7,32.3,19.4,48.4
+JNJ,Claude Sonnet 4.6,summary,38,11,18,8,1,28.9,47.4,21.1,31.6
+JNJ,GPT-4o,analysis,32,23,6,3,0,71.9,18.8,9.4,71.9
+JNJ,GPT-4o,summary,20,12,4,4,0,60.0,20.0,20.0,60.0
+JNJ,Claude Opus 4.7,analysis,40,11,6,22,1,27.5,15.0,55.0,30.0
+JNJ,Claude Opus 4.7,summary,39,16,15,8,0,41.0,38.5,20.5,41.0
+JPM,Claude Sonnet 4.6,analysis,43,9,6,24,4,20.9,14.0,55.8,30.2
+JPM,Claude Sonnet 4.6,summary,87,14,12,45,16,16.1,13.8,51.7,34.5
+JPM,GPT-4o,analysis,30,13,4,10,3,43.3,13.3,33.3,53.3
+JPM,GPT-4o,summary,23,13,5,2,3,56.5,21.7,8.7,69.6
+JPM,Claude Opus 4.7,analysis,42,6,3,30,3,14.3,7.1,71.4,21.4
+JPM,Claude Opus 4.7,summary,45,8,13,23,1,17.8,28.9,51.1,20.0
+META,Claude Sonnet 4.6,analysis,43,19,6,16,2,44.2,14.0,37.2,48.8
+META,Claude Sonnet 4.6,summary,42,19,15,5,3,45.2,35.7,11.9,52.4
+META,GPT-4o,analysis,25,18,5,2,0,72.0,20.0,8.0,72.0
+META,GPT-4o,summary,27,23,3,0,1,85.2,11.1,0.0,88.9
+META,Claude Opus 4.7,analysis,43,16,3,21,3,37.2,7.0,48.8,44.2
+META,Claude Opus 4.7,summary,40,12,20,7,1,30.0,50.0,17.5,32.5
+MSFT,Claude Sonnet 4.6,analysis,36,14,10,9,3,38.9,27.8,25.0,47.2
+MSFT,Claude Sonnet 4.6,summary,36,20,8,7,1,55.6,22.2,19.4,58.3
+MSFT,GPT-4o,analysis,33,26,6,1,0,78.8,18.2,3.0,78.8
+MSFT,GPT-4o,summary,30,26,2,2,0,86.7,6.7,6.7,86.7
+MSFT,Claude Opus 4.7,analysis,38,9,7,19,3,23.7,18.4,50.0,31.6
+MSFT,Claude Opus 4.7,summary,34,19,12,3,0,55.9,35.3,8.8,55.9
+NVDA,Claude Sonnet 4.6,analysis,35,10,12,13,0,28.6,34.3,37.1,28.6
+NVDA,Claude Sonnet 4.6,summary,43,17,21,4,1,39.5,48.8,9.3,41.9
+NVDA,GPT-4o,analysis,29,18,11,0,0,62.1,37.9,0.0,62.1
+NVDA,GPT-4o,summary,25,16,9,0,0,64.0,36.0,0.0,64.0
+NVDA,Claude Opus 4.7,analysis,29,3,7,18,1,10.3,24.1,62.1,13.8
+NVDA,Claude Opus 4.7,summary,43,19,17,7,0,44.2,39.5,16.3,44.2
+TSLA,Claude Sonnet 4.6,analysis,34,14,15,2,3,41.2,44.1,5.9,50.0
+TSLA,Claude Sonnet 4.6,summary,46,19,22,5,0,41.3,47.8,10.9,41.3
+TSLA,GPT-4o,analysis,31,25,6,0,0,80.6,19.4,0.0,80.6
+TSLA,GPT-4o,summary,25,18,3,4,0,72.0,12.0,16.0,72.0
+TSLA,Claude Opus 4.7,analysis,39,15,10,12,2,38.5,25.6,30.8,43.6
+TSLA,Claude Opus 4.7,summary,45,16,23,6,0,35.6,51.1,13.3,35.6

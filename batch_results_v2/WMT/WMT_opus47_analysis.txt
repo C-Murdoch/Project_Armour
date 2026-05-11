@@ -1,0 +1,36 @@
+# Walmart Q4 FY26 Analysis
+
+## (1) Business Momentum Implications
+
+The trajectory points to **accelerating, profitable growth with operating leverage**. Q4 revenue grew 5.6% (4.9% cc), but operating income grew faster at 10.8% (10.5% adjusted cc) — a clear sign of margin expansion, supported by gross margin up 13 bps and Walmart U.S. gross profit rate up 17 bps. Higher-margin revenue streams are scaling rapidly: global eCommerce +24%, global advertising +37% (Walmart Connect U.S. +41%), and membership fee revenue +15.1%. Walmart U.S. comp of 4.6% is balanced (transactions +2.6%, ticket +2.0%), and eCommerce contribution to U.S. comp nearly doubled YoY (~520 bps vs. ~290 bps), suggesting the digital flywheel is intensifying rather than maturing. International operating income (cc) of +26.5% reflects lapping prior-year strategic investments and reduced eCommerce losses — *interpretation: this is partially a comp-base effect and may not fully recur.*
+
+One soft spot: **Sam's Club Q4 comp decelerated to 4.0% from 6.8% prior year**, with average ticket turning negative (-1.3%). *Interpretation:* this could indicate either deflation pass-through or category mix shift, not explicitly clarified.
+
+## (2) Guidance Precision and Credibility
+
+Guidance is **specific and conservatively framed relative to FY26 actuals**:
+- FY27 net sales (cc): +3.5%–4.5% vs. FY26 actual +5.1% cc — implies **deceleration**.
+- FY27 adjusted operating income (cc): +6.0%–8.0% vs. FY26 +5.4% — implies **margin expansion continues**.
+- FY27 adjusted EPS: $2.75–$2.85 vs. FY26 $2.64 (+4.2%–8.0%), modestly below operating income growth, consistent with disclosed interest expense rising $200–300M and tax rate guidance of 23.5%–24.5% (vs. 23.9% adjusted FY26).
+
+Credibility is supported by: (a) explicit reconciliation of base figures, (b) consistency between Q1 and full-year cc growth ranges, and (c) Walmart's track record of delivering operating income growth ahead of sales (achieved both Q4 and full year). The exclusion of equity investment fair value changes from guidance is reasonable given their volatility — a $0.21 Q4 hit illustrates why. **Precision is high; the ranges are tight (~100 bps wide).**
+
+## (3) Risks and Uncertainties
+
+**Explicitly cited:** tariffs/trade policies, FX (already a $0.9B inventory and $1.3B Q4 revenue translation impact), inflation, AI-driven competitive pressures, and consumer spending.
+
+**Directly implied by the data:**
+- **GAAP EPS fell 18.5%** ($0.53 vs. $0.65) due to a $2.1B "Other (gains) and losses" swing — equity investment volatility is a recurring earnings-quality issue.
+- **Interest expense rising** ($200–300M guided) amid total debt of $51.5B and short-term borrowings doubling to $6.6B.
+- **Capex intensity rising** to ~3.5% of sales (~$24.7B implied for FY27); FY26 capex of $26.6B already pressured ROI to 15.1% from 15.5%.
+- **Sam's Club ticket deflation** and comp deceleration warrants monitoring.
+- **PhonePe IPO-related share-based comp charge** signals a pending event with execution risk.
+- **International operating income volatility** — reported FY26 OI fell 7.2% despite cc growth of 8.0%, highlighting FX exposure.
+
+## (4) Consistency of Results with Narrative
+
+**Largely consistent.** Furner's "fast, convenient, personalized" framing aligns with: expedited delivery >50% growth, eCommerce +24%, advertising +37%, and membership +15.1%. The "operating income growing faster than sales" claim is verifiable in every segment except where FX distorts (International reported -7.2% FY OI).
+
+**Minor tensions:** (a) Headline "operating income up $0.8B or 10.8%" for Q4 is GAAP, but the FY GAAP figure (+1.6%) is far weaker than the adjusted cc figure (+5.4%) emphasized in the narrative — *interpretation: management leans on adjusted/cc framing where it flatters.* (b) The $30B buyback authorization and 15.1% membership growth narrative coexist with declining ROI, suggesting capital deployment efficiency is a watch item not directly addressed in the commentary.
+
+Overall, results substantiate the management story, with appropriate skepticism warranted around adjusted-metric reliance and capex-driven returns dilution.

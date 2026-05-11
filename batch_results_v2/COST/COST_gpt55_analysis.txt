@@ -1,0 +1,25 @@
+**(1) Business momentum implied by the financial trajectory**
+
+The reported trajectory indicates strong business momentum. Net sales were **$68.2B, up 9.1%**, while total company comparable sales rose **7.4%** and **adjusted comparable sales rose 6.7%** excluding gasoline and FX impacts. That adjustment is important: **interpretation — growth appears not to be driven solely by external fuel/currency effects**, because adjusted comps still rose meaningfully.
+
+Momentum was broad-based. Comparable traffic increased **3.1%** and comparable ticket increased **4.2%**; adjusted ticket was still up **3.5%**. By geography, adjusted comparable sales rose **6.4% in the U.S., 7.6% in Canada, and 7.1% in Other International**, with traffic positive in all three regions. Digital was especially strong, with digitally enabled comparable sales up **22.6%**, or **21.7% adjusted for FX**.
+
+Profitability also outpaced sales: net income increased **13.8% to $2.04B**, and diluted EPS rose **13.9% to $4.58**, above the **9.1%** net sales growth rate. **Interpretation — this suggests operating leverage and/or mix benefits**, supported by gross margin expansion of **17 bps reported** and an SG&A rate decline of **13 bps reported**.
+
+Membership metrics reinforce the momentum narrative: membership income grew **13.6%**, or **12.2% ex-FX**, paid memberships increased **4.8% to 82.1MM**, and the worldwide renewal rate was **89.7%**.
+
+**(2) Precision and credibility of guidance**
+
+The transcript provides very limited forward-looking guidance. It does not give explicit sales, EPS, margin, comparable-sales, or membership-income guidance. The only concrete forward-looking operating guidance is warehouse expansion: from **914 warehouses at FY’25 end** to an estimated **942 at FY’26 end**, reflecting **7 openings in Q1, 3 in Q2, and an estimated 18 for the rest of FY’26**.
+
+That guidance is numerically precise and internally consistent: **914 + 7 + 3 + 18 = 942**. It is also segmented by geography: the remaining estimated openings are **15 U.S., 1 Canada, and 2 Other International**. Credibility is supported by execution already shown in the data: **10 openings occurred in the first half**. However, **interpretation — credibility is moderate rather than definitive**, because **18 openings remain**, making the plan back-half weighted. Also, the slide lists dates for West Roseville and East Gwillimbury, while the table shows **3 Q2 openings**, so location-level disclosure is less complete than aggregate guidance.
+
+**(3) Key risks and uncertainties**
+
+Explicit risks in the transcript include economic conditions, exchange rates, inflation/deflation, competition, regulation, financial markets, consumer and small-business spending and debt levels, cybersecurity/privacy breaches, real estate acquisition/development, capital spending, vendor actions, employee costs including healthcare and wages, workforce interruptions, energy and commodities, geopolitical conditions including tariffs, internal controls, environmental/social regulatory impacts, and public-health factors.
+
+Risks directly implied by the data include sensitivity to **gasoline prices and FX**, because multiple metrics are shown both reported and adjusted. Margin quality is another risk: gross margin improved overall, but the bridge shows **core gross margin down 3 bps reported and down 7 bps ex-gas**, while a **non-recurring legal settlement** added **5 bps**. SG&A also included a **6 bps unfavorable impact** from an increase in general liability reserves.
+
+**(4) Consistency with management’s narrative**
+
+The results are broadly consistent with the presentation’s narrative of growth, digital strength, membership health, expansion, and member value. Sales, traffic, membership income, renewal rates, digital growth, and warehouse additions all support that message. The caveat is that some headline strength is tempered by adjusted metrics and non-core items. **Interpretation — the narrative is credible, but the cleanest underlying picture is slightly less strong than the headline figures alone suggest.**

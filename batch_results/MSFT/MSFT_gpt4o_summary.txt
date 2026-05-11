@@ -1,0 +1,39 @@
+**Microsoft Q3 2026 Earnings Call Summary**
+
+**Financial Figures:**
+For the quarter ending March 31, 2026, Microsoft reported:
+- Revenue: $82.9 billion, an 18% increase year-over-year (15% in constant currency).
+- Operating Income: $38.4 billion, a 20% increase (16% in constant currency).
+- Net Income: $31.8 billion, a 23% increase on a GAAP basis and 20% on a non-GAAP basis (18% in constant currency).
+- Diluted Earnings Per Share: $4.27, a 23% increase on a GAAP basis and 21% on a non-GAAP basis (18% in constant currency).
+
+**Management Commentary:**
+Satya Nadella, CEO, emphasized the focus on delivering cloud and AI solutions, highlighting the AI business's annual revenue run rate surpassing $37 billion, a 123% increase year-over-year. Amy Hood, CFO, noted that the results exceeded expectations across revenue, operating income, and earnings per share, driven by strong execution and growing demand for Microsoft Cloud.
+
+**Business Highlights:**
+- Microsoft Cloud revenue was $54.5 billion, up 29% (25% in constant currency).
+- Productivity and Business Processes revenue was $35.0 billion, up 17% (13% in constant currency).
+  - Microsoft 365 Commercial cloud revenue increased 19% (15% in constant currency).
+  - Microsoft 365 Consumer cloud revenue increased 33% (29% in constant currency).
+  - LinkedIn revenue increased 12% (9% in constant currency).
+  - Dynamics 365 revenue increased 22% (17% in constant currency).
+- Intelligent Cloud revenue was $34.7 billion, up 30% (28% in constant currency).
+  - Azure and other cloud services revenue increased 40% (39% in constant currency).
+- More Personal Computing revenue was $13.2 billion, a decrease of 1% (3% in constant currency).
+  - Windows OEM and Devices revenue decreased 2% (3% in constant currency).
+  - Xbox content and services revenue decreased 5% (7% in constant currency).
+  - Search advertising revenue excluding traffic acquisition costs increased 12% (9% in constant currency).
+
+**Forward Guidance:**
+Microsoft did not provide specific forward guidance figures in the transcript but mentioned that forward-looking guidance would be discussed in the earnings conference call and webcast.
+
+**Key Analyst Q&A Themes:**
+The transcript does not include specific Q&A details, but typical themes in such calls often revolve around:
+- Clarifications on revenue growth drivers, particularly in cloud and AI segments.
+- Impact of foreign currency fluctuations on financial results.
+- Strategic investments, particularly in AI and cloud infrastructure.
+- Competitive positioning and market share in key business segments.
+- Future outlook on product development and innovation, especially in AI.
+
+**Additional Notes:**
+Microsoft returned $10.2 billion to shareholders through dividends and share repurchases during the quarter. The company also highlighted its commitment to innovation and customer success through continuous product and service enhancements. The impact of investments in OpenAI was noted, with a $14 million decrease in net income for the quarter due to these investments.

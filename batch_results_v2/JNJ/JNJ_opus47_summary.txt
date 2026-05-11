@@ -1,0 +1,48 @@
+# Johnson & Johnson Q1 2026 Earnings Summary
+
+**Note:** The provided document is a press release, not an earnings call transcript. There is no analyst Q&A content available. The summary below is grounded strictly in the press release text.
+
+## 1. Financial Figures Reported
+
+**Q1 2026 Consolidated Results:**
+- Reported Sales: $24,062M (vs. $21,893M Q1 2025), +9.9%
+- Operational Sales Growth: +6.4%
+- Adjusted Operational Sales Growth: +5.3%
+- Net Earnings: $5,235M (vs. $10,999M), -52.4%
+- Diluted EPS: $2.14 (vs. $4.54), -52.9%
+- Adjusted Net Earnings: $6,614M (vs. $6,706M), -1.4%
+- Adjusted Diluted EPS: $2.70 (vs. $2.77), -2.5%
+- Free Cash Flow: ~$1,500M (vs. $3,379M)
+
+**Regional Sales (Q1 2026):**
+- U.S.: $13,330M, +8.3% reported, +6.2% adjusted operational
+- International: $10,732M, +11.9% reported (+8.0% currency), +4.0% adjusted operational
+
+**Segment Sales (Q1 2026):**
+- Innovative Medicine: $15,426M, +11.2% reported, +7.4% operational, +5.6% adjusted operational
+- MedTech: $8,636M, +7.7% reported, +4.6% operational, +4.7% adjusted operational
+
+## 2. Management's Stated Drivers and Commentary
+
+CEO Joaquin Duato stated J&J had "a strong start to 2026" and is "delivering on its promise for a year of accelerated growth and impact," citing portfolio/pipeline depth and "multiple game-changing approvals."
+
+**Innovative Medicine drivers:** DARZALEX, CARVYKTI, ERLEADA, RYBREVANT/LAZCLUZE (Oncology); TREMFYA (Immunology); SPRAVATO (Neuroscience). Net acquisitions/divestitures contributed +1.8% (primarily CAPLYTA). Growth was offset by ~(920) bps from STELARA and IMBRUVICA.
+
+**MedTech drivers:** Electrophysiology products, Abiomed, Shockwave (Cardiovascular); trauma (Orthopaedics). Divestitures impacted growth by -0.1%.
+
+**Key Approvals/Launches cited:** ICOTYDE (oral peptide for plaque psoriasis), TECVAYLI + DARZALEX FASPRO (multiple myeloma 2L), VARIPULSE Pro in Europe ("5 times faster"), TECNIS PureSee IOL.
+
+## 3. Forward Guidance (Raised vs. January 2026)
+
+**Full-Year 2026 Guidance (April 2026):**
+- Adjusted Operational Sales growth: 5.6%–6.6% (midpoint 6.1%) — raised from 5.4%–6.4%
+- Operational Sales: $99.7B–$100.7B (midpoint $100.2B), +5.9%–6.9%
+- Estimated Reported Sales: $100.3B–$101.3B (midpoint $100.8B), +6.5%–7.5%
+- Adjusted Operational EPS: $11.30–$11.50 (midpoint $11.40), +4.7%–6.7%
+- Adjusted EPS: $11.45–$11.65 (midpoint $11.55), +6.1%–8.1%
+
+Company stated it is "Solidifying path to double-digit growth by the end of the decade" and announced an Enterprise Business Review for December 8, 2026.
+
+## 4. Analyst Q&A Themes
+
+Not available — the source document is a press release, not a conference call transcript. The release notes a webcast was scheduled for 8:30 a.m. ET, but no Q&A content is provided.

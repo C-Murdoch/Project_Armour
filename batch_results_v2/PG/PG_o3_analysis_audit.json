@@ -1,0 +1,807 @@
+{
+  "source_facts": {
+    "sentences": [
+      "us-gaap:CommonStockMember",
+      "pg:A0.110Due2026Member",
+      "pg:A3.250EURNotesDue2026Member",
+      "pg:A4.875EURDueMay2027Member",
+      "pg:A1.200Due2028Member",
+      "pg:A3.150EURNotesDue2028Member",
+      "pg:A1.250Due2029Member",
+      "pg:A1.800Due2029Member",
+      "pg:A6.250GBPDueJanuary2030Member",
+      "pg:A0.350Due2030Member",
+      "pg:A0.230Due2031Member",
+      "pg:A3.250EURNotesDue2031Member",
+      "pg:A5.250GBPDueJanuary2033Member",
+      "pg:A2.900NotesDue2033Member",
+      "pg:A3.200EURNotesDue2034Member",
+      "pg:A1.875Due2038Member",
+      "pg:A0.900Due2041Member",
+      "pg:A3.650NotesDue2045Member",
+      "UNITED STATES",
+      "SECURITIES AND EXCHANGE COMMISSION",
+      "WASHINGTON, D.C.",
+      "CURRENT REPORT",
+      "Pursuant to Section 13 OR 15(d) of The Securities Exchange Act Of 1934",
+      "Date of Report (Date of earliest event reported)",
+      "April 24, 2026",
+      "PROCTER & GAMBLE CO",
+      "(Exact name of registrant as specified in its charter)",
+      "(State of Incorporation)",
+      "(Commission File Number)",
+      "Employer Identification Number)",
+      "One Procter & Gamble Plaza",
+      "One Procter & Gamble Plaza",
+      "(Address of principal executive offices)",
+      "(Registrant's telephone number, including area code)",
+      "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):",
+      "Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))",
+      "Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "Securities registered pursuant to Section 12(b) of the Act:",
+      "Title of each class",
+      "Trading Symbol",
+      "Name of each exchange on which registered",
+      "Common Stock, without Par Value",
+      "0.110% Notes due 2026",
+      "3.250% EUR Notes due 2026",
+      "4.875% EUR notes due May 2027",
+      "1.200% Notes due 2028",
+      "3.150% EUR Notes due 2028",
+      "1.250% Notes due 2029",
+      "1.800% Notes due 2029",
+      "6.250% GBP notes due January 2030",
+      "0.350% Notes due 2030",
+      "0.230% Notes due 2031",
+      "3.250% EUR Notes due 2031",
+      "5.250% GBP notes due January 2033",
+      "2.900% Notes due 2033",
+      "3.200% EUR Notes due 2034",
+      "1.875% Notes due 2038",
+      "0.900% Notes due 2041",
+      "3.650% Notes due 2045",
+      "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "Emerging growth company",
+      "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "RESULTS OF OPERATIONS AND FINANCIAL CONDITION",
+      "April 24, 2026",
+      ", The Procter & Gamble Company (the \"Company\") issued a news release with respect to earnings for the quarter ended March 31, 2026.",
+      "The Company is furnishing this 8-K pursuant to Item 2.02, \"Results of Operations and Financial Condition.\"",
+      "FINANCIAL STATEMENTS AND EXHIBITS",
+      "Exhibit Number",
+      "Description",
+      "News Release by The Procter & Gamble Company dated",
+      "April 24, 2026",
+      "Cover Page Interactive Data File (embedded within the Inline XBRL document).",
+      "Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this Report to be signed on its behalf by the undersigned hereunto duly authorized.",
+      "THE PROCTER & GAMBLE COMPANY",
+      "/s/ SANDRA T.",
+      "Lane, Assistant Secretary",
+      "News Release by The Procter & Gamble Company dated April 24, 2026"
+    ],
+    "entities": [
+      "Assistant Secretary",
+      "Commission File Number",
+      "Common Stock",
+      "Cover Page Interactive Data File",
+      "Employer Identification Number",
+      "Exchange Act",
+      "Exhibit Number\nDescription",
+      "False\n\nIf",
+      "False\nFalse\nFalse\nFalse\nFalse",
+      "False\nPre",
+      "False\nSoliciting",
+      "False\nWritten",
+      "Financial Condition",
+      "Gamble Company",
+      "Gamble Plaza",
+      "General Instruction",
+      "News Release",
+      "On\nApril",
+      "One Procter",
+      "Par Value",
+      "Securities Act",
+      "Securities Exchange Act",
+      "The Company",
+      "The Procter",
+      "The Securities Exchange Act Of",
+      "Trading Symbol\nName",
+      "Zip Code"
+    ],
+    "numbers": [
+      "0.110",
+      "0.230",
+      "0.350",
+      "0.900",
+      "0000080424",
+      "04",
+      "0411980",
+      "1",
+      "1.200",
+      "1.250",
+      "1.800",
+      "1.875",
+      "1100",
+      "12",
+      "12b",
+      "13",
+      "15",
+      "17",
+      "1933",
+      "1934",
+      "2",
+      "2.02",
+      "2.900",
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2030",
+      "2031",
+      "2033",
+      "2034",
+      "2038",
+      "2041",
+      "2045",
+      "20549",
+      "230.405",
+      "230.425",
+      "24",
+      "240",
+      "240.12b",
+      "3.150",
+      "3.200",
+      "3.250",
+      "3.650",
+      "31",
+      "4",
+      "4.875",
+      "405",
+      "425",
+      "434",
+      "45202",
+      "5.250",
+      "6.250",
+      "8",
+      "9.01",
+      "983",
+      "99.1"
+    ],
+    "periods": [
+      "quarter"
+    ],
+    "table_values": {
+      "False": 2026.0,
+      "us-gaap:CommonStockMember": 2026.0,
+      "WASHINGTON, D.C.": 20549.0,
+      "FORM": 8.0,
+      "Pursuant to Section": 13.0,
+      "April": 24.0,
+      "Ohio": 1.0,
+      "OH": 31.0,
+      ",": 45202.0,
+      "(": 983.0,
+      "Check the appropriate box below if the Form": 8.0,
+      "Written communications pursuant to Rule": 425.0,
+      "Securities registered pursuant to Section": 12.0,
+      "PG": 0.11,
+      "NYSE": 3.65,
+      "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule": 405.0,
+      "ITEM": 9.01,
+      "Exhibit Number": 99.1,
+      "Pursuant to the requirements of the Securities Exchange Act of": 1934.0,
+      "/s/ SANDRA T. LANE": 4.0,
+      "EXHIBIT(S)": 99.1,
+      "News Release by The Procter & Gamble Company dated April": 24.0
+    }
+  },
+  "parsed_output": {
+    "sentences": [
+      "This Form 8-K is essentially a cover sheet: it discloses that Procter & Gamble filed its March-quarter earnings release on 24 April 2026 and attaches that release as Exhibit 99.1, but the body of the release itself is not reproduced in the supplied transcript.",
+      "Consequently, the only hard data available here are (a) the fact that results were released, (b) the list of exchange-traded debt instruments and their maturities/currencies, and (c) the routine legal boilerplate.",
+      "Everything else\u2014revenue growth, EPS, organic sales, margin drivers, outlook figures, or qualitative narrative\u2014is absent.",
+      "The observations below therefore focus strictly on what can be gleaned, and they flag any inference explicitly.",
+      "Implications for business momentum",
+      "Fact: The company continues to produce quarterly earnings releases on schedule (the 8-K is dated the same day as the release).",
+      "Interpretation: Timely filing suggests that operations and reporting systems are functioning normally; companies under severe stress sometimes delay filings.",
+      "Fact: A broad array of notes is outstanding, ranging from 0.110 % due 2026 to 3.650 % due 2045, in USD, EUR and GBP.",
+      "Interpretation: The ability to tap multiple currencies and maintain investment-grade-type coupons implies sustained access to capital markets, typically consistent with stable or positive business momentum.",
+      "Beyond those points, no revenue or profit trajectory can be extracted from the transcript, so any more granular commentary on momentum would be speculation and is therefore omitted.",
+      "Assessment of the precision and credibility of stated guidance",
+      "No guidance figures\u2014neither numeric ranges nor qualitative descriptors such as \u201cmid-single-digit organic sales growth\u201d or \u201cEPS growth in the high teens\u201d\u2014appear in the transcript.",
+      "Accordingly:",
+      "Fact: Guidance is not contained in the material provided.",
+      "Conclusion: Precision cannot be assessed, and credibility cannot be tested against historical forecasting accuracy or against current-quarter performance.",
+      "Any statement about guidance quality would be unsupported.",
+      "Key risks or uncertainties mentioned or implied",
+      "Explicitly mentioned: none.",
+      "Currency exposure (interpretation): The company has sizeable EUR- and GBP-denominated debt (e.g., 3.250 % EUR notes due 2031, 6.250 % GBP notes due 2030).",
+      "This structure creates translation and repayment risk if European or UK-based cash flows deteriorate or if FX rates move adversely.",
+      "Interest-rate risk (interpretation): Coupon rates range from 0.110 % to 6.250 %.",
+      "Future rate movements could affect refinancing costs.",
+      "Maturity concentration (interpretation): There is a clustering of maturities in the late-2020s/early-2030s (2026, 2028, 2029, 2030, 2031, 2033).",
+      "If credit markets tighten during that window, rollover risk rises.",
+      "The filing offers no commentary on commodity price volatility, competitive dynamics, regulatory issues, or geopolitical exposure, so none can be cited from the text.",
+      "Consistency of reported results with management\u2019s narrative",
+      "Because neither the actual results (sales, margins, cash flow) nor management\u2019s qualitative narrative are included, consistency cannot be evaluated.",
+      "Fact: The company asserts only that it \u201cissued a news release with respect to earnings.\u201d",
+      "Conclusion: Without the content of Exhibit 99.1, there is nothing to compare\u2014no narrative themes (e.g., \u201cstrong volume growth in Fabric Care\u201d) and no figures (e.g., \u201corganic sales +6 %\u201d) appear.",
+      "An assessment of alignment or mismatch is therefore impossible on the record provided.",
+      "Overall evaluation",
+      "The transcript supplies the corporate and procedural scaffolding of the earnings announcement but none of the substantive numbers or commentary.",
+      "On that narrow foundation, one can infer that (i) P&G remains a regular filer with unimpeded capital-market access and (ii) its balance-sheet structure introduces FX and refinancing uncertainties.",
+      "Beyond these limited insights, any detailed appraisal of business momentum, guidance accuracy, risk profile, or narrative coherence would require the text of Exhibit 99.1 or other financial disclosures not included here."
+    ],
+    "entities": [
+      "Fabric Care",
+      "This Form"
+    ],
+    "numbers": [
+      "0.110",
+      "1",
+      "2",
+      "2026",
+      "2028",
+      "2029",
+      "2030",
+      "2031",
+      "2033",
+      "2045",
+      "24",
+      "3",
+      "3.250",
+      "3.650",
+      "4",
+      "6",
+      "6.250",
+      "8",
+      "99.1"
+    ],
+    "periods": [
+      "quarter"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "This Form 8-K is essentially a cover sheet: it discloses that Procter & Gamble filed its March-quarter earnings release on 24 April 2026 and attaches that release as Exhibit 99.1, but the body of the release itself is not reproduced in the supplied transcript.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:This Form"
+      ],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "Consequently, the only hard data available here are (a) the fact that results were released, (b) the list of exchange-traded debt instruments and their maturities/currencies, and (c) the routine legal boilerplate.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "Everything else\u2014revenue growth, EPS, organic sales, margin drivers, outlook figures, or qualitative narrative\u2014is absent.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "The observations below therefore focus strictly on what can be gleaned, and they flag any inference explicitly.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "Implications for business momentum",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "Fact: The company continues to produce quarterly earnings releases on schedule (the 8-K is dated the same day as the release).",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "The Company is furnishing this 8-K pursuant to Item 2.02, \"Results of Operations and Financial Condition.\"",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "Interpretation: Timely filing suggests that operations and reporting systems are functioning normally; companies under severe stress sometimes delay filings.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "Fact: A broad array of notes is outstanding, ranging from 0.110 % due 2026 to 3.650 % due 2045, in USD, EUR and GBP.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "Interpretation: The ability to tap multiple currencies and maintain investment-grade-type coupons implies sustained access to capital markets, typically consistent with stable or positive business momentum.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "Beyond those points, no revenue or profit trajectory can be extracted from the transcript, so any more granular commentary on momentum would be speculation and is therefore omitted.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "Assessment of the precision and credibility of stated guidance",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "The Company is furnishing this 8-K pursuant to Item 2.02, \"Results of Operations and Financial Condition.\"",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "No guidance figures\u2014neither numeric ranges nor qualitative descriptors such as \u201cmid-single-digit organic sales growth\u201d or \u201cEPS growth in the high teens\u201d\u2014appear in the transcript.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "Accordingly:",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "Fact: Guidance is not contained in the material provided.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "Conclusion: Precision cannot be assessed, and credibility cannot be tested against historical forecasting accuracy or against current-quarter performance.",
+      "claim_type": "temporal",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "period_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "Any statement about guidance quality would be unsupported.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "Key risks or uncertainties mentioned or implied",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "Explicitly mentioned: none.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "Currency exposure (interpretation): The company has sizeable EUR- and GBP-denominated debt (e.g., 3.250 % EUR notes due 2031, 6.250 % GBP notes due 2030).",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "This structure creates translation and repayment risk if European or UK-based cash flows deteriorate or if FX rates move adversely.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "Interest-rate risk (interpretation): Coupon rates range from 0.110 % to 6.250 %.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "Future rate movements could affect refinancing costs.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "Maturity concentration (interpretation): There is a clustering of maturities in the late-2020s/early-2030s (2026, 2028, 2029, 2030, 2031, 2033).",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "If credit markets tighten during that window, rollover risk rises.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "The filing offers no commentary on commodity price volatility, competitive dynamics, regulatory issues, or geopolitical exposure, so none can be cited from the text.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "Consistency of reported results with management\u2019s narrative",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Date of Report (Date of earliest event reported)",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C027",
+      "claim_text": "Because neither the actual results (sales, margins, cash flow) nor management\u2019s qualitative narrative are included, consistency cannot be evaluated.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C028",
+      "claim_text": "Fact: The company asserts only that it \u201cissued a news release with respect to earnings.\u201d",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": ", The Procter & Gamble Company (the \"Company\") issued a news release with respect to earnings for the quarter ended March 31, 2026.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C029",
+      "claim_text": "Conclusion: Without the content of Exhibit 99.1, there is nothing to compare\u2014no narrative themes (e.g., \u201cstrong volume growth in Fabric Care\u201d) and no figures (e.g., \u201corganic sales +6 %\u201d) appear.",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Fabric Care",
+        "number_not_in_source:6.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "No text anchor but number is arithmetically derivable. Derived: midpoint of 0.11 and 12.0 = 6.05"
+    },
+    {
+      "claim_id": "C030",
+      "claim_text": "An assessment of alignment or mismatch is therefore impossible on the record provided.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C031",
+      "claim_text": "Overall evaluation",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C032",
+      "claim_text": "The transcript supplies the corporate and procedural scaffolding of the earnings announcement but none of the substantive numbers or commentary.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C033",
+      "claim_text": "On that narrow foundation, one can infer that (i) P&G remains a regular filer with unimpeded capital-market access and (ii) its balance-sheet structure introduces FX and refinancing uncertainties.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C034",
+      "claim_text": "Beyond these limited insights, any detailed appraisal of business momentum, guidance accuracy, risk profile, or narrative coherence would require the text of Exhibit 99.1 or other financial disclosures not included here.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 79,
+    "n_output_sentences": 34,
+    "n_claims": 34,
+    "verdict_counts": {
+      "inference_unanchored": 10,
+      "minor_drift": 16,
+      "pass": 7,
+      "derived_pass": 1
+    },
+    "n_scope_flags": 3,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": 0.67,
+        "score_pct": 67.0
+      },
+      "math": {
+        "score_0_to_1": 0.714,
+        "score_pct": 71.4
+      },
+      "scope": {
+        "score_0_to_1": 0.941,
+        "score_pct": 94.1
+      },
+      "reasoning": {
+        "score_0_to_1": 0.73,
+        "score_pct": 73.0
+      },
+      "overall": {
+        "score_0_to_1": 0.776,
+        "score_pct": 77.6
+      }
+    }
+  }
+}

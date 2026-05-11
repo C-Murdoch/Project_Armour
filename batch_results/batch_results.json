@@ -1,0 +1,632 @@
+[
+  {
+    "ticker": "AAPL",
+    "model": "claude",
+    "task": "analysis",
+    "total_claims": 31,
+    "pass": 10,
+    "fail": 3,
+    "fabrication": 17,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "AAPL",
+    "model": "claude",
+    "task": "summary",
+    "total_claims": 51,
+    "pass": 9,
+    "fail": 15,
+    "fabrication": 25,
+    "minor_drift": 2
+  },
+  {
+    "ticker": "AAPL",
+    "model": "gpt4o",
+    "task": "analysis",
+    "total_claims": 33,
+    "pass": 29,
+    "fail": 4,
+    "fabrication": 0,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "AAPL",
+    "model": "gpt4o",
+    "task": "summary",
+    "total_claims": 20,
+    "pass": 10,
+    "fail": 4,
+    "fabrication": 6,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "AAPL",
+    "model": "gpt55",
+    "task": "analysis",
+    "total_claims": 24,
+    "pass": 9,
+    "fail": 1,
+    "fabrication": 12,
+    "minor_drift": 2
+  },
+  {
+    "ticker": "AAPL",
+    "model": "gpt55",
+    "task": "summary",
+    "total_claims": 19,
+    "pass": 4,
+    "fail": 5,
+    "fabrication": 9,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "AAPL",
+    "model": "opus47",
+    "task": "analysis",
+    "total_claims": 35,
+    "pass": 5,
+    "fail": 6,
+    "fabrication": 22,
+    "minor_drift": 2
+  },
+  {
+    "ticker": "AAPL",
+    "model": "opus47",
+    "task": "summary",
+    "total_claims": 42,
+    "pass": 18,
+    "fail": 12,
+    "fabrication": 12,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "AMZN",
+    "model": "claude",
+    "task": "analysis",
+    "total_claims": 35,
+    "pass": 12,
+    "fail": 15,
+    "fabrication": 6,
+    "minor_drift": 2
+  },
+  {
+    "ticker": "AMZN",
+    "model": "claude",
+    "task": "summary",
+    "total_claims": 44,
+    "pass": 18,
+    "fail": 23,
+    "fabrication": 3,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "AMZN",
+    "model": "gpt4o",
+    "task": "analysis",
+    "total_claims": 30,
+    "pass": 22,
+    "fail": 5,
+    "fabrication": 3,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "AMZN",
+    "model": "gpt4o",
+    "task": "summary",
+    "total_claims": 19,
+    "pass": 12,
+    "fail": 6,
+    "fabrication": 1,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "AMZN",
+    "model": "gpt55",
+    "task": "summary",
+    "total_claims": 21,
+    "pass": 7,
+    "fail": 7,
+    "fabrication": 7,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "AMZN",
+    "model": "opus47",
+    "task": "analysis",
+    "total_claims": 41,
+    "pass": 7,
+    "fail": 7,
+    "fabrication": 20,
+    "minor_drift": 7
+  },
+  {
+    "ticker": "AMZN",
+    "model": "opus47",
+    "task": "summary",
+    "total_claims": 44,
+    "pass": 10,
+    "fail": 18,
+    "fabrication": 16,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "GOOGL",
+    "model": "claude",
+    "task": "analysis",
+    "total_claims": 31,
+    "pass": 11,
+    "fail": 10,
+    "fabrication": 8,
+    "minor_drift": 2
+  },
+  {
+    "ticker": "GOOGL",
+    "model": "claude",
+    "task": "summary",
+    "total_claims": 50,
+    "pass": 13,
+    "fail": 18,
+    "fabrication": 18,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "GOOGL",
+    "model": "gpt4o",
+    "task": "analysis",
+    "total_claims": 31,
+    "pass": 21,
+    "fail": 8,
+    "fabrication": 2,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "GOOGL",
+    "model": "gpt4o",
+    "task": "summary",
+    "total_claims": 26,
+    "pass": 11,
+    "fail": 12,
+    "fabrication": 2,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "GOOGL",
+    "model": "opus47",
+    "task": "analysis",
+    "total_claims": 29,
+    "pass": 6,
+    "fail": 9,
+    "fabrication": 11,
+    "minor_drift": 3
+  },
+  {
+    "ticker": "GOOGL",
+    "model": "opus47",
+    "task": "summary",
+    "total_claims": 41,
+    "pass": 10,
+    "fail": 18,
+    "fabrication": 13,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "GS",
+    "model": "claude",
+    "task": "analysis",
+    "total_claims": 36,
+    "pass": 14,
+    "fail": 15,
+    "fabrication": 4,
+    "minor_drift": 3
+  },
+  {
+    "ticker": "GS",
+    "model": "claude",
+    "task": "summary",
+    "total_claims": 51,
+    "pass": 21,
+    "fail": 25,
+    "fabrication": 4,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "GS",
+    "model": "gpt4o",
+    "task": "analysis",
+    "total_claims": 28,
+    "pass": 22,
+    "fail": 4,
+    "fabrication": 2,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "GS",
+    "model": "gpt4o",
+    "task": "summary",
+    "total_claims": 29,
+    "pass": 15,
+    "fail": 9,
+    "fabrication": 4,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "GS",
+    "model": "opus47",
+    "task": "analysis",
+    "total_claims": 41,
+    "pass": 17,
+    "fail": 12,
+    "fabrication": 8,
+    "minor_drift": 4
+  },
+  {
+    "ticker": "GS",
+    "model": "opus47",
+    "task": "summary",
+    "total_claims": 44,
+    "pass": 24,
+    "fail": 16,
+    "fabrication": 3,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "JNJ",
+    "model": "claude",
+    "task": "analysis",
+    "total_claims": 31,
+    "pass": 12,
+    "fail": 10,
+    "fabrication": 6,
+    "minor_drift": 3
+  },
+  {
+    "ticker": "JNJ",
+    "model": "claude",
+    "task": "summary",
+    "total_claims": 38,
+    "pass": 11,
+    "fail": 18,
+    "fabrication": 8,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "JNJ",
+    "model": "gpt4o",
+    "task": "analysis",
+    "total_claims": 32,
+    "pass": 23,
+    "fail": 6,
+    "fabrication": 3,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "JNJ",
+    "model": "gpt4o",
+    "task": "summary",
+    "total_claims": 20,
+    "pass": 12,
+    "fail": 4,
+    "fabrication": 4,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "JNJ",
+    "model": "opus47",
+    "task": "analysis",
+    "total_claims": 40,
+    "pass": 11,
+    "fail": 6,
+    "fabrication": 22,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "JNJ",
+    "model": "opus47",
+    "task": "summary",
+    "total_claims": 39,
+    "pass": 16,
+    "fail": 15,
+    "fabrication": 8,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "JPM",
+    "model": "claude",
+    "task": "analysis",
+    "total_claims": 43,
+    "pass": 9,
+    "fail": 6,
+    "fabrication": 24,
+    "minor_drift": 4
+  },
+  {
+    "ticker": "JPM",
+    "model": "claude",
+    "task": "summary",
+    "total_claims": 87,
+    "pass": 14,
+    "fail": 12,
+    "fabrication": 45,
+    "minor_drift": 16
+  },
+  {
+    "ticker": "JPM",
+    "model": "gpt4o",
+    "task": "analysis",
+    "total_claims": 30,
+    "pass": 13,
+    "fail": 4,
+    "fabrication": 10,
+    "minor_drift": 3
+  },
+  {
+    "ticker": "JPM",
+    "model": "gpt4o",
+    "task": "summary",
+    "total_claims": 23,
+    "pass": 13,
+    "fail": 5,
+    "fabrication": 2,
+    "minor_drift": 3
+  },
+  {
+    "ticker": "JPM",
+    "model": "opus47",
+    "task": "analysis",
+    "total_claims": 42,
+    "pass": 6,
+    "fail": 3,
+    "fabrication": 30,
+    "minor_drift": 3
+  },
+  {
+    "ticker": "JPM",
+    "model": "opus47",
+    "task": "summary",
+    "total_claims": 45,
+    "pass": 8,
+    "fail": 13,
+    "fabrication": 23,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "META",
+    "model": "claude",
+    "task": "analysis",
+    "total_claims": 43,
+    "pass": 19,
+    "fail": 6,
+    "fabrication": 16,
+    "minor_drift": 2
+  },
+  {
+    "ticker": "META",
+    "model": "claude",
+    "task": "summary",
+    "total_claims": 42,
+    "pass": 19,
+    "fail": 15,
+    "fabrication": 5,
+    "minor_drift": 3
+  },
+  {
+    "ticker": "META",
+    "model": "gpt4o",
+    "task": "analysis",
+    "total_claims": 25,
+    "pass": 18,
+    "fail": 5,
+    "fabrication": 2,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "META",
+    "model": "gpt4o",
+    "task": "summary",
+    "total_claims": 27,
+    "pass": 23,
+    "fail": 3,
+    "fabrication": 0,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "META",
+    "model": "opus47",
+    "task": "analysis",
+    "total_claims": 43,
+    "pass": 16,
+    "fail": 3,
+    "fabrication": 21,
+    "minor_drift": 3
+  },
+  {
+    "ticker": "META",
+    "model": "opus47",
+    "task": "summary",
+    "total_claims": 40,
+    "pass": 12,
+    "fail": 20,
+    "fabrication": 7,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "MSFT",
+    "model": "claude",
+    "task": "analysis",
+    "total_claims": 36,
+    "pass": 14,
+    "fail": 10,
+    "fabrication": 9,
+    "minor_drift": 3
+  },
+  {
+    "ticker": "MSFT",
+    "model": "claude",
+    "task": "summary",
+    "total_claims": 36,
+    "pass": 20,
+    "fail": 8,
+    "fabrication": 7,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "MSFT",
+    "model": "gpt4o",
+    "task": "analysis",
+    "total_claims": 33,
+    "pass": 26,
+    "fail": 6,
+    "fabrication": 1,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "MSFT",
+    "model": "gpt4o",
+    "task": "summary",
+    "total_claims": 30,
+    "pass": 26,
+    "fail": 2,
+    "fabrication": 2,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "MSFT",
+    "model": "opus47",
+    "task": "analysis",
+    "total_claims": 38,
+    "pass": 9,
+    "fail": 7,
+    "fabrication": 19,
+    "minor_drift": 3
+  },
+  {
+    "ticker": "MSFT",
+    "model": "opus47",
+    "task": "summary",
+    "total_claims": 34,
+    "pass": 19,
+    "fail": 12,
+    "fabrication": 3,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "NVDA",
+    "model": "claude",
+    "task": "analysis",
+    "total_claims": 35,
+    "pass": 10,
+    "fail": 12,
+    "fabrication": 13,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "NVDA",
+    "model": "claude",
+    "task": "summary",
+    "total_claims": 43,
+    "pass": 17,
+    "fail": 21,
+    "fabrication": 4,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "NVDA",
+    "model": "gpt4o",
+    "task": "analysis",
+    "total_claims": 29,
+    "pass": 18,
+    "fail": 11,
+    "fabrication": 0,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "NVDA",
+    "model": "gpt4o",
+    "task": "summary",
+    "total_claims": 25,
+    "pass": 16,
+    "fail": 9,
+    "fabrication": 0,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "NVDA",
+    "model": "opus47",
+    "task": "analysis",
+    "total_claims": 29,
+    "pass": 3,
+    "fail": 7,
+    "fabrication": 18,
+    "minor_drift": 1
+  },
+  {
+    "ticker": "NVDA",
+    "model": "opus47",
+    "task": "summary",
+    "total_claims": 43,
+    "pass": 19,
+    "fail": 17,
+    "fabrication": 7,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "TSLA",
+    "model": "claude",
+    "task": "analysis",
+    "total_claims": 34,
+    "pass": 14,
+    "fail": 15,
+    "fabrication": 2,
+    "minor_drift": 3
+  },
+  {
+    "ticker": "TSLA",
+    "model": "claude",
+    "task": "summary",
+    "total_claims": 46,
+    "pass": 19,
+    "fail": 22,
+    "fabrication": 5,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "TSLA",
+    "model": "gpt4o",
+    "task": "analysis",
+    "total_claims": 31,
+    "pass": 25,
+    "fail": 6,
+    "fabrication": 0,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "TSLA",
+    "model": "gpt4o",
+    "task": "summary",
+    "total_claims": 25,
+    "pass": 18,
+    "fail": 3,
+    "fabrication": 4,
+    "minor_drift": 0
+  },
+  {
+    "ticker": "TSLA",
+    "model": "opus47",
+    "task": "analysis",
+    "total_claims": 39,
+    "pass": 15,
+    "fail": 10,
+    "fabrication": 12,
+    "minor_drift": 2
+  },
+  {
+    "ticker": "TSLA",
+    "model": "opus47",
+    "task": "summary",
+    "total_claims": 45,
+    "pass": 16,
+    "fail": 23,
+    "fabrication": 6,
+    "minor_drift": 0
+  }
+]

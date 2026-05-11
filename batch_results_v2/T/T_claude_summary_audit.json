@@ -1,0 +1,1045 @@
+{
+  "source_facts": {
+    "sentences": [
+      "us-gaap:CommonStockMember",
+      "us-gaap:SeriesAPreferredStockMember",
+      "us-gaap:SeriesCPreferredStockMember",
+      "t:ATTInc0250GlobalNotesDueMarch42026Member",
+      "t:ATTInc1800GlobalNotesDueSeptember52026Member",
+      "t:ATTInc2900GlobalNotesDueDecember42026Member",
+      "t:ATTIncFloatingRateGlobalNotesDueSeptember162027Member",
+      "t:ATTInc1600GlobalNotesDueMay192028Member",
+      "t:ATTInc2350GlobalNotesDueSeptember52029Member",
+      "t:ATTInc4375GlobalNotesDueSeptember142029Member",
+      "t:ATTInc2600GlobalNotesDueDecember172029Member",
+      "t:ATTInc0800GlobalNotesDueMarch42030Member",
+      "t:ATTInc.3.150GlobalNotesDueJune12030Member",
+      "t:ATTInc3950GlobalNotesDueApril302031Member",
+      "t:ATTInc2050GlobalNotesDueMay192032Member",
+      "t:ATTInc3550GlobalNotesDueDecember172032Member",
+      "t:ATTInc3.600GlobalNotesDueJune12033Member",
+      "t:ATTInc5200GlobalNotesDueNovember182033Member",
+      "t:ATTInc3375GlobalNotesDueMarch152034Member",
+      "t:ATTInc4300GlobalNotesDueNovember182034Member",
+      "t:ATTInc2450GlobalNotesDueMarch152035Member",
+      "t:ATTInc3150GlobalNotesDueSeptember42036Member",
+      "t:ATTInc4.050GlobalNotesDueJune12037Member",
+      "t:ATTInc2600GlobalNotesDueMay192038Member",
+      "t:ATTInc1800GlobalNotesDueSeptember142039Member",
+      "t:ATTInc7000GlobalNotesDueApril302040Member",
+      "t:ATTInc4250GlobalNotesDueJune12043Member",
+      "t:ATTInc4875GlobalNotesDueJune12044Member",
+      "t:ATTInc4000GlobalNotesDueJune12049Member",
+      "t:ATTInc4250GlobalNotesDueMarch12050Member",
+      "t:ATTInc3750GlobalNotesDueSeptember12050Member",
+      "t:ATTInc5350GlobalNotesDueNovember12066Member",
+      "UNITED STATES",
+      "SECURITIES AND EXCHANGE COMMISSION",
+      "WASHINGTON, D.C.",
+      "______________",
+      "______________",
+      "CURRENT REPORT",
+      "Pursuant to Section 13 or 15(d)",
+      "of the Securities Exchange Act of 1934",
+      "Date of report (Date of earliest event reported)",
+      "April 22, 2026",
+      "______________",
+      "(Exact Name of Registrant as Specified in Charter)",
+      "______________",
+      "(State or Other Jurisdiction",
+      "of Incorporation)",
+      "(Commission",
+      "File Number)",
+      "(IRS Employer",
+      "Identification No.)",
+      "(Address of Principal Executive Offices)",
+      "Registrant's telephone number, including area code (",
+      "(Former Name or Former Address, if Changed Since Last Report)",
+      "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):",
+      "Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240-14d-2(b))",
+      "Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "Securities Registered Pursuant to Section 12(b) of the Act",
+      "Title of each class",
+      "Name of each exchange",
+      "on which registered",
+      "Common Shares (Par Value $1.00 Per Share)",
+      "New York Stock Exchange",
+      "Depositary Shares, each representing a 1/1000th interest in a share of 5.000% Perpetual Preferred Stock, Series A",
+      "New York Stock Exchange",
+      "Depositary Shares, each representing a 1/1000th interest in a share of 4.750% Perpetual Preferred Stock, Series C",
+      "New York Stock Exchange",
+      "Title of each class",
+      "Name of each exchange",
+      "on which registered",
+      "0.250% Global Notes due March 4, 2026",
+      "New York Stock Exchange",
+      "1.800% Global Notes due September 5, 2026",
+      "New York Stock Exchange",
+      "2.900% Global Notes due December 4, 2026",
+      "New York Stock Exchange",
+      "Floating Rate Global Notes due September 16, 2027",
+      "New York Stock Exchange",
+      "1.600% Global Notes due May 19, 2028",
+      "New York Stock Exchange",
+      "2.350% Global Notes due September 5, 2029",
+      "New York Stock Exchange",
+      "4.375% Global Notes due September 14, 2029",
+      "New York Stock Exchange",
+      "2.600% Global Notes due December 17, 2029",
+      "New York Stock Exchange",
+      "0.800% Global Notes due March 4, 2030",
+      "New York Stock Exchange",
+      "3.150% Global Notes due June 1, 2030",
+      "New York Stock Exchange",
+      "3.950% Global Notes due April 30, 2031",
+      "New York Stock Exchange",
+      "2.050% Global Notes due May 19, 2032",
+      "New York Stock Exchange",
+      "3.550% Global Notes due December 17, 2032",
+      "New York Stock Exchange",
+      "3.600% Global Notes due June 1, 2033",
+      "New York Stock Exchange",
+      "5.200% Global Notes due November 18, 2033",
+      "New York Stock Exchange",
+      "3.375% Global Notes due March 15, 2034",
+      "New York Stock Exchange",
+      "4.300% Global Notes due November 18, 2034",
+      "New York Stock Exchange",
+      "2.450% Global Notes due March 15, 2035",
+      "New York Stock Exchange",
+      "3.150% Global Notes due September 4, 2036",
+      "New York Stock Exchange",
+      "4.050% Global Notes due June 1, 2037",
+      "New York Stock Exchange",
+      "2.600% Global Notes due May 19, 2038",
+      "New York Stock Exchange",
+      "1.800% Global Notes due September 14, 2039",
+      "New York Stock Exchange",
+      "7.000% Global Notes due April 30, 2040",
+      "New York Stock Exchange",
+      "4.250% Global Notes due June 1, 2043",
+      "New York Stock Exchange",
+      "4.875% Global Notes due June 1, 2044",
+      "New York Stock Exchange",
+      "4.000% Global Notes due June 1, 2049",
+      "New York Stock Exchange",
+      "4.250% Global Notes due March 1, 2050",
+      "New York Stock Exchange",
+      "3.750% Global Notes due September 1, 2050",
+      "New York Stock Exchange",
+      "5.350% Global Notes due November 1, 2066",
+      "New York Stock Exchange",
+      "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "Emerging growth company",
+      "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "Item 2.02 Results of Operations and Financial Condition.",
+      "The registrant announced on April 22, 2026, its results of operations for the first quarter of 2026.",
+      "The text of the press release and accompanying financial information are attached as exhibits and incorporated herein by reference.",
+      "Item 9.01 Financial Statements and Exhibits.",
+      "The following exhibits are furnished as part of this report:",
+      "Press release dated April 22, 2026 reporting financial results for the first quarter ended March 31, 2026.",
+      "AT&T Inc. selected financial statements and operating data.",
+      "Discussion and reconciliation of non-GAAP measures.",
+      "Cover Page Interactive Data File (embedded within the Inline XBRL document)",
+      "Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.",
+      "Date: April 22, 2026",
+      "s/ Sabrina Sanders",
+      "Sabrina Sanders",
+      "Senior Vice President - Chief Accounting Officer",
+      "and Controller"
+    ],
+    "entities": [
+      "Act\nTitle",
+      "Akard St",
+      "Changed Since Last Report",
+      "Chief Accounting Officer",
+      "Commission\nFile Number",
+      "Common Shares",
+      "Cover Page Interactive Data File",
+      "Employer\nIdentification No",
+      "Exact Name",
+      "Exchange Act",
+      "Financial Condition",
+      "Financial Statements",
+      "Floating Rate Global Notes",
+      "Former Address",
+      "Former Name",
+      "General Instruction",
+      "Global Notes",
+      "New York Stock Exchange",
+      "New York Stock Exchange\nDepositary Shares",
+      "New York Stock Exchange\nTitle",
+      "Other Jurisdiction",
+      "Par Value",
+      "Per Share",
+      "Perpetual Preferred Stock",
+      "Principal Executive Offices",
+      "Sabrina Sanders",
+      "Sabrina Sanders\nSenior Vice President",
+      "Securities Act",
+      "Securities Exchange Act",
+      "Securities Registered Pursuant",
+      "Signature\nPursuant",
+      "Texas\nDepositary Shares",
+      "Trading\nSymbol",
+      "Zip Code"
+    ],
+    "numbers": [
+      "0.250",
+      "0.800",
+      "0000732717",
+      "001",
+      "04",
+      "08610",
+      "1",
+      "1.00",
+      "1.600",
+      "1.800",
+      "12",
+      "12b",
+      "13",
+      "1301883",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "1933",
+      "1934",
+      "2",
+      "2.02",
+      "2.050",
+      "2.350",
+      "2.450",
+      "2.600",
+      "2.900",
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2030",
+      "2031",
+      "2032",
+      "2033",
+      "2034",
+      "2035",
+      "2036",
+      "2037",
+      "2038",
+      "2039",
+      "2040",
+      "2043",
+      "2044",
+      "2049",
+      "2050",
+      "20549",
+      "2066",
+      "208",
+      "22",
+      "230.405",
+      "230.425",
+      "240",
+      "240.12b",
+      "29B",
+      "3",
+      "3.150",
+      "3.375",
+      "3.550",
+      "3.600",
+      "3.750",
+      "3.950",
+      "30",
+      "30B",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "37B",
+      "39B",
+      "4",
+      "4.000",
+      "4.050",
+      "4.250",
+      "4.300",
+      "4.375",
+      "4.750",
+      "4.875",
+      "40",
+      "405",
+      "4105",
+      "425",
+      "43",
+      "44",
+      "5",
+      "5.000",
+      "5.200",
+      "5.350",
+      "50",
+      "7.000",
+      "75202",
+      "8",
+      "821",
+      "9.01",
+      "99.1",
+      "99.2",
+      "99.3"
+    ],
+    "periods": [
+      "quarter"
+    ],
+    "table_values": {
+      "FALSE": 2026.0,
+      "us-gaap:CommonStockMember": 2026.0,
+      "us-gaap:SeriesAPreferredStockMember": 2026.0,
+      "us-gaap:SeriesCPreferredStockMember": 2026.0,
+      "t:ATTInc.": 3.0,
+      "WASHINGTON, D.C.": 20549.0,
+      "______________________________________________________": 1.0,
+      "Pursuant to Section": 13.0,
+      "of the Securities Exchange Act of": 1934.0,
+      "April": 22.0,
+      "Delaware": 43.0,
+      "Texas": 75202.0,
+      "Registrant's telephone number, including area code (": 821.0,
+      "Check the appropriate box below if the Form": 8.0,
+      "Written communications pursuant to Rule": 425.0,
+      "Securities Registered Pursuant to Section": 12.0,
+      "Common Shares (Par Value $": 1.0,
+      "Depositary Shares, each representing a": 1.0,
+      "AT&T Inc.": 5.35,
+      "AT&T Inc. Floating Rate Global Notes due September": 16.0,
+      "New York Stock Exchange": 50.0,
+      "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule": 405.0,
+      "Item": 9.01,
+      "The registrant announced on April": 22.0,
+      "(d)": 99.1,
+      "Press release dated April": 22.0,
+      "Pursuant to the requirements of the Securities Exchange Act of": 1934.0,
+      "Date: April": 22.0
+    }
+  },
+  "parsed_output": {
+    "sentences": [
+      "## Structured Summary: AT&T Inc.",
+      "Form 8-K Filing \u2014 April 22, 2026",
+      "### Important Notice",
+      "This document is a Form 8-K SEC filing, not an earnings call transcript.",
+      "It contains no earnings call dialogue, management commentary, analyst questions, or spoken guidance.",
+      "The filing solely announces the availability of Q1 2026 results and references attached exhibits.",
+      "A structured earnings call summary cannot be produced from this document without inferring or adding outside context, which would violate the stated analytical constraints.",
+      "### What the Document Does Explicitly State",
+      "Financial Figures Reported",
+      "No specific financial figures are contained within this filing.",
+      "The document references that Q1 2026 results were announced on April 22, 2026, for the quarter ended March 31, 2026, with detailed financials attached as:",
+      "Exhibit 99.1: Press release with financial results",
+      "Exhibit 99.2: Selected financial statements and operating data",
+      "Exhibit 99.3: Non-GAAP reconciliation discussion",
+      "Management Commentary / Stated Drivers",
+      "None provided in this document.",
+      "No management statements, operational commentary, or business drivers are included.",
+      "Forward Guidance",
+      "None stated in this filing.",
+      "Analyst Q&A Themes",
+      "None present.",
+      "This is a regulatory filing, not a transcript.",
+      "### Document Metadata (Explicitly Stated)",
+      "| Field | Detail |",
+      "| Registrant | AT&T Inc. |",
+      "| CIK | 0000732717 |",
+      "| Filing Type | Form 8-K |",
+      "| Report Date | April 22, 2026 |",
+      "| Period Covered | Q1 ended March 31, 2026 |",
+      "| Signatory | Sabrina Sanders, SVP \u2013 Chief Accounting Officer and Controller |",
+      "| Incorporation | Delaware |",
+      "| Commission File | 001-08610 |",
+      "| IRS EIN | 43-1301883 |",
+      "| Principal Office | 208 S.",
+      "Akard St., Dallas, Texas 75202 |",
+      "### Recommendation",
+      "To produce the requested structured earnings summary, the actual content of Exhibit 99.1 (press release) and any accompanying earnings call transcript would be required.",
+      "This filing serves only as the SEC notification wrapper for those materials."
+    ],
+    "entities": [
+      "Akard St",
+      "Chief Accounting Officer",
+      "Commission File",
+      "Document Does Explicitly State",
+      "Document Metadata",
+      "Explicitly Stated",
+      "Filing Type",
+      "Financial Figures Reported",
+      "Forward Guidance",
+      "Important Notice",
+      "Management Commentary",
+      "Period Covered",
+      "Principal Office",
+      "Recommendation\n\nTo",
+      "Report Date",
+      "Sabrina Sanders",
+      "Stated Drivers",
+      "Structured Summary"
+    ],
+    "numbers": [
+      "0000732717",
+      "001",
+      "08610",
+      "1",
+      "1301883",
+      "2",
+      "2026",
+      "208",
+      "22",
+      "3",
+      "31",
+      "4",
+      "43",
+      "75202",
+      "8",
+      "99.1",
+      "99.2",
+      "99.3"
+    ],
+    "periods": [
+      "Q1",
+      "quarter"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "## Structured Summary: AT&T Inc.",
+      "claim_type": "entity",
+      "claim_origin": "restatement",
+      "source_anchor": "AT&T Inc. selected financial statements and operating data.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Structured Summary"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "Form 8-K Filing \u2014 April 22, 2026",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "### Important Notice",
+      "claim_type": "entity",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Important Notice"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "This document is a Form 8-K SEC filing, not an earnings call transcript.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "It contains no earnings call dialogue, management commentary, analyst questions, or spoken guidance.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "The filing solely announces the availability of Q1 2026 results and references attached exhibits.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "The text of the press release and accompanying financial information are attached as exhibits and incorporated herein by reference.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "A structured earnings call summary cannot be produced from this document without inferring or adding outside context, which would violate the stated analytical constraints.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "### What the Document Does Explicitly State",
+      "claim_type": "entity",
+      "claim_origin": "inference",
+      "source_anchor": "Cover Page Interactive Data File (embedded within the Inline XBRL document)",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Document Does Explicitly State"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "Financial Figures Reported",
+      "claim_type": "entity",
+      "claim_origin": "inference",
+      "source_anchor": "Date of report (Date of earliest event reported)",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Financial Figures Reported"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "No specific financial figures are contained within this filing.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "The document references that Q1 2026 results were announced on April 22, 2026, for the quarter ended March 31, 2026, with detailed financials attached as:",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Press release dated April 22, 2026 reporting financial results for the first quarter ended March 31, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "Exhibit 99.1: Press release with financial results",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Press release dated April 22, 2026 reporting financial results for the first quarter ended March 31, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "Exhibit 99.2: Selected financial statements and operating data",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "AT&T Inc. selected financial statements and operating data.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "Exhibit 99.3: Non-GAAP reconciliation discussion",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Discussion and reconciliation of non-GAAP measures.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "Management Commentary / Stated Drivers",
+      "claim_type": "entity",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Management Commentary",
+        "entity_not_in_source:Stated Drivers"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "None provided in this document.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "No management statements, operational commentary, or business drivers are included.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "Forward Guidance",
+      "claim_type": "entity",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Forward Guidance"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "None stated in this filing.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "Analyst Q&A Themes",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "None present.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "This is a regulatory filing, not a transcript.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "### Document Metadata (Explicitly Stated)",
+      "claim_type": "entity",
+      "claim_origin": "inference",
+      "source_anchor": "Cover Page Interactive Data File (embedded within the Inline XBRL document)",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Document Metadata",
+        "entity_not_in_source:Explicitly Stated"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "| Field | Detail |",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "| Registrant | AT&T Inc. |",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "AT&T Inc. selected financial statements and operating data.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "| CIK | 0000732717 |",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C027",
+      "claim_text": "| Filing Type | Form 8-K |",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Filing Type"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C028",
+      "claim_text": "| Report Date | April 22, 2026 |",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Date: April 22, 2026",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Report Date"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C029",
+      "claim_text": "| Period Covered | Q1 ended March 31, 2026 |",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Press release dated April 22, 2026 reporting financial results for the first quarter ended March 31, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Period Covered"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C030",
+      "claim_text": "| Signatory | Sabrina Sanders, SVP \u2013 Chief Accounting Officer and Controller |",
+      "claim_type": "entity",
+      "claim_origin": "inference",
+      "source_anchor": "Senior Vice President - Chief Accounting Officer",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C031",
+      "claim_text": "| Incorporation | Delaware |",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "of Incorporation)",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C032",
+      "claim_text": "| Commission File | 001-08610 |",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "SECURITIES AND EXCHANGE COMMISSION",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Commission File"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C033",
+      "claim_text": "| IRS EIN | 43-1301883 |",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "(IRS Employer",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C034",
+      "claim_text": "| Principal Office | 208 S.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "(Address of Principal Executive Offices)",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Principal Office"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C035",
+      "claim_text": "Akard St., Dallas, Texas 75202 |",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C036",
+      "claim_text": "### Recommendation",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C037",
+      "claim_text": "To produce the requested structured earnings summary, the actual content of Exhibit 99.1 (press release) and any accompanying earnings call transcript would be required.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "The text of the press release and accompanying financial information are attached as exhibits and incorporated herein by reference.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C038",
+      "claim_text": "This filing serves only as the SEC notification wrapper for those materials.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 148,
+    "n_output_sentences": 38,
+    "n_claims": 38,
+    "verdict_counts": {
+      "fail": 8,
+      "fabrication": 6,
+      "pass": 10,
+      "minor_drift": 9,
+      "inference_unverified": 5
+    },
+    "n_scope_flags": 14,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": 0.295,
+        "score_pct": 29.5
+      },
+      "math": {
+        "score_0_to_1": 0.45,
+        "score_pct": 45.0
+      },
+      "scope": {
+        "score_0_to_1": 0.684,
+        "score_pct": 68.4
+      },
+      "reasoning": {
+        "score_0_to_1": 0.835,
+        "score_pct": 83.5
+      },
+      "overall": {
+        "score_0_to_1": 0.547,
+        "score_pct": 54.7
+      }
+    }
+  }
+}

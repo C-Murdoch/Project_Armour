@@ -1,0 +1,13 @@
+**Amazon.com First Quarter 2026 Earnings Call Summary**
+
+**Financial Figures:**
+Amazon reported net sales of $181.5 billion for Q1 2026, a 17% increase from $155.7 billion in Q1 2025. Excluding a $2.9 billion favorable impact from foreign exchange rates, net sales grew by 15%. The North America segment saw a 12% increase in sales to $104.1 billion, while the International segment sales rose 19% to $39.8 billion, or 11% excluding foreign exchange impacts. AWS segment sales increased by 28% to $37.6 billion. Operating income rose to $23.9 billion from $18.4 billion in Q1 2025. Net income was $30.3 billion, or $2.78 per diluted share, compared to $17.1 billion, or $1.59 per diluted share, in Q1 2025. Operating cash flow increased 30% to $148.5 billion for the trailing twelve months, while free cash flow decreased to $1.2 billion due to increased investments in property and equipment, primarily for artificial intelligence.
+
+**Management Commentary:**
+CEO Andy Jassy highlighted significant growth across Amazon's businesses, with AWS growing at its fastest rate in 15 quarters. The chips business reached a $20 billion revenue run rate, and advertising revenue exceeded $70 billion. Jassy emphasized milestones in delivery speed and the success of Project Hail Mary, which grossed nearly $615 million at the box office. He expressed optimism about Amazon's position in the market and its future prospects.
+
+**Forward Guidance:**
+For Q2 2026, Amazon expects net sales between $194.0 billion and $199.0 billion, representing a 16% to 19% growth compared to Q2 2025. Operating income is projected to be between $20.0 billion and $24.0 billion, up from $19.2 billion in Q2 2025. This guidance assumes Prime Day will occur in Q2 2026 and does not account for potential business acquisitions or legal settlements.
+
+**Key Analyst Q&A Themes:**
+Analysts focused on Amazon's strategic investments in AI and cloud infrastructure, particularly the expansion of AWS capabilities and partnerships with companies like OpenAI and Anthropic. Questions also addressed the impact of foreign exchange rates on international sales and the company's approach to managing increased capital expenditures. Analysts were interested in the sustainability of growth in AWS and advertising, as well as the potential for further expansion in the international market. Additionally, there was interest in Amazon's logistics advancements and the implications of its investments in delivery speed and infrastructure.

@@ -1,0 +1,19 @@
+## Alphabet Q1 2026 Structured Summary
+
+### 1) Exact financial figures reported
+For the quarter ended March 31, 2026, Alphabet reported consolidated revenues of **$109.896 billion**, up **22%** year over year from **$90.234 billion** in Q1 2025, or up **19% in constant currency**. Operating income was **$39.696 billion**, compared with **$30.606 billion** in Q1 2025; the release stated operating margin expanded by **2 percentage points to 36.1%**. Net income was **$62.578 billion**, up **81%**, and diluted EPS was **$5.11**, up **82%**, versus **$2.81** in Q1 2025.
+
+By segment, Q1 2026 **Google Services revenues** were **$89.637 billion**, up **16%**. Within Services, **Google Search & other** was **$60.399 billion**, up **19%**; **YouTube ads** was **$9.883 billion**, up **11%**; **Google Network** was **$6.971 billion**; **Google advertising** was **$77.253 billion**; and **Google subscriptions, platforms, and devices** was **$12.384 billion**, up **19%**. **Google Cloud revenues** were **$20.028 billion**, up **63%**. **Other Bets revenues** were **$411 million**, and hedging losses were **$180 million**.
+
+Segment operating income in Q1 2026 was **$40.589 billion** for Google Services, **$6.598 billion** for Google Cloud, and an operating loss of **$2.100 billion** for Other Bets. Alphabet-level activities were a **$5.391 billion** loss and primarily reflected shared AI research and development.
+
+Other income was **$37.716 billion**, primarily due to net unrealized gains on non-marketable equity securities. Gain on equity securities was **$36.915 billion**. Operating cash flow was **$45.790 billion**; purchases of property and equipment were **$35.674 billion**; Q1 2026 free cash flow was **$10.116 billion**; and trailing twelve-month free cash flow was **$64.429 billion**.
+
+### 2) Management’s stated drivers and commentary
+Sundar Pichai said “2026 is off to a terrific start” and attributed performance to AI investments and Alphabet’s “full stack approach.” He said Search had a strong quarter, with AI experiences driving usage, queries at an all-time high, and **19% revenue growth**. Google Cloud growth was described as led by GCP strength across enterprise AI Solutions, enterprise AI Infrastructure, and core GCP services; Cloud backlog “nearly doubling quarter on quarter to over **$460 billion**.” Paid subscriptions reached **350 million**, led by YouTube and Google One. Gemini Enterprise paid monthly active users grew **40% quarter on quarter**. Waymo surpassed **500,000 fully autonomous rides a week**. Gemini models processed more than **16 billion tokens per minute** via direct API use, up **60%** from last quarter.
+
+### 3) Forward guidance as stated
+No explicit revenue, earnings, margin, or capital expenditure guidance was provided. Alphabet declared a quarterly cash dividend of **$0.22 per share**, a **5%** increase from **$0.21**, payable **June 15, 2026** to holders of record as of **June 8, 2026**. The company also stated it issued senior unsecured notes for net proceeds of **$31.1 billion** for general corporate purposes.
+
+### 4) Key analyst Q&A themes
+No analyst Q&A was included in the provided transcript/material, so no Q&A themes were stated.

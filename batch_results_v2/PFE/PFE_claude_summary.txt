@@ -1,0 +1,82 @@
+# Pfizer Q1 2026 Earnings Call – Structured Summary
+
+---
+
+## 1. Financial Figures Reported (Q1 2026 vs. Q1 2025)
+
+| Metric | Q1 2026 | Q1 2025 | Change |
+|---|---|---|---|
+| Total Revenues | $14,451M | $13,715M | +5% total; +2% operational |
+| Reported Net Income | $2,687M | $2,967M | -9% |
+| Reported Diluted EPS | $0.47 | $0.52 | -10% |
+| Adjusted Income | $4,290M | $5,237M | -18% |
+| Adjusted Diluted EPS | $0.75 | $0.92 | -18% |
+| Adjusted Cost of Sales | $3,406M | $2,593M | +31% total; +20% operational |
+| Adjusted SI&A Expenses | $2,915M | $3,010M | -3% total; -5% operational |
+| Adjusted R&D Expenses | $2,434M | $2,173M | +12% total; +11% operational |
+| Reported Effective Tax Rate | 14.6% | (6.8%) | — |
+| Adjusted Effective Tax Rate | 16.9% | 7.8% | — |
+
+**Selected Product Performance (Operational Growth, Q1 2026):**
+- Padcev: +39% operationally
+- Nurtec ODT/Vydura: +41% operationally
+- Lorbrena: +32% operationally
+- Oncology biosimilars: +52% operationally
+- Eliquis: +8% operationally
+- Abrysvo: +31% operationally
+- Xeljanz: +34% operationally
+- Comirnaty: -59% operationally
+- Paxlovid: -63% operationally
+
+**Capital Deployment (Q1 2026):**
+- Internal R&D investment: $2.5B
+- Business development transactions: ~$110M
+- Cash dividends: $2.4B ($0.43 per share)
+- ViiV Healthcare exit proceeds: $1.875B (recorded Q2 2026)
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+**CEO Dr. Albert Bourla** characterized Q1 as "a strong start in 2026," citing advancing R&D pipeline momentum across multiple fronts, with particular emphasis on oncology and obesity as areas where Pfizer is "positioned to lead." He highlighted positive Phase 3 readouts and encouraging mid-stage results.
+
+**CFO David Denton** attributed results to "solid commercial performance globally" and "ongoing focus on operational efficiency," specifically citing 22% year-over-year operational revenue growth from launched and acquired products.
+
+**Operational revenue growth drivers explicitly cited:**
+- Padcev: increased market share in first-line la/mUC and cisplatin-ineligible MIBC launch momentum
+- Eliquis: higher global demand, partially offset by generic entry and price erosion in certain international markets
+- Oncology biosimilars: favorable net price in the U.S. and supply recovery (both partially one-time)
+- Nurtec ODT/Vydura: strong demand, one-time net price favorability in the U.S., and recent international launches
+- Lorbrena: increased patient share in first-line ALK+ mNSCLC in the U.S., China, and other markets
+
+**Headwinds explicitly cited:**
+- Comirnaty decline driven by lower international contractual deliveries and narrower U.S. vaccination recommendation
+- Paxlovid decline driven by lower COVID-19 infections and lower government purchases internationally
+- Adjusted Cost of Sales increase driven by non-recurrence of a favorable 2025 royalty accrual revision and unfavorable foreign exchange
+- Higher R&D expenses driven by increased spending on oncology and obesity product candidates
+
+---
+
+## 3. Forward Guidance (Full-Year 2026, Reaffirmed)
+
+| Metric | Guidance Range |
+|---|---|
+| Revenues | $59.5B – $62.5B |
+| Adjusted SI&A Expenses | $12.5B – $13.5B |
+| Adjusted R&D Expenses | $10.5B – $11.5B |
+| Effective Tax Rate on Adjusted Income | ~15.0% |
+| Adjusted Diluted EPS | $2.80 – $3.00 |
+
+**Guidance assumptions explicitly stated:**
+- Excludes any business development transactions not completed as of May 5, 2026
+- Anticipates ~$1.5B unfavorable revenue impact from generic and biosimilar competition
+- Exchange rates based on a blend of actual Q1 2026 rates and mid-April 2026 rates for the remainder of the year
+- Assumes ~5.74B diluted weighted-average shares outstanding
+- No share repurchases assumed in 2026; remaining repurchase authorization is $3.3B
+- On track to start approximately 20 key pivotal studies in 2026
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+The transcript provided is a press release only and does not contain an analyst Q&A section. No analyst questions or management responses to analyst inquiries are included in the document provided.

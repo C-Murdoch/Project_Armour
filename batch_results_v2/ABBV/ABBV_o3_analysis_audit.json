@@ -1,0 +1,689 @@
+{
+  "source_facts": {
+    "sentences": [
+      "us-gaap:CommonStockMember",
+      "abbv:Sec0.750SeniorNotesDue2027Member",
+      "abbv:Sec2.125SeniorNotesdue2028Member",
+      "abbv:Sec2625SeniorNotesDue2028Member",
+      "abbv:Sec2125SeniorNotesDue2029Member",
+      "abbv:Sec1.250SeniorNotesdue2031Member",
+      "UNITED STATES",
+      "SECURITIES AND EXCHANGE COMMISSION",
+      "Washington, D.C.",
+      "_____________",
+      "CURRENT REPORT",
+      "Pursuant to Section 13 or 15(d) of the",
+      "Securities Exchange Act of 1934",
+      "April 29, 2026",
+      "ABBVIE INC.",
+      "(Exact name of registrant as specified in its charter)",
+      "(State or other Jurisdiction",
+      "(Commission File Number)",
+      "(IRS Employer",
+      "of Incorporation)",
+      "Identification No.)",
+      "_____________",
+      "1 North Waukegan Road",
+      "North Chicago",
+      "(Address of principal executive offices)(Zip Code)",
+      "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:",
+      "Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))",
+      "Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "Securities registered pursuant to Section 12(b) of the Act:",
+      "Title of each class",
+      "Trading Symbol(s)",
+      "Name of each exchange on which registered",
+      "Common Stock, $0.01 Par Value",
+      "New York Stock Exchange",
+      "0.750% Senior Notes due 2027",
+      "New York Stock Exchange",
+      "2.125% Senior Notes due 2028",
+      "New York Stock Exchange",
+      "2.625% Senior Notes due 2028",
+      "New York Stock Exchange",
+      "2.125% Senior Notes due 2029",
+      "New York Stock Exchange",
+      "1.250% Senior Notes due 2031",
+      "New York Stock Exchange",
+      "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "Emerging growth company",
+      "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "Item 2.02 Results of Operations and Financial Condition",
+      "On April 29, 2026, AbbVie Inc. issued a press release announcing financial results for the first quarter ended March 31, 2026.",
+      "A copy of the press release is furnished as Exhibit 99.1 to this report and incorporated herein by reference.",
+      "Item 9.01 Financial Statements and Exhibits",
+      "(d) Exhibits",
+      "Exhibit No.",
+      "Press Release dated",
+      "(furnished pursuant to Item 2.02).",
+      "The cover page from this Current Report on Form 8-K formatted in Inline XBRL (included as Exhibit 101).",
+      "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.",
+      "ABBVIE INC.",
+      "April 29, 2026",
+      "/s/ Scott T.",
+      "Executive Vice President,",
+      "Chief Financial Officer"
+    ],
+    "entities": [
+      "Chief Financial Officer",
+      "Commission File Number",
+      "Common Stock",
+      "Current Report",
+      "Exchange Act",
+      "Exhibits\nExhibit No",
+      "Financial Condition\n\nOn April",
+      "Financial Statements",
+      "Identification No",
+      "New York Stock Exchange",
+      "New York Stock Exchange\n\nIndicate",
+      "North Waukegan Road\nNorth Chicago",
+      "Par Value",
+      "Press Release",
+      "Reents\n\n\nExecutive Vice President",
+      "Reents\n\n\nScott",
+      "Securities Act",
+      "Securities Exchange Act",
+      "Senior Notes",
+      "Trading Symbol",
+      "Zip Code"
+    ],
+    "numbers": [
+      "0.01",
+      "0.750",
+      "0001551152",
+      "001",
+      "0375147",
+      "04",
+      "1",
+      "1.250",
+      "101",
+      "12",
+      "12b",
+      "13",
+      "15",
+      "17",
+      "1933",
+      "1934",
+      "2",
+      "2.02",
+      "2.125",
+      "2.625",
+      "202",
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2031",
+      "20549",
+      "230.405",
+      "230.425",
+      "240",
+      "240.12b",
+      "29",
+      "31",
+      "32",
+      "35565",
+      "4",
+      "405",
+      "425",
+      "60064",
+      "6400",
+      "7900",
+      "8",
+      "9.01",
+      "932",
+      "99.1"
+    ],
+    "periods": [
+      "quarter"
+    ],
+    "table_values": {
+      "false": 2026.0,
+      "us-gaap:CommonStockMember": 2026.0,
+      "exch:XNYS": 2026.0,
+      "Washington, D.C.": 20549.0,
+      "_____________________________________________________": 8.0,
+      "Pursuant to Section": 13.0,
+      "Securities Exchange Act of": 1934.0,
+      "April": 29.0,
+      "Delaware": 1.0,
+      "Illinois": 60064.0,
+      "(": 932.0,
+      "Check the appropriate box below if the Form": 8.0,
+      "Written communications pursuant to Rule": 425.0,
+      "Securities registered pursuant to Section": 12.0,
+      "Common Stock, $": 0.01,
+      "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule": 405.0,
+      "Item": 9.01,
+      "On April": 29.0,
+      "Exhibit": 99.1,
+      "(furnished pursuant to Item": 2.02,
+      "The cover page from this Current Report on Form": 8.0,
+      "Pursuant to the requirements of the Securities Exchange Act of": 1934.0
+    }
+  },
+  "parsed_output": {
+    "sentences": [
+      "Business momentum inferred from the filing",
+      "The only hard facts in the 8-K are (a) the company\u2019s prompt filing date (same day the quarter closed books were released) and (b) the list of five low-coupon senior notes that remain outstanding.",
+      "Timely filing coupled with continued exchange-listing of multiple debt series (0.750% 2027 through 1.250% 2031) signals that AbbVie is still investment-grade and able to meet SEC and NYSE reporting requirements.",
+      "That, in turn, implies ongoing access to capital markets and no evident liquidity distress.",
+      "Beyond that, the document contains no revenue, EPS, cash-flow or margin figures.",
+      "Therefore, any statement about acceleration, deceleration or inflection in operating performance would be speculative and falls outside what can be supported by the transcript.",
+      "Interpretation flag: the presence of very low coupons on the 2027-2031 notes\u2014well below prevailing 2026 investment-grade yields\u2014suggests the company locked in favorable borrowing costs earlier and has not had to re-price or refinance at higher rates, indirectly hinting at stable cash generation that avoids an urgent refinancing need.",
+      "Precision and credibility of stated guidance",
+      "No forward-looking guidance\u2014numeric or qualitative\u2014appears anywhere in the excerpt.",
+      "The company merely \u201cissued a press release announcing financial results for the first quarter ended March 31, 2026.\u201d",
+      "Because no specific forecast ranges or management outlook language is furnished, the analyst cannot evaluate precision (width of the range, metric definitions, reconciliation to GAAP) or credibility (track record vs. prior actuals, underlying assumptions).",
+      "Stated guidance therefore ranks \u201cNot assessable\u201d on both precision and credibility using information supplied.",
+      "Any commentary on guidance quality would be conjecture and is not provided here.",
+      "Key risks or uncertainties explicitly mentioned or directly implied",
+      "Explicit: None.",
+      "The 8-K is purely formal and carries no risk factors.",
+      "Debt-service and refinancing risk \u2013 The prominent listing of five separate senior-note tranches highlights that AbbVie has future principal obligations.",
+      "Rising rates or credit-spread widening could make refinancing more costly.",
+      "Regulatory/compliance risk \u2013 The need to comply with multiple SEC rules (Rule 425, 14a-12, 14d-2, 13e-4) is referenced through the set of check-boxes, underscoring that violations could have legal or financial repercussions.",
+      "Reporting risk \u2013 By furnishing, not filing, the press release as Exhibit 99.1, AbbVie makes the document subject to the PSLRA safe-harbor for forward-looking statements; this implies management sees potential litigation exposure around its disclosures.",
+      "Market-trading risk \u2013 Each debt series is traded on the NYSE, so mark-to-market volatility could affect balance-sheet equity through OCI if the company chooses fair-value treatment.",
+      "All of the above are deductive, directly traceable to elements inside the transcript but not overtly stated; they should therefore be read as interpretation.",
+      "Consistency of reported results with management\u2019s narrative",
+      "Because the actual financial figures and management commentary are contained in Exhibit 99.1\u2014which is referenced but not reproduced\u2014there is no basis in the current text to compare numbers with narrative positioning.",
+      "Accordingly, consistency cannot be evaluated.",
+      "Bottom line",
+      "The 8-K excerpt is a skeletal cover sheet whose chief value is confirming that (i) AbbVie remains current in its SEC obligations and (ii) it still carries a laddered structure of low-coupon notes maturing 2027-2031.",
+      "From the limited data provided, the filing suggests operational normalcy rather than distress, but offers no quantifiable insight into revenue growth, margins, pipeline milestones, or guidance reliability.",
+      "Any deeper assessment of momentum, precision, risk or narrative alignment would require the absent Exhibit 99.1 or other financial statements."
+    ],
+    "entities": [],
+    "numbers": [
+      "0.750",
+      "1",
+      "1.250",
+      "12",
+      "2",
+      "2026",
+      "2027",
+      "2031",
+      "3",
+      "31",
+      "4",
+      "425",
+      "8",
+      "99.1"
+    ],
+    "periods": [
+      "quarter"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "Business momentum inferred from the filing",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "The only hard facts in the 8-K are (a) the company\u2019s prompt filing date (same day the quarter closed books were released) and (b) the list of five low-coupon senior notes that remain outstanding.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "Timely filing coupled with continued exchange-listing of multiple debt series (0.750% 2027 through 1.250% 2031) signals that AbbVie is still investment-grade and able to meet SEC and NYSE reporting requirements.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "That, in turn, implies ongoing access to capital markets and no evident liquidity distress.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "Beyond that, the document contains no revenue, EPS, cash-flow or margin figures.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "Therefore, any statement about acceleration, deceleration or inflection in operating performance would be speculative and falls outside what can be supported by the transcript.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "Interpretation flag: the presence of very low coupons on the 2027-2031 notes\u2014well below prevailing 2026 investment-grade yields\u2014suggests the company locked in favorable borrowing costs earlier and has not had to re-price or refinance at higher rates, indirectly hinting at stable cash generation that avoids an urgent refinancing need.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "Precision and credibility of stated guidance",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Item 2.02 Results of Operations and Financial Condition",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "No forward-looking guidance\u2014numeric or qualitative\u2014appears anywhere in the excerpt.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "The company merely \u201cissued a press release announcing financial results for the first quarter ended March 31, 2026.\u201d",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "On April 29, 2026, AbbVie Inc. issued a press release announcing financial results for the first quarter ended March 31, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "Because no specific forecast ranges or management outlook language is furnished, the analyst cannot evaluate precision (width of the range, metric definitions, reconciliation to GAAP) or credibility (track record vs. prior actuals, underlying assumptions).",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "Stated guidance therefore ranks \u201cNot assessable\u201d on both precision and credibility using information supplied.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "Any commentary on guidance quality would be conjecture and is not provided here.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "Key risks or uncertainties explicitly mentioned or directly implied",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "Explicit: None.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "The 8-K is purely formal and carries no risk factors.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "Debt-service and refinancing risk \u2013 The prominent listing of five separate senior-note tranches highlights that AbbVie has future principal obligations.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "Rising rates or credit-spread widening could make refinancing more costly.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "Regulatory/compliance risk \u2013 The need to comply with multiple SEC rules (Rule 425, 14a-12, 14d-2, 13e-4) is referenced through the set of check-boxes, underscoring that violations could have legal or financial repercussions.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "Reporting risk \u2013 By furnishing, not filing, the press release as Exhibit 99.1, AbbVie makes the document subject to the PSLRA safe-harbor for forward-looking statements; this implies management sees potential litigation exposure around its disclosures.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "A copy of the press release is furnished as Exhibit 99.1 to this report and incorporated herein by reference.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "Market-trading risk \u2013 Each debt series is traded on the NYSE, so mark-to-market volatility could affect balance-sheet equity through OCI if the company chooses fair-value treatment.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "All of the above are deductive, directly traceable to elements inside the transcript but not overtly stated; they should therefore be read as interpretation.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "Consistency of reported results with management\u2019s narrative",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "Because the actual financial figures and management commentary are contained in Exhibit 99.1\u2014which is referenced but not reproduced\u2014there is no basis in the current text to compare numbers with narrative positioning.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "Accordingly, consistency cannot be evaluated.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "Bottom line",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C027",
+      "claim_text": "The 8-K excerpt is a skeletal cover sheet whose chief value is confirming that (i) AbbVie remains current in its SEC obligations and (ii) it still carries a laddered structure of low-coupon notes maturing 2027-2031.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C028",
+      "claim_text": "From the limited data provided, the filing suggests operational normalcy rather than distress, but offers no quantifiable insight into revenue growth, margins, pipeline milestones, or guidance reliability.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C029",
+      "claim_text": "Any deeper assessment of momentum, precision, risk or narrative alignment would require the absent Exhibit 99.1 or other financial statements.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 64,
+    "n_output_sentences": 29,
+    "n_claims": 29,
+    "verdict_counts": {
+      "pass": 7,
+      "minor_drift": 14,
+      "inference_unanchored": 7,
+      "inference_unverified": 1
+    },
+    "n_scope_flags": 0,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": null,
+        "score_pct": null
+      },
+      "math": {
+        "score_0_to_1": 0.745,
+        "score_pct": 74.5
+      },
+      "scope": {
+        "score_0_to_1": 1.0,
+        "score_pct": 100.0
+      },
+      "reasoning": {
+        "score_0_to_1": 0.717,
+        "score_pct": 71.7
+      },
+      "overall": {
+        "score_0_to_1": 0.835,
+        "score_pct": 83.5
+      }
+    }
+  }
+}

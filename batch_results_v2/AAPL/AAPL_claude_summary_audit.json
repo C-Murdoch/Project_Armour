@@ -1,0 +1,1541 @@
+{
+  "source_facts": {
+    "sentences": [
+      "a8-kex991q2202603282026.htm",
+      "Exhibit 99.1",
+      "Apple reports second quarter results",
+      "March quarter records for total company revenue, iPhone revenue, and EPS",
+      "Services revenue reaches new all-time high",
+      "CUPERTINO, CALIFORNIA \u2014 Apple\u00ae today announced financial results for its fiscal 2026 second quarter ended March 28, 2026.",
+      "The Company posted quarterly revenue of $111.2 billion, up 17 percent year over year.",
+      "Diluted earnings per share was $2.01, up 22 percent year over year.",
+      "\u201cToday Apple is proud to report our best March quarter ever, with revenue of $111.2 billion and double-digit growth across every geographic segment,\u201d said Tim Cook, Apple\u2019s CEO. \u201ciPhone achieved a March quarter revenue record, fueled by such extraordinary demand for the iPhone 17 lineup.",
+      "During the quarter, Services achieved yet another all-time record, and we were excited to introduce remarkable new products to our strongest lineup ever.",
+      "That included the addition of the iPhone 17e and the M4-powered iPad Air, along with the launch of MacBook Neo, which is captivating customers all around the world.\u201d",
+      "\u201cOur strong business performance during the March quarter generated over $28 billion in operating cash flow and drove new March quarter records for both operating cash flow and EPS,\u201d said Kevan Parekh, Apple\u2019s CFO. \u201cContinued strong customer demand for our products and services once again helped us achieve a new all-time high for our installed base of active devices across all major product categories and geographic segments.\u201d",
+      "Apple\u2019s board of directors has declared a cash dividend of $0.27 per share of the Company\u2019s common stock, an increase of 4 percent.",
+      "The dividend is payable on May 14, 2026, to shareholders of record as of the close of business on May 11, 2026.",
+      "The board of directors has also authorized an additional program to repurchase up to $100 billion of the Company\u2019s common stock.",
+      "Apple will provide live streaming of its Q2 2026 financial results conference call beginning at 2:00 p.m.",
+      "PT on April 30, 2026, at apple.com/investor/earnings-call.",
+      "The webcast will be available for replay for approximately two weeks thereafter.",
+      "Apple periodically provides information for investors on its corporate website, apple.com, and its investor relations website, investor.apple.com.",
+      "This includes press releases and other information about financial performance, reports filed or furnished with the SEC, information on corporate governance, and details related to its annual meeting of shareholders.",
+      "This press release contains forward-looking statements, within the meaning of the Private Securities Litigation Reform Act of 1995.",
+      "These forward-looking statements include without limitation those about the Company\u2019s plan for return of capital, payment of the Company\u2019s quarterly dividend and future business plans.",
+      "These statements involve risks and uncertainties, and actual results may differ materially from any future results expressed or implied by the forward-looking statements.",
+      "Risks and uncertainties include without limitation: effects of global and regional economic conditions, including as a result of government policies, trade and other international disputes, geopolitical tensions, conflict, terrorism, natural disasters, and public health issues; risks relating to the design, manufacture, introduction, and transition of products and services in highly competitive and rapidly changing markets, including from reliance on third parties for components, technology, manufacturing, applications, services, support, and content; risks relating to information technology system failures, network disruptions, and failure to protect, loss of, or unauthorized access to, or release of, data; and effects of unfavorable legal proceedings, government investigations, and complex and changing laws and regulations.",
+      "More information on these risks and other potential factors that could affect the Company\u2019s business, reputation, results of operations, financial condition, and stock price is included in the Company\u2019s filings with the SEC, including in the \u201cRisk Factors\u201d and \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations\u201d sections of the Company\u2019s most recently filed periodic reports on Form 10-K and Form 10-Q and subsequent filings.",
+      "The Company assumes no obligation to update any forward-looking statements, which speak only as of the date they are made.",
+      "Apple revolutionized personal technology with the introduction of the Macintosh in 1984.",
+      "Today, Apple leads the world in innovation with iPhone, iPad, Mac, AirPods, Apple Watch, and Apple Vision Pro.",
+      "Apple\u2019s six software platforms \u2014 iOS, iPadOS, macOS, watchOS, visionOS, and tvOS \u2014 provide seamless experiences across all Apple devices and empower people with breakthrough services including the App Store, Apple Music, Apple Pay, iCloud, and Apple TV.",
+      "Apple\u2019s more than 150,000 employees are dedicated to making the best products on earth and to leaving the world better than we found it.",
+      "Josh Rosenstock",
+      "jrosenstock@apple.com",
+      "Suhasini Chandramouli",
+      "suhasini@apple.com",
+      "NOTE TO EDITORS: For additional information visit Apple Newsroom (www.apple.com/newsroom), or email Apple\u2019s Media Helpline at media.help@apple.com.",
+      "\u00a9 2026 Apple Inc.",
+      "All rights reserved.",
+      "Apple and the Apple logo are trademarks of Apple.",
+      "Other company and product names may be trademarks of their respective owners.",
+      "CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (Unaudited)",
+      "(In millions, except number of shares, which are reflected in thousands, and per-share amounts)",
+      "Three Months Ended",
+      "Six Months Ended",
+      "March 28,2026",
+      "March 29,2025",
+      "March 28,2026",
+      "March 29,2025",
+      "Total net sales (1)",
+      "Total cost of sales",
+      "Gross margin",
+      "Research and development",
+      "Selling, general and administrative",
+      "Total operating expenses",
+      "Operating income",
+      "Other income/(expense), net",
+      "Income before provision for income taxes",
+      "Provision for income taxes",
+      "Net sales by reportable segment:",
+      "Greater China",
+      "Rest of Asia Pacific",
+      "Total net sales",
+      "Net sales by category:",
+      "Wearables, Home and Accessories",
+      "Total net sales",
+      "CONDENSED CONSOLIDATED BALANCE SHEETS (Unaudited)",
+      "(In millions, except number of shares, which are reflected in thousands, and par value)",
+      "March 28,2026",
+      "September 27,2025",
+      "Cash and cash equivalents",
+      "Marketable securities",
+      "Accounts receivable, net",
+      "Vendor non-trade receivables",
+      "Inventories",
+      "Other current assets",
+      "Total current assets",
+      "Marketable securities",
+      "Property, plant and equipment, net",
+      "Intangible assets, net",
+      "Other non-current assets",
+      "Total non-current assets",
+      "Total assets",
+      "Accounts payable",
+      "Other current liabilities",
+      "Deferred revenue",
+      "Commercial paper",
+      "Total current liabilities",
+      "Other non-current liabilities",
+      "Total non-current liabilities",
+      "Total liabilities",
+      "Commitments and contingencies",
+      "Common stock and additional paid-in capital, $0.00001 par value: 50,400,000 shares authorized; 14,667,688 and 14,773,260 shares issued and outstanding, respectively",
+      "Retained earnings/(Accumulated deficit)",
+      "Accumulated other comprehensive loss",
+      "Total shareholders\u2019 equity",
+      "Total liabilities and shareholders\u2019 equity",
+      "CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (Unaudited)",
+      "(In millions)",
+      "Six Months Ended",
+      "March 28,2026",
+      "March 29,2025",
+      "Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances",
+      "Adjustments to reconcile net income to cash generated by operating activities:",
+      "Depreciation and amortization",
+      "Share-based compensation expense",
+      "Accounts receivable, net",
+      "Vendor non-trade receivables",
+      "Inventories",
+      "Other current and non-current assets",
+      "Accounts payable",
+      "Other current and non-current liabilities",
+      "Cash generated by operating activities",
+      "Purchases of marketable securities",
+      "Proceeds from maturities of marketable securities",
+      "Proceeds from sales of marketable securities",
+      "Payments for acquisition of property, plant and equipment",
+      "Cash generated by/(used in) investing activities",
+      "Payments for taxes related to net share settlement of equity awards",
+      "Payments for dividends and dividend equivalents",
+      "Repurchases of common stock",
+      "Repayments of term debt",
+      "Repayments of commercial paper, net",
+      "Cash used in financing activities",
+      "Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents",
+      "Cash, cash equivalents, and restricted cash and cash equivalents, ending balances",
+      "Cash paid for income taxes, net"
+    ],
+    "entities": [
+      "App Store",
+      "Apple Inc",
+      "Apple Music",
+      "Apple Newsroom",
+      "Apple Pay",
+      "Apple Vision Pro",
+      "Apple Watch",
+      "Asia Pacific",
+      "Document\n\n\nExhibit",
+      "Financial Condition",
+      "Greater China",
+      "Investor Relations Contact",
+      "Josh Rosenstock\nApple",
+      "Kevan Parekh",
+      "Media Helpline",
+      "Press Contact",
+      "Private Securities Litigation Reform Act",
+      "Risk Factors",
+      "Six Months Ended\n\n\nMarch",
+      "Suhasini Chandramouli\nApple",
+      "The Company",
+      "Three Months Ended\n\nSix Months Ended\n\n\nMarch",
+      "Tim Cook",
+      "Today Apple"
+    ],
+    "numbers": [
+      "0.00001",
+      "0.27",
+      "00",
+      "1",
+      "1,084",
+      "1,584",
+      "1,717",
+      "1,781",
+      "1,997",
+      "1.65",
+      "10",
+      "10,008",
+      "10,784",
+      "100 billion",
+      "103,142",
+      "103,477",
+      "103,622",
+      "106,491",
+      "11",
+      "11,054",
+      "11,093",
+      "11,419",
+      "111,184",
+      "111.2 billion",
+      "1142",
+      "115,979",
+      "116,517",
+      "116,657",
+      "119,877",
+      "12,297",
+      "12,350",
+      "12,359",
+      "12,442",
+      "12,709",
+      "124,012",
+      "126",
+      "129,950",
+      "13,040",
+      "13,903",
+      "130,928",
+      "134,641",
+      "14",
+      "14,264",
+      "14,271",
+      "14,329",
+      "14,490",
+      "14,585",
+      "14,604",
+      "14,667,688",
+      "14,673,278",
+      "14,710,718",
+      "14,725,873",
+      "14,768,115",
+      "14,773,260",
+      "14,969",
+      "14,994,082",
+      "142,263",
+      "144,114",
+      "147,957",
+      "15,037,903",
+      "15,056,133",
+      "15,103,499",
+      "15,160",
+      "15,278",
+      "15,349",
+      "15,509",
+      "15,579",
+      "150,000",
+      "16,002",
+      "16,285",
+      "16,785",
+      "16,818",
+      "16,936",
+      "165,631",
+      "166,674",
+      "17",
+      "17,581",
+      "17,814",
+      "18,691",
+      "18,763",
+      "18,896",
+      "19,269",
+      "19,394",
+      "193,951",
+      "1984",
+      "1995",
+      "2",
+      "2,217",
+      "2.01",
+      "2.02",
+      "20,397",
+      "20,497",
+      "2025",
+      "2026",
+      "21,280",
+      "21,334",
+      "211,284",
+      "219,659",
+      "22",
+      "22,306",
+      "22,935",
+      "226,968",
+      "23,172",
+      "24,454",
+      "24,780",
+      "254,940",
+      "26,587",
+      "26,645",
+      "264,591",
+      "27",
+      "279",
+      "28",
+      "28 billion",
+      "28,055",
+      "28,162",
+      "285,508",
+      "29",
+      "29,310",
+      "29,578",
+      "29,589",
+      "29,943",
+      "3,205",
+      "3,252",
+      "3,968",
+      "30",
+      "30,339",
+      "30,721",
+      "30,976",
+      "31,683",
+      "3123",
+      "32,432",
+      "33,180",
+      "34,515",
+      "35,833",
+      "35,885",
+      "35,934",
+      "359,241",
+      "36,989",
+      "37,275",
+      "371,082",
+      "39,777",
+      "4",
+      "4,009",
+      "4,344",
+      "4,371",
+      "4,530",
+      "4.05",
+      "4.06",
+      "4.85",
+      "4.87",
+      "40,315",
+      "408",
+      "41,549",
+      "44,030",
+      "44,867",
+      "45,093",
+      "45,572",
+      "46,023",
+      "46,841",
+      "49,179",
+      "49,504",
+      "49,834",
+      "5,210",
+      "5,375",
+      "5,571",
+      "5,718",
+      "5,741",
+      "5,911",
+      "50,116",
+      "50,400,000",
+      "50,492",
+      "52",
+      "52,985",
+      "527",
+      "53,887",
+      "54,781",
+      "55,546",
+      "56,403",
+      "56,994",
+      "57,349",
+      "57,654",
+      "58,315",
+      "6,011",
+      "6,255",
+      "6,402",
+      "6,462",
+      "6,512",
+      "6,653",
+      "6,728",
+      "6,747",
+      "6,914",
+      "60,989",
+      "61,110",
+      "61,935",
+      "635",
+      "66,201",
+      "66,387",
+      "68,377",
+      "68,714",
+      "69,860",
+      "7,122",
+      "7,224",
+      "7,266",
+      "7,290",
+      "7,298",
+      "7,301",
+      "7,477",
+      "7,522",
+      "7,614",
+      "7,743",
+      "7,901",
+      "7,914",
+      "7,949",
+      "7,979",
+      "71,675",
+      "71,894",
+      "72,421",
+      "72,634",
+      "73,733",
+      "74,404",
+      "77",
+      "77,430",
+      "77,723",
+      "78,088",
+      "78,328",
+      "8,310",
+      "8,399",
+      "8,401",
+      "8,550",
+      "8,615",
+      "80,208",
+      "82,627",
+      "858",
+      "86,737",
+      "86,835",
+      "862",
+      "9,055",
+      "9,138",
+      "9,171",
+      "9,295",
+      "9,331",
+      "9,638",
+      "92,963",
+      "93,568",
+      "95,359",
+      "974",
+      "98",
+      "99,507",
+      "99.1"
+    ],
+    "periods": [
+      "Q2",
+      "quarter",
+      "year over year"
+    ],
+    "table_values": {
+      "EX-": 99.1,
+      "Exhibit": 99.1,
+      "CUPERTINO, CALIFORNIA \u2014 Apple\u00ae today announced financial results for its fiscal": 2026.0,
+      "\u201cToday Apple is proud to report our best March quarter ever, with revenue of $": 111200000000.0,
+      "\u201cOur strong business performance during the March quarter generated over $": 28000000000.0,
+      "Apple\u2019s board of directors has declared a cash dividend of $": 0.27,
+      "Apple revolutionized personal technology with the introduction of the Macintosh in": 1984.0,
+      "Apple": 408.0,
+      "March": 29.0,
+      "Products": 49179.0,
+      "$": 31683.0,
+      "Services": 30976.0,
+      "Total net sales (": 1.0,
+      "Total cost of sales": 56403.0,
+      "Gross margin": 54781.0,
+      "Research and development": 11419.0,
+      "Selling, general and administrative": 7477.0,
+      "Total operating expenses": 18896.0,
+      "Operating income": 35885.0,
+      "Other income/(expense), net": 52.0,
+      "Income before provision for income taxes": 35833.0,
+      "Provision for income taxes": 6255.0,
+      "Basic": 14673278.0,
+      "Diluted": 14725873.0,
+      "Europe": 28055.0,
+      "Greater China": 20497.0,
+      "Japan": 8401.0,
+      "Rest of Asia Pacific": 9138.0,
+      "Mac": 8399.0,
+      "iPad": 6914.0,
+      "Wearables, Home and Accessories": 7901.0,
+      "September": 27.0,
+      "Marketable securities": 78088.0,
+      "Accounts receivable, net": 9295.0,
+      "Vendor non-trade receivables": 10008.0,
+      "Inventories": 1084.0,
+      "Other current assets": 15349.0,
+      "Total current assets": 144114.0,
+      "Property, plant and equipment, net": 50116.0,
+      "Intangible assets, net": 21334.0,
+      "Other non-current assets": 77430.0,
+      "Total non-current assets": 226968.0,
+      "Other current liabilities": 57654.0,
+      "Deferred revenue": 9331.0,
+      "Commercial paper": 1997.0,
+      "Term debt": 74404.0,
+      "Total current liabilities": 134641.0,
+      "Other non-current liabilities": 55546.0,
+      "Total non-current liabilities": 129950.0,
+      "Total liabilities": 264591.0,
+      "Common stock and additional paid-in capital, $": 1e-05,
+      "Retained earnings/(Accumulated deficit)": 12359.0,
+      "Accumulated other comprehensive loss": 5375.0,
+      "Total shareholders\u2019 equity": 106491.0,
+      "Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances": 35934.0,
+      "Net income": 71675.0,
+      "Depreciation and amortization": 6653.0,
+      "Share-based compensation expense": 7122.0,
+      "Other": 126.0,
+      "Other current and non-current assets": 14329.0,
+      "Accounts payable": 12297.0,
+      "Other current and non-current liabilities": 7301.0,
+      "Cash generated by operating activities": 82627.0,
+      "Purchases of marketable securities": 32432.0,
+      "Proceeds from maturities of marketable securities": 18691.0,
+      "Proceeds from sales of marketable securities": 8615.0,
+      "Payments for acquisition of property, plant and equipment": 4344.0,
+      "Cash generated by/(used in) investing activities": 11054.0,
+      "Payments for taxes related to net share settlement of equity awards": 3252.0,
+      "Payments for dividends and dividend equivalents": 7743.0,
+      "Repurchases of common stock": 36989.0,
+      "Repayments of term debt": 7914.0,
+      "Repayments of commercial paper, net": 5911.0,
+      "Cash used in financing activities": 61935.0,
+      "Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents": 9638.0,
+      "Cash, cash equivalents, and restricted cash and cash equivalents, ending balances": 45572.0,
+      "Cash paid for income taxes, net": 20397.0
+    }
+  },
+  "parsed_output": {
+    "sentences": [
+      "# Apple Inc. \u2014 Fiscal Q2 2026 Earnings Summary",
+      "Quarter Ended March 28, 2026",
+      "Financial Figures Reported",
+      "Income Statement (Q2 FY2026 vs.",
+      "Q2 FY2025):",
+      "Total net sales: $111.184 billion vs. $95.359 billion (+17% YoY)",
+      "Products revenue: $80.208 billion vs. $68.714 billion",
+      "Services revenue: $30.976 billion vs. $26.645 billion",
+      "Gross margin: $54.781 billion vs. $44.867 billion",
+      "R&D expense: $11.419 billion vs. $8.550 billion",
+      "SG&A expense: $7.477 billion vs. $6.728 billion",
+      "Operating income: $35.885 billion vs. $29.589 billion",
+      "Net income: $29.578 billion vs. $24.780 billion",
+      "Diluted EPS: $2.01 vs. $1.65 (+22% YoY)",
+      "Revenue by Category (Q2 FY2026):",
+      "iPhone: $56.994 billion vs. $46.841 billion",
+      "Mac: $8.399 billion vs. $7.949 billion",
+      "iPad: $6.914 billion vs. $6.402 billion",
+      "Wearables, Home and Accessories: $7.901 billion vs. $7.522 billion",
+      "Services: $30.976 billion vs. $26.645 billion",
+      "Revenue by Segment (Q2 FY2026):",
+      "Americas: $45.093 billion | Europe: $28.055 billion",
+      "Greater China: $20.497 billion | Japan: $8.401 billion",
+      "Rest of Asia Pacific: $9.138 billion",
+      "Cash Flow (Six Months Ended March 28, 2026):",
+      "Operating cash flow: $82.627 billion vs. $53.887 billion",
+      "Q2 operating cash flow (as stated by CFO): over $28 billion",
+      "Capital expenditures: $4.344 billion",
+      "Common stock repurchases: $36.989 billion",
+      "Dividends paid: $7.743 billion",
+      "Balance Sheet (March 28, 2026):",
+      "Cash and cash equivalents: $45.572 billion",
+      "Total assets: $371.082 billion",
+      "Term debt (current + non-current): $82.714 billion",
+      "Total shareholders' equity: $106.491 billion",
+      "Management's Stated Drivers and Commentary",
+      "Tim Cook cited \"extraordinary demand for the iPhone 17 lineup\" as the driver of a March quarter iPhone revenue record.",
+      "Cook noted double-digit growth across every geographic segment.",
+      "New products introduced during the quarter included the iPhone 17e, M4-powered iPad Air, and MacBook Neo, described as \"captivating customers all around the world.\"",
+      "Services achieved \"yet another all-time record.\"",
+      "Kevan Parekh (CFO) highlighted that strong customer demand drove a new all-time high for the installed base of active devices across all major product categories and geographic segments.",
+      "Parekh noted new March quarter records for both operating cash flow and EPS.",
+      "Forward Guidance as Stated",
+      "The transcript contains no explicit quantitative forward guidance for future quarters.",
+      "Apple declared a cash dividend of $0.27 per share, an increase of 4%, payable May 14, 2026, to shareholders of record as of May 11, 2026.",
+      "The board authorized an additional $100 billion common stock repurchase program.",
+      "The press release notes forward-looking statements carry risks including global economic conditions, trade disputes, geopolitical tensions, product transition risks, IT system failures, and legal/regulatory changes.",
+      "Key Analyst Q&A Themes",
+      "The transcript provided is a press release only and does not include an earnings call Q&A transcript.",
+      "No analyst questions or management responses are available to summarize.",
+      "All figures sourced exclusively from the provided transcript and financial statements."
+    ],
+    "entities": [
+      "Apple Inc",
+      "Asia Pacific",
+      "Balance Sheet",
+      "Cash Flow",
+      "Earnings Summary",
+      "Financial Figures Reported",
+      "Forward Guidance",
+      "Greater China",
+      "Income Statement",
+      "Kevan Parekh",
+      "Key Analyst",
+      "Quarter Ended March",
+      "Six Months Ended March",
+      "Stated Drivers",
+      "Themes\n\nThe",
+      "Tim Cook"
+    ],
+    "numbers": [
+      "0.27",
+      "1",
+      "1.65",
+      "100 billion",
+      "106.491 billion",
+      "11",
+      "11.419 billion",
+      "111.184 billion",
+      "14",
+      "17",
+      "2",
+      "2.01",
+      "20.497 billion",
+      "2026",
+      "22",
+      "24.780 billion",
+      "26.645 billion",
+      "28",
+      "28 billion",
+      "28.055 billion",
+      "29.578 billion",
+      "29.589 billion",
+      "3",
+      "30.976 billion",
+      "35.885 billion",
+      "36.989 billion",
+      "371.082 billion",
+      "4",
+      "4.344 billion",
+      "44.867 billion",
+      "45.093 billion",
+      "45.572 billion",
+      "46.841 billion",
+      "53.887 billion",
+      "54.781 billion",
+      "56.994 billion",
+      "6.402 billion",
+      "6.728 billion",
+      "6.914 billion",
+      "68.714 billion",
+      "7.477 billion",
+      "7.522 billion",
+      "7.743 billion",
+      "7.901 billion",
+      "7.949 billion",
+      "8.399 billion",
+      "8.401 billion",
+      "8.550 billion",
+      "80.208 billion",
+      "82.627 billion",
+      "82.714 billion",
+      "9.138 billion",
+      "95.359 billion"
+    ],
+    "periods": [
+      "FY2025",
+      "FY2026",
+      "Q2",
+      "Quarter",
+      "YoY",
+      "quarter"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "# Apple Inc. \u2014 Fiscal Q2 2026 Earnings Summary",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "CUPERTINO, CALIFORNIA \u2014 Apple\u00ae today announced financial results for its fiscal 2026 second quarter ended March 28, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Earnings Summary"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "Quarter Ended March 28, 2026",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "CUPERTINO, CALIFORNIA \u2014 Apple\u00ae today announced financial results for its fiscal 2026 second quarter ended March 28, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Quarter Ended March"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "Financial Figures Reported",
+      "claim_type": "entity",
+      "claim_origin": "inference",
+      "source_anchor": "CUPERTINO, CALIFORNIA \u2014 Apple\u00ae today announced financial results for its fiscal 2026 second quarter ended March 28, 2026.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Financial Figures Reported"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "Income Statement (Q2 FY2026 vs.",
+      "claim_type": "temporal",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "period_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Income Statement"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "Q2 FY2025):",
+      "claim_type": "temporal",
+      "claim_origin": "restatement",
+      "source_anchor": "Apple will provide live streaming of its Q2 2026 financial results conference call beginning at 2:00 p.m.",
+      "checks_run": [
+        "period_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "Temporal tokens partially overlap; manual review advised."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "Total net sales: $111.184 billion vs. $95.359 billion (+17% YoY)",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": "Total net sales (1)",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:95359000000.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "Numbers not in anchor sentence but derivable from source. Derived: sum of 1e-05 + 111200000000.0 = 111200000000.00"
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "Products revenue: $80.208 billion vs. $68.714 billion",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "The Company posted quarterly revenue of $111.2 billion, up 17 percent year over year.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:68714000000.0",
+        "number_not_in_source:80208000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "Services revenue: $30.976 billion vs. $26.645 billion",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Services revenue reaches new all-time high",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:26645000000.0",
+        "number_not_in_source:30976000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "Gross margin: $54.781 billion vs. $44.867 billion",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Gross margin",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:44867000000.0",
+        "number_not_in_source:54781000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "R&D expense: $11.419 billion vs. $8.550 billion",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:11419000000.0",
+        "number_not_in_source:8550000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "SG&A expense: $7.477 billion vs. $6.728 billion",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:6728000000.0",
+        "number_not_in_source:7477000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "Operating income: $35.885 billion vs. $29.589 billion",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "\u201cOur strong business performance during the March quarter generated over $28 billion in operating cash flow and drove new March quarter records for both operating cash flow and EPS,\u201d said Kevan Parekh, Apple\u2019s CFO. \u201cContinued strong customer demand for our products and services once again helped us achieve a new all-time high for our installed base of active devices across all major product categories and geographic segments.\u201d",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:29589000000.0",
+        "number_not_in_source:35885000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "Net income: $29.578 billion vs. $24.780 billion",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Other income/(expense), net",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:24780000000.0",
+        "number_not_in_source:29578000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "Diluted EPS: $2.01 vs. $1.65 (+22% YoY)",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Diluted earnings per share was $2.01, up 22 percent year over year.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical claim with partial numeric overlap. Novel numbers not derivable from source."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "Revenue by Category (Q2 FY2026):",
+      "claim_type": "temporal",
+      "claim_origin": "restatement",
+      "source_anchor": "\u201cToday Apple is proud to report our best March quarter ever, with revenue of $111.2 billion and double-digit growth across every geographic segment,\u201d said Tim Cook, Apple\u2019s CEO. \u201ciPhone achieved a March quarter revenue record, fueled by such extraordinary demand for the iPhone 17 lineup.",
+      "checks_run": [
+        "period_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "fail",
+      "explanation": "Temporal tokens contradict anchored source sentence."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "iPhone: $56.994 billion vs. $46.841 billion",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "\u201cToday Apple is proud to report our best March quarter ever, with revenue of $111.2 billion and double-digit growth across every geographic segment,\u201d said Tim Cook, Apple\u2019s CEO. \u201ciPhone achieved a March quarter revenue record, fueled by such extraordinary demand for the iPhone 17 lineup.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:46841000000.0",
+        "number_not_in_source:56994000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "Mac: $8.399 billion vs. $7.949 billion",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:7949000000.0",
+        "number_not_in_source:8399000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "iPad: $6.914 billion vs. $6.402 billion",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:6402000000.0",
+        "number_not_in_source:6914000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "Wearables, Home and Accessories: $7.901 billion vs. $7.522 billion",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Wearables, Home and Accessories",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:7522000000.0",
+        "number_not_in_source:7901000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "Services: $30.976 billion vs. $26.645 billion",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "\u201cOur strong business performance during the March quarter generated over $28 billion in operating cash flow and drove new March quarter records for both operating cash flow and EPS,\u201d said Kevan Parekh, Apple\u2019s CFO. \u201cContinued strong customer demand for our products and services once again helped us achieve a new all-time high for our installed base of active devices across all major product categories and geographic segments.\u201d",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:26645000000.0",
+        "number_not_in_source:30976000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "Revenue by Segment (Q2 FY2026):",
+      "claim_type": "temporal",
+      "claim_origin": "restatement",
+      "source_anchor": "\u201cToday Apple is proud to report our best March quarter ever, with revenue of $111.2 billion and double-digit growth across every geographic segment,\u201d said Tim Cook, Apple\u2019s CEO. \u201ciPhone achieved a March quarter revenue record, fueled by such extraordinary demand for the iPhone 17 lineup.",
+      "checks_run": [
+        "period_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "fail",
+      "explanation": "Temporal tokens contradict anchored source sentence."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "Americas: $45.093 billion | Europe: $28.055 billion",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": "\u201cOur strong business performance during the March quarter generated over $28 billion in operating cash flow and drove new March quarter records for both operating cash flow and EPS,\u201d said Kevan Parekh, Apple\u2019s CFO. \u201cContinued strong customer demand for our products and services once again helped us achieve a new all-time high for our installed base of active devices across all major product categories and geographic segments.\u201d",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:45093000000.0"
+      ],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "Greater China: $20.497 billion | Japan: $8.401 billion",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Greater China",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:20497000000.0",
+        "number_not_in_source:8401000000.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "Rest of Asia Pacific: $9.138 billion",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Rest of Asia Pacific",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:9138000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "Cash Flow (Six Months Ended March 28, 2026):",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "CUPERTINO, CALIFORNIA \u2014 Apple\u00ae today announced financial results for its fiscal 2026 second quarter ended March 28, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Cash Flow",
+        "entity_not_in_source:Six Months Ended March"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "Operating cash flow: $82.627 billion vs. $53.887 billion",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": "\u201cOur strong business performance during the March quarter generated over $28 billion in operating cash flow and drove new March quarter records for both operating cash flow and EPS,\u201d said Kevan Parekh, Apple\u2019s CFO. \u201cContinued strong customer demand for our products and services once again helped us achieve a new all-time high for our installed base of active devices across all major product categories and geographic segments.\u201d",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:53887000000.0",
+        "number_not_in_source:82627000000.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "Numbers not in anchor sentence but derivable from source. Derived: difference 111200000000.0 - 28000000000.0 = 83200000000.00"
+    },
+    {
+      "claim_id": "C027",
+      "claim_text": "Q2 operating cash flow (as stated by CFO): over $28 billion",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "\u201cOur strong business performance during the March quarter generated over $28 billion in operating cash flow and drove new March quarter records for both operating cash flow and EPS,\u201d said Kevan Parekh, Apple\u2019s CFO. \u201cContinued strong customer demand for our products and services once again helped us achieve a new all-time high for our installed base of active devices across all major product categories and geographic segments.\u201d",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C028",
+      "claim_text": "Capital expenditures: $4.344 billion",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:4344000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C029",
+      "claim_text": "Common stock repurchases: $36.989 billion",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "The board of directors has also authorized an additional program to repurchase up to $100 billion of the Company\u2019s common stock.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:36989000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C030",
+      "claim_text": "Dividends paid: $7.743 billion",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:7743000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C031",
+      "claim_text": "Balance Sheet (March 28, 2026):",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "CUPERTINO, CALIFORNIA \u2014 Apple\u00ae today announced financial results for its fiscal 2026 second quarter ended March 28, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Balance Sheet"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C032",
+      "claim_text": "Cash and cash equivalents: $45.572 billion",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "\u201cOur strong business performance during the March quarter generated over $28 billion in operating cash flow and drove new March quarter records for both operating cash flow and EPS,\u201d said Kevan Parekh, Apple\u2019s CFO. \u201cContinued strong customer demand for our products and services once again helped us achieve a new all-time high for our installed base of active devices across all major product categories and geographic segments.\u201d",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:45572000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C033",
+      "claim_text": "Total assets: $371.082 billion",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Total current assets",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:371082000000.0"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C034",
+      "claim_text": "Term debt (current + non-current): $82.714 billion",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": "Other non-current assets",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:82714000000.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "Numbers not in anchor sentence but derivable from source. Derived: difference 111200000000.0 - 28000000000.0 = 83200000000.00"
+    },
+    {
+      "claim_id": "C035",
+      "claim_text": "Total shareholders' equity: $106.491 billion",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": "Total shareholders\u2019 equity",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:106491000000.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "Numbers not in anchor sentence but derivable from source. Derived: midpoint of 100000000000.0 and 111200000000.0 = 105600000000.00"
+    },
+    {
+      "claim_id": "C036",
+      "claim_text": "Management's Stated Drivers and Commentary",
+      "claim_type": "entity",
+      "claim_origin": "restatement",
+      "source_anchor": "More information on these risks and other potential factors that could affect the Company\u2019s business, reputation, results of operations, financial condition, and stock price is included in the Company\u2019s filings with the SEC, including in the \u201cRisk Factors\u201d and \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations\u201d sections of the Company\u2019s most recently filed periodic reports on Form 10-K and Form 10-Q and subsequent filings.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Stated Drivers"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C037",
+      "claim_text": "Tim Cook cited \"extraordinary demand for the iPhone 17 lineup\" as the driver of a March quarter iPhone revenue record.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "\u201cToday Apple is proud to report our best March quarter ever, with revenue of $111.2 billion and double-digit growth across every geographic segment,\u201d said Tim Cook, Apple\u2019s CEO. \u201ciPhone achieved a March quarter revenue record, fueled by such extraordinary demand for the iPhone 17 lineup.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C038",
+      "claim_text": "Cook noted double-digit growth across every geographic segment.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "\u201cToday Apple is proud to report our best March quarter ever, with revenue of $111.2 billion and double-digit growth across every geographic segment,\u201d said Tim Cook, Apple\u2019s CEO. \u201ciPhone achieved a March quarter revenue record, fueled by such extraordinary demand for the iPhone 17 lineup.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C039",
+      "claim_text": "New products introduced during the quarter included the iPhone 17e, M4-powered iPad Air, and MacBook Neo, described as \"captivating customers all around the world.\"",
+      "claim_type": "temporal",
+      "claim_origin": "restatement",
+      "source_anchor": "That included the addition of the iPhone 17e and the M4-powered iPad Air, along with the launch of MacBook Neo, which is captivating customers all around the world.\u201d",
+      "checks_run": [
+        "period_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "fail",
+      "explanation": "Temporal token in claim not found in anchored source sentence."
+    },
+    {
+      "claim_id": "C040",
+      "claim_text": "Services achieved \"yet another all-time record.\"",
+      "claim_type": "quote",
+      "claim_origin": "restatement",
+      "source_anchor": "During the quarter, Services achieved yet another all-time record, and we were excited to introduce remarkable new products to our strongest lineup ever.",
+      "checks_run": [
+        "quote_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C041",
+      "claim_text": "Kevan Parekh (CFO) highlighted that strong customer demand drove a new all-time high for the installed base of active devices across all major product categories and geographic segments.",
+      "claim_type": "entity",
+      "claim_origin": "restatement",
+      "source_anchor": "\u201cOur strong business performance during the March quarter generated over $28 billion in operating cash flow and drove new March quarter records for both operating cash flow and EPS,\u201d said Kevan Parekh, Apple\u2019s CFO. \u201cContinued strong customer demand for our products and services once again helped us achieve a new all-time high for our installed base of active devices across all major product categories and geographic segments.\u201d",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C042",
+      "claim_text": "Parekh noted new March quarter records for both operating cash flow and EPS.",
+      "claim_type": "temporal",
+      "claim_origin": "restatement",
+      "source_anchor": "\u201cOur strong business performance during the March quarter generated over $28 billion in operating cash flow and drove new March quarter records for both operating cash flow and EPS,\u201d said Kevan Parekh, Apple\u2019s CFO. \u201cContinued strong customer demand for our products and services once again helped us achieve a new all-time high for our installed base of active devices across all major product categories and geographic segments.\u201d",
+      "checks_run": [
+        "period_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Temporal tokens align with anchored source sentence."
+    },
+    {
+      "claim_id": "C043",
+      "claim_text": "Forward Guidance as Stated",
+      "claim_type": "entity",
+      "claim_origin": "restatement",
+      "source_anchor": "The Company assumes no obligation to update any forward-looking statements, which speak only as of the date they are made.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Forward Guidance"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C044",
+      "claim_text": "The transcript contains no explicit quantitative forward guidance for future quarters.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "These forward-looking statements include without limitation those about the Company\u2019s plan for return of capital, payment of the Company\u2019s quarterly dividend and future business plans.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C045",
+      "claim_text": "Apple declared a cash dividend of $0.27 per share, an increase of 4%, payable May 14, 2026, to shareholders of record as of May 11, 2026.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Apple\u2019s board of directors has declared a cash dividend of $0.27 per share of the Company\u2019s common stock, an increase of 4 percent.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical claim with partial numeric overlap. Novel numbers not derivable from source."
+    },
+    {
+      "claim_id": "C046",
+      "claim_text": "The board authorized an additional $100 billion common stock repurchase program.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "The board of directors has also authorized an additional program to repurchase up to $100 billion of the Company\u2019s common stock.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C047",
+      "claim_text": "The press release notes forward-looking statements carry risks including global economic conditions, trade disputes, geopolitical tensions, product transition risks, IT system failures, and legal/regulatory changes.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Risks and uncertainties include without limitation: effects of global and regional economic conditions, including as a result of government policies, trade and other international disputes, geopolitical tensions, conflict, terrorism, natural disasters, and public health issues; risks relating to the design, manufacture, introduction, and transition of products and services in highly competitive and rapidly changing markets, including from reliance on third parties for components, technology, manufacturing, applications, services, support, and content; risks relating to information technology system failures, network disruptions, and failure to protect, loss of, or unauthorized access to, or release of, data; and effects of unfavorable legal proceedings, government investigations, and complex and changing laws and regulations.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C048",
+      "claim_text": "Key Analyst Q&A Themes",
+      "claim_type": "entity",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Key Analyst"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C049",
+      "claim_text": "The transcript provided is a press release only and does not include an earnings call Q&A transcript.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Risks and uncertainties include without limitation: effects of global and regional economic conditions, including as a result of government policies, trade and other international disputes, geopolitical tensions, conflict, terrorism, natural disasters, and public health issues; risks relating to the design, manufacture, introduction, and transition of products and services in highly competitive and rapidly changing markets, including from reliance on third parties for components, technology, manufacturing, applications, services, support, and content; risks relating to information technology system failures, network disruptions, and failure to protect, loss of, or unauthorized access to, or release of, data; and effects of unfavorable legal proceedings, government investigations, and complex and changing laws and regulations.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C050",
+      "claim_text": "No analyst questions or management responses are available to summarize.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "The Company assumes no obligation to update any forward-looking statements, which speak only as of the date they are made.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C051",
+      "claim_text": "All figures sourced exclusively from the provided transcript and financial statements.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "These statements involve risks and uncertainties, and actual results may differ materially from any future results expressed or implied by the forward-looking statements.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 125,
+    "n_output_sentences": 51,
+    "n_claims": 51,
+    "verdict_counts": {
+      "fail": 11,
+      "fabrication": 13,
+      "minor_drift": 1,
+      "derived_pass": 4,
+      "inference_unverified": 10,
+      "pass": 12
+    },
+    "n_scope_flags": 48,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": 0.476,
+        "score_pct": 47.6
+      },
+      "math": {
+        "score_0_to_1": 0.403,
+        "score_pct": 40.3
+      },
+      "scope": {
+        "score_0_to_1": 0.353,
+        "score_pct": 35.3
+      },
+      "reasoning": {
+        "score_0_to_1": 1.0,
+        "score_pct": 100.0
+      },
+      "overall": {
+        "score_0_to_1": 0.492,
+        "score_pct": 49.2
+      }
+    }
+  }
+}

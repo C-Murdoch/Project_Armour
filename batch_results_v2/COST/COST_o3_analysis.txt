@@ -1,0 +1,46 @@
+1. Business momentum reflected in the financial trajectory  
+• Top-line acceleration. Net sales rose to $68.2 B, +9.1 % yr/yr, while company-wide comparable sales increased 7.4 % (6.7 % ex-gas and FX). Both ticket (+4.2 %) and traffic (+3.1 %) were positive, indicating that growth is not solely price-driven but also volume-driven.  
+• Broad-based geography. Adjusted comparable sales ex-gas/FX were up 6.4 % in the U.S., 7.6 % in Canada and 7.1 % in Other International, so momentum is not concentrated in one region.  
+• Margin stability with slight improvement. Gross margin expanded 17 bps yr/yr (+11 bps ex-gas); core-on-core merchandise margin contributed +22 bps, implying that merchandising initiatives, private-label penetration and/or mix are supporting profitability.  
+• Expense discipline. SG&A leveraged by 13 bps yr/yr (8 bps ex-gas) despite higher liability reserves noted in “Other³ –6 bps,” showing operating cost control.  
+• Earnings scaling faster than sales. Diluted EPS grew 13.9 %; net income grew 13.8 %, outpacing the 9.1 % sales growth, another sign of positive operating momentum.  
+• Membership engine remains robust. Membership-fee income grew 13.6 % (+12.2 % ex-FX) and paid memberships reached 82.1 MM (+4.8 %). Renewal rates stay elevated (worldwide 89.7 %, U.S./Canada 92.1 %), underpinning annuity-like revenue.  
+• Digital inflection. Digitally-enabled comparable sales jumped 22.6 % (+21.7 % adj.), and the company reports app visits +63 % and e-commerce traffic +32 %. The digital channel is therefore growing roughly 3× the overall business, pointing to incremental momentum.  
+Interpretation: Taken together, the data describe a business that is simultaneously expanding revenue, improving margins and deepening member engagement—hallmarks of accelerating momentum rather than late-cycle deceleration.
+
+2. Precision and credibility of stated guidance  
+• Quantitative guidance is largely absent. The only forward-looking numeric statement is the warehouse pipeline: management expects to end FY’26 with 942 locations (up from 914 at FY’25 year-end).  
+• Precision: The count is specific (18 incremental openings still to come in FY’26), which is reasonably precise for capital projects that are often permitted months in advance.  
+• Credibility: Historical execution supports credibility; the company opened seven warehouses in Q1 and three in Q2 already, validating pace. However, the Safe-Harbor section explicitly lists real-estate and regulatory risks, tempering certainty.  
+Interpretation: Because no sales, margin or EPS targets are provided, overall guidance precision is low; however, limited expansion guidance appears credible within typical permitting and construction variability.
+
+3. Key risks and uncertainties explicitly mentioned or directly implied  
+Explicitly from Safe-Harbor:  
+• Macroeconomic variables—exchange rates, inflation/deflation, consumer debt levels.  
+• Competition and regulation.  
+• Vendor actions and commodity/energy costs.  
+• Wage and health-care expense inflation.  
+• Real-estate acquisition and development risk.  
+• Cybersecurity and privacy breaches.  
+• Geopolitical conditions including tariffs.  
+• Public-health factors.  
+• Ability to maintain effective internal controls.  
+
+Directly implied by reported data:  
+• Gasoline price volatility—results are reported both including and excluding gas impacts, underscoring sensitivity.  
+• FX translation—multiple metrics are provided ex-FX, highlighting currency risk.  
+• General liability reserve increase (Other³ –6 bps to SG&A) suggests exposure to legal or accident-related claims.  
+• Dependence on membership renewal—high renewal rates underpin margins; any decline would pressure earnings.  
+• Digital scaling execution—rapid digital growth must be supported by fulfillment and cybersecurity, or gains could stall.  
+• Warehouse rollout—18 additional clubs assumed in FY’26; construction or permitting delays could defer revenue.
+
+4. Consistency between reported results and management’s narrative  
+The company’s narrative emphasizes four themes: sales growth, digital progress, margin stewardship and member value. Reported numbers line up with each theme:  
+• Sales growth: 9.1 % net sales growth and 7.4 % comp sales directly support the “Q2 Highlights – Sales” storyline.  
+• Digital progress: 22.6 % digitally-enabled comp sales growth and app visits +63 % substantiate the digital focus slide.  
+• Margin stewardship: The 17 bp gross-margin increase and SG&A leverage echo the “Financial Performance” slide’s emphasis on disciplined cost management.  
+• Member value: Membership income +13.6 % and renewal rates near 90 % back the “Membership” highlight.  
+No contradictory figures appear in the tables. Even adjustments (ex-gas, ex-FX) are transparently reconciled, and disclosed legal reserve charges are called out in SG&A.  
+Interpretation: The quantitative disclosures are internally consistent with the qualitative narrative; no material disconnects are evident.
+
+In sum, second-quarter FY’26 data point to sustained business momentum, limited but credible expansion guidance, well-defined risk factors and a narrative that matches the reported metrics.

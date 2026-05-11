@@ -1,0 +1,40 @@
+Structured, transcript-grounded summary of Meta Platforms, Inc. (“Meta”) April 30 2026 debt-offering call/filing (Exhibit 1.1).  
+Word count ≈ 430.
+
+1) Exact financial figures reported  
+• Total offering: $25.0 billion aggregate principal amount of senior unsecured notes.  
+• Tranches issued:  
+  – $3.000 billion 4.550 % Senior Notes due 2031.  
+  – $2.000 billion 4.875 % Senior Notes due 2033.  
+  – $6.000 billion 5.250 % Senior Notes due 2036.  
+  – $4.000 billion 6.200 % Senior Notes due 2046.  
+  – $6.000 billion 6.300 % Senior Notes due 2056.  
+  – $4.000 billion 6.450 % Senior Notes due 2066.  
+• Purchase prices to underwriters:  
+  – 2031: 99.865 % of principal, plus accrued interest from 4 May 2026.  
+  – 2033: 99.813 %.  
+  – 2036: 99.520 %.  
+  – 2046: 99.686 %.  
+  – 2056: 99.463 %.  
+  – 2066: 99.454 %.  
+• Interest accrues from 4 May 2026; coupons paid semi-annually on 15 May and 15 November, first payment 15 Nov 2026.  
+• Closing date/time: 4 May 2026, 10:00 a.m. (New York).  
+• Registration Statement No. 333-295425; Base Indenture dated 9 Aug 2022; Fifth Supplemental Indenture to be dated 4 May 2026.  
+• Lead underwriters (Representatives): Citigroup Global Markets Inc. and Morgan Stanley & Co. LLC. Principal allocations shown in Schedule II (e.g., each Representative purchasing $1.05 billion of 2031 Notes, etc.).
+
+2) Management’s stated drivers and commentary  
+All commentary appears within contractual representations rather than an earnings narrative. Explicit statements include:  
+• Meta “will apply the net proceeds from the sale of the Securities in the manner described under the caption ‘Use of Proceeds’ in the Time of Sale Prospectus and the Prospectus” (Section 6(l)).  
+• The company affirms no “material adverse change” in its financial condition since the information set forth in the Time of Sale Prospectus (Section 1(l)).  
+• Meta confirms compliance with Environmental Laws, anti-corruption statutes, sanctions regulations, Sarbanes-Oxley controls, internal accounting controls, and that it is not an “investment company.”  
+• The company states it “will not…use, directly or knowingly indirectly, the proceeds of the offering” to facilitate activities in violation of U.S. or other sanctions regimes (Section 1(t)(ii)).  
+No other qualitative business drivers, operating highlights, or strategic priorities are provided in the text.
+
+3) Forward guidance as stated  
+• Fixed maturities and coupon rates for each tranche (listed in section 1).  
+• Regular interest payment cadence (15 May & 15 Nov).  
+• Lock-up: Meta agrees “during the period beginning on the date hereof and continuing to and including the Closing Date, not to offer, sell, contract to sell or otherwise dispose of any debt securities…substantially similar to the Securities” without underwriter consent (Section 6(m)).  
+No earnings, revenue, spending, or broader operational guidance is offered.
+
+4) Key analyst Q&A themes  
+The transcript contains no analyst questions and therefore no Q&A themes.

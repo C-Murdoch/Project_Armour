@@ -1,0 +1,56 @@
+[
+  {
+    "ticker": "AAPL",
+    "date": "2026-04-30",
+    "file": "AAPL_2026-04-30_earnings_release.txt",
+    "size": 11393
+  },
+  {
+    "ticker": "MSFT",
+    "date": "2026-04-29",
+    "file": "MSFT_2026-04-29_earnings_release.txt",
+    "size": 24574
+  },
+  {
+    "ticker": "AMZN",
+    "date": "2026-04-29",
+    "file": "AMZN_2026-04-29_earnings_release.txt",
+    "size": 37236
+  },
+  {
+    "ticker": "TSLA",
+    "date": "2026-04-22",
+    "file": "TSLA_2026-04-22_earnings_release.txt",
+    "size": 40519
+  },
+  {
+    "ticker": "JPM",
+    "date": "2026-04-14",
+    "file": "JPM_2026-04-14_earnings_release.txt",
+    "size": 87398
+  },
+  {
+    "ticker": "GS",
+    "date": "2026-03-05",
+    "file": "GS_2026-03-05_earnings_release.txt",
+    "size": 62816
+  },
+  {
+    "ticker": "META",
+    "date": "2026-05-04",
+    "file": "META_2026-05-04_earnings_release.txt",
+    "size": 90159
+  },
+  {
+    "ticker": "GOOGL",
+    "date": "2026-04-29",
+    "file": "GOOGL_2026-04-29_earnings_release.txt",
+    "size": 23030
+  },
+  {
+    "ticker": "JNJ",
+    "date": "2026-04-14",
+    "file": "JNJ_2026-04-14_earnings_release.txt",
+    "size": 16281
+  }
+]

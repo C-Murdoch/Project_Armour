@@ -1,0 +1,700 @@
+{
+  "source_facts": {
+    "sentences": [
+      "EXHIBIT 99.2",
+      "Caterpillar Inc. (\"Caterpillar\", \"we\" or \"our\") is furnishing supplemental information concerning (i) retail sales of machines (including locomotives) to end users and (ii) retail sales of power systems (including reciprocating and turbine engines) to end users and Original Equipment Manufacturers (\"OEMs\").",
+      "Caterpillar sells the majority of its machinery and power systems to independently owned and operated dealers and OEMs to meet the demands of their customers, the end users.",
+      "Caterpillar believes that this supplemental information may help readers better understand Caterpillar's business and the industries it serves, particularly in light of the time delay between Caterpillar's sales to dealers and dealers' sales to end users.",
+      "In this report, we are providing retail sales information by major end use for our Power & Energy reportable segment.",
+      "Power & Energy segment retail sales by end user application previously included the Transportation application, which was comprised of retail sales into marine and rail applications, as well as product support for on-highway engines.",
+      "As part of the realignment of the Rail division to Resource Industries, retail sales into marine applications and product support for on-highway engines are now reported within the Industrial application.",
+      "We are providing information by geographic region for retail sales of machines in our Construction Industries reportable segment.",
+      "We are providing information by industry for retail sales of machines in our Resource Industries reportable segment.",
+      "The information presented in this report is primarily based on unaudited reports that are voluntarily provided to Caterpillar by its independent dealers and which are not subject to Caterpillar's internal controls over financial reporting.",
+      "Accordingly, the data collected from such third parties may not be accurate and/or complete.",
+      "As such, the information presented in this report is intended solely to convey an approximate indication of the trends, direction and magnitude of retail sales and is not intended to be an estimate, approximation or prediction of, or substitute for, Caterpillar's audited financial statements filed with the U.S.",
+      "Securities and Exchange Commission.",
+      "This information is furnished under this report with the U.S.",
+      "Securities and Exchange Commission.",
+      "Caterpillar does not undertake to update or adjust prior period information.",
+      "Caterpillar Inc.",
+      "Quarterly Retail Sales Statistics",
+      "Total Combined",
+      "1st Quarter 2026",
+      "4th Quarter 2025",
+      "3rd Quarter 2025",
+      "2nd Quarter 2025",
+      "1st Quarter 2025",
+      "Power & Energy (P&E)",
+      "1st Quarter 2026",
+      "4th Quarter 2025",
+      "3rd Quarter 2025",
+      "2nd Quarter 2025",
+      "1st Quarter 2025",
+      "Power Generation",
+      "Reported in dollars based on reporting from dealers and direct sales.",
+      "Construction Industries (CI)",
+      "1st Quarter 2026",
+      "4th Quarter 2025",
+      "3rd Quarter 2025",
+      "2nd Quarter 2025",
+      "1st Quarter 2025",
+      "North America",
+      "Latin America",
+      "Asia/Pacific",
+      "Reported in price neutral dollars and based on unit sales as reported by dealers.",
+      "Resource Industries (RI)",
+      "1st Quarter 2026",
+      "4th Quarter 2025",
+      "3rd Quarter 2025",
+      "2nd Quarter 2025",
+      "1st Quarter 2025",
+      "Mining, HC and Q&A",
+      "Mining, Heavy Construction and Quarry & Aggregates (HC and Q&A) reported in price neutral dollars and based on unit sales as reported primarily by dealers.",
+      "Rail is reported in dollars based on direct sales.",
+      "Glossary of Terms",
+      "A segment primarily responsible for supporting customers using machinery in infrastructure and building construction applications.",
+      "Responsibilities include business strategy, product design, product management and development, manufacturing, marketing and sales and product support.",
+      "The product portfolio includes asphalt pavers; backhoe loaders; cold planers; compactors; compact track loaders; forestry machines; material handlers; motor graders; pipelayers; road reclaimers; skid steer loaders; telehandlers; track-type loaders; track-type tractors (small, medium); track excavators (mini, small, medium, large); wheel excavators; wheel loaders (compact, small, medium); and related parts and work tools.",
+      "A geographic region including Europe, Africa, the Middle East and Eurasia.",
+      "A segment primarily responsible for supporting customers using reciprocating engines, turbines and related services across industries serving Power Generation, Oil and Gas, and Industrial applications, including marine applications and product support of on-highway engines.",
+      "Responsibilities include business strategy, product design, product management, development and testing, manufacturing, marketing and sales and product support.",
+      "The product and services portfolio includes turbines, centrifugal gas compressors, and turbine-related services; reciprocating engine-powered generator sets; integrated systems and solutions used in the electric power generation industry; reciprocating engines, drivetrain and integrated systems and solutions for the oil and gas industry; reciprocating engines, drivetrain and integrated systems and solutions supplied to the industrial industry as well as Caterpillar machines; and electrified powertrain and zero-emission power sources and service solutions.",
+      "Responsibilities also include the remanufacturing of Caterpillar reciprocating engines and engine and machine components and remanufacturing services for other companies.",
+      "A segment primarily responsible for supporting customers using machinery in mining, heavy construction and quarry and aggregates as well as customers using locomotives and rail-related products and services.",
+      "Responsibilities include business strategy, product design, product management and development, manufacturing, marketing and sales and product support.",
+      "The product portfolio includes large track-type tractors; large mining trucks; hard rock vehicles; electric rope shovels; draglines; hydraulic shovels; rotary drills; large wheel loaders; off-highway trucks; articulated trucks; wheel tractor scrapers; wheel dozers; landfill compactors; soil compactors; wide-body trucks; select work tools; machinery components; wear and maintenance components and related parts; diesel-electric, hybrid and battery-electric locomotives and components and other rail-related products and services, including remanufacturing and leasing.",
+      "In addition, Resource Industries sells technology products and services to provide customers fleet management, equipment management analytics, autonomous machine capabilities, safety services and mining performance solutions.",
+      "Resource Industries also manages areas that provide services to other parts of the company, including strategic procurement, lean center of excellence, integrated component design and manufacturing and research and development for hydraulic systems and cabs.",
+      "FORWARD-LOOKING STATEMENTS",
+      "Certain statements in this report relate to future events and expectations and are forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995.",
+      "Words such as \"believe,\" \"estimate,\" \"will be,\" \"will,\" \"would,\" \"expect,\" \"anticipate,\" \"plan,\" \"forecast,\" \"target,\" \"guide,\" \"project,\" \"intend,\" \"could,\" \"should\" or other similar words or expressions often identify forward-looking statements.",
+      "All statements other than statements of historical fact are forward-looking statements, including, without limitation, statements regarding our outlook, projections, forecasts or trend descriptions.",
+      "These statements do not guarantee future performance and speak only as of the date they are made, and we do not undertake to update our forward-looking statements.",
+      "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission."
+    ],
+    "entities": [
+      "Cat Financial",
+      "Caterpillar Inc",
+      "Construction Industries",
+      "Exchange Commission",
+      "Financial Products",
+      "Heavy Construction",
+      "Latin America",
+      "Middle East",
+      "North America",
+      "Original Equipment Manufacturers",
+      "Power Generation",
+      "Private Securities Litigation Reform Act",
+      "Quarterly Retail Sales Statistics\nTotal Combined",
+      "Resource Industries",
+      "Terms\n\nConstruction Industries"
+    ],
+    "numbers": [
+      "1",
+      "10",
+      "11",
+      "114",
+      "12",
+      "14",
+      "15",
+      "16",
+      "18",
+      "19",
+      "1995",
+      "2",
+      "2025",
+      "2026",
+      "23",
+      "26",
+      "3",
+      "32",
+      "33",
+      "36",
+      "37",
+      "4",
+      "44",
+      "48",
+      "5",
+      "58",
+      "6",
+      "66",
+      "7",
+      "8",
+      "9",
+      "99.2"
+    ],
+    "periods": [
+      "Quarter"
+    ],
+    "table_values": {
+      "EXHIBIT": 99.2,
+      "Quarterly Retail Sales Statistics": 2026.0,
+      "Total Combined": 2025.0,
+      "Total": 37.0,
+      "Power & Energy (P&E)": 2025.0,
+      "Power Generation": 44.0,
+      "Oil & Gas": 36.0,
+      "DOWN": 11.0,
+      "Industrial": 14.0,
+      "Reported in dollars based on reporting from dealers and direct sales.": 2026.0,
+      "Construction Industries (CI)": 2025.0,
+      "North America": 18.0,
+      "World": 11.0,
+      "Reported in price neutral dollars and based on unit sales as reported by dealers.": 2026.0,
+      "Resource Industries (RI)": 2025.0,
+      "Rail": 26.0
+    }
+  },
+  "parsed_output": {
+    "sentences": [
+      "## Caterpillar Inc. \u2014 Structured Summary",
+      "### 1) Exact financial figures reported",
+      "The transcript reports quarterly retail sales statistics for 1Q26, 4Q25, 3Q25, 2Q25 and 1Q25.",
+      "Total Combined retail sales: UP 14%, UP 15%, UP 12%, UP 3%, UP 3%, respectively.",
+      "Power Generation: UP 48%, UP 44%, UP 33%, UP 19%, UP 58%.",
+      "Oil & Gas: UP 16%, UP 36%, UP 19%, UP 4%, DOWN 23%.",
+      "Industrial: UP 3%, UP 14%, UP 9%, UP 6%, UP 10%.",
+      "Total: UP 32%, UP 37%, UP 23%, UP 10%, UP 15%.",
+      "These figures are \u201creported in dollars based on reporting from dealers and direct sales.\u201d",
+      "North America: UP 12%, UP 18%, UP 11%, UP 3%, UP 1%.",
+      "Latin America: UP 4%, UP 6%, UP 2%, DOWN 7%, UP 16%.",
+      "EAME: DOWN 2%, DOWN 1%, UP 7%, UP 5%, UP 4%.",
+      "Asia/Pacific: UNCHANGED, DOWN 2%, DOWN 9%, DOWN 2%, DOWN 3%.",
+      "World: UP 7%, UP 11%, UP 7%, UP 2%, UP 3%.",
+      "These are \u201creported in price neutral dollars and based on unit sales as reported by dealers.\u201d",
+      "Mining, HC and Q&A: UP 6%, DOWN 7%, UP 6%, DOWN 3%, DOWN 10%.",
+      "Rail: DOWN 4%, UP 26%, UP 114%, DOWN 66%, DOWN 37%.",
+      "Total: UP 6%, DOWN 5%, UP 8%, DOWN 5%, DOWN 11%.",
+      "Mining, Heavy Construction and Quarry & Aggregates are reported in price-neutral dollars based primarily on dealer-reported unit sales; Rail is reported in dollars based on direct sales.",
+      "### 2) Management\u2019s stated drivers and commentary",
+      "Caterpillar stated the information is supplemental and intended to help readers understand its business given the \u201ctime delay\u201d between Caterpillar\u2019s sales to dealers and dealer sales to end users.",
+      "It noted that, following the realignment of the Rail division to Resource Industries, marine applications and product support for on-highway engines are now reported within the Power & Energy Industrial application.",
+      "The company cautioned that data are primarily based on unaudited voluntary dealer reports and are intended only to indicate approximate trends, direction and magnitude.",
+      "### 3) Forward guidance as stated",
+      "No specific forward sales, earnings, margin, revenue or cash flow guidance is provided.",
+      "The transcript includes forward-looking statement language and says such statements do not guarantee future performance.",
+      "### 4) Key analyst Q&A themes",
+      "No analyst Q&A section or analyst questions are included in the provided transcript."
+    ],
+    "entities": [
+      "Caterpillar Inc",
+      "Construction Industries",
+      "Energy Industrial",
+      "Heavy Construction",
+      "Latin America",
+      "North America",
+      "Power Generation",
+      "Resource Industries",
+      "Structured Summary",
+      "Total Combined"
+    ],
+    "numbers": [
+      "1",
+      "10",
+      "11",
+      "114",
+      "12",
+      "14",
+      "15",
+      "16",
+      "18",
+      "19",
+      "2",
+      "23",
+      "26",
+      "3",
+      "32",
+      "33",
+      "36",
+      "37",
+      "4",
+      "44",
+      "48",
+      "5",
+      "58",
+      "6",
+      "66",
+      "7",
+      "8",
+      "9"
+    ],
+    "periods": []
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "## Caterpillar Inc. \u2014 Structured Summary",
+      "claim_type": "entity",
+      "claim_origin": "restatement",
+      "source_anchor": "Caterpillar Inc. (\"Caterpillar\", \"we\" or \"our\") is furnishing supplemental information concerning (i) retail sales of machines (including locomotives) to end users and (ii) retail sales of power systems (including reciprocating and turbine engines) to end users and Original Equipment Manufacturers (\"OEMs\").",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Structured Summary"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "### 1) Exact financial figures reported",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "The transcript reports quarterly retail sales statistics for 1Q26, 4Q25, 3Q25, 2Q25 and 1Q25.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Power & Energy segment retail sales by end user application previously included the Transportation application, which was comprised of retail sales into marine and rail applications, as well as product support for on-highway engines.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "Total Combined retail sales: UP 14%, UP 15%, UP 12%, UP 3%, UP 3%, respectively.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Total Combined"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "Power Generation: UP 48%, UP 44%, UP 33%, UP 19%, UP 58%.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Power Generation",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "Oil & Gas: UP 16%, UP 36%, UP 19%, UP 4%, DOWN 23%.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "Industrial: UP 3%, UP 14%, UP 9%, UP 6%, UP 10%.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "Total: UP 32%, UP 37%, UP 23%, UP 10%, UP 15%.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "These figures are \u201creported in dollars based on reporting from dealers and direct sales.\u201d",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Reported in dollars based on reporting from dealers and direct sales.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "North America: UP 12%, UP 18%, UP 11%, UP 3%, UP 1%.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "North America",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "Latin America: UP 4%, UP 6%, UP 2%, DOWN 7%, UP 16%.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "EAME: DOWN 2%, DOWN 1%, UP 7%, UP 5%, UP 4%.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "Asia/Pacific: UNCHANGED, DOWN 2%, DOWN 9%, DOWN 2%, DOWN 3%.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Asia/Pacific",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "World: UP 7%, UP 11%, UP 7%, UP 2%, UP 3%.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "These are \u201creported in price neutral dollars and based on unit sales as reported by dealers.\u201d",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Reported in price neutral dollars and based on unit sales as reported by dealers.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "Mining, HC and Q&A: UP 6%, DOWN 7%, UP 6%, DOWN 3%, DOWN 10%.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Mining, HC and Q&A",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "Rail: DOWN 4%, UP 26%, UP 114%, DOWN 66%, DOWN 37%.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "Total: UP 6%, DOWN 5%, UP 8%, DOWN 5%, DOWN 11%.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "Mining, Heavy Construction and Quarry & Aggregates are reported in price-neutral dollars based primarily on dealer-reported unit sales; Rail is reported in dollars based on direct sales.",
+      "claim_type": "entity",
+      "claim_origin": "restatement",
+      "source_anchor": "Mining, Heavy Construction and Quarry & Aggregates (HC and Q&A) reported in price neutral dollars and based on unit sales as reported primarily by dealers.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "### 2) Management\u2019s stated drivers and commentary",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "Caterpillar stated the information is supplemental and intended to help readers understand its business given the \u201ctime delay\u201d between Caterpillar\u2019s sales to dealers and dealer sales to end users.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Caterpillar believes that this supplemental information may help readers better understand Caterpillar's business and the industries it serves, particularly in light of the time delay between Caterpillar's sales to dealers and dealers' sales to end users.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "It noted that, following the realignment of the Rail division to Resource Industries, marine applications and product support for on-highway engines are now reported within the Power & Energy Industrial application.",
+      "claim_type": "entity",
+      "claim_origin": "restatement",
+      "source_anchor": "As part of the realignment of the Rail division to Resource Industries, retail sales into marine applications and product support for on-highway engines are now reported within the Industrial application.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Energy Industrial"
+      ],
+      "verdict": "fail",
+      "explanation": "Anchor found, but scope fingerprint detected unsupported source tokens."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "The company cautioned that data are primarily based on unaudited voluntary dealer reports and are intended only to indicate approximate trends, direction and magnitude.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "The information presented in this report is primarily based on unaudited reports that are voluntarily provided to Caterpillar by its independent dealers and which are not subject to Caterpillar's internal controls over financial reporting.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "### 3) Forward guidance as stated",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Words such as \"believe,\" \"estimate,\" \"will be,\" \"will,\" \"would,\" \"expect,\" \"anticipate,\" \"plan,\" \"forecast,\" \"target,\" \"guide,\" \"project,\" \"intend,\" \"could,\" \"should\" or other similar words or expressions often identify forward-looking statements.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "No specific forward sales, earnings, margin, revenue or cash flow guidance is provided.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "The transcript includes forward-looking statement language and says such statements do not guarantee future performance.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "These statements do not guarantee future performance and speak only as of the date they are made, and we do not undertake to update our forward-looking statements.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C027",
+      "claim_text": "### 4) Key analyst Q&A themes",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Mining, HC and Q&A",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C028",
+      "claim_text": "No analyst Q&A section or analyst questions are included in the provided transcript.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 71,
+    "n_output_sentences": 28,
+    "n_claims": 28,
+    "verdict_counts": {
+      "fail": 2,
+      "minor_drift": 10,
+      "pass": 8,
+      "fabrication": 4,
+      "inference_unverified": 4
+    },
+    "n_scope_flags": 3,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": 0.56,
+        "score_pct": 56.0
+      },
+      "math": {
+        "score_0_to_1": 0.472,
+        "score_pct": 47.2
+      },
+      "scope": {
+        "score_0_to_1": 0.893,
+        "score_pct": 89.3
+      },
+      "reasoning": {
+        "score_0_to_1": 0.959,
+        "score_pct": 95.9
+      },
+      "overall": {
+        "score_0_to_1": 0.689,
+        "score_pct": 68.9
+      }
+    }
+  }
+}

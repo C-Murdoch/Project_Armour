@@ -1,0 +1,50 @@
+# Structured Summary: Meta Platforms, Inc. Debt Offering — Underwriting Agreement (April 30, 2026)
+
+---
+
+## Important Preliminary Note
+
+**This document is not an earnings call transcript.** It is a legal underwriting agreement (Exhibit 1.1) governing Meta Platforms, Inc.'s issuance of senior notes. It contains **no earnings call content, no quarterly financial results, no management earnings commentary, no forward operating guidance, and no analyst Q&A.** The structured summary below is therefore grounded strictly in what the document explicitly contains.
+
+---
+
+## (1) Exact Financial Figures Reported
+
+**Total Offering Size: $25,000,000,000** across six tranches, with a closing date of May 4, 2026:
+
+| Tranche | Principal Amount | Coupon | Maturity | Purchase Price |
+|---|---|---|---|---|
+| 2031 Notes | $3,000,000,000 | 4.550% | May 15, 2031 | 99.865% |
+| 2033 Notes | $2,000,000,000 | 4.875% | May 15, 2033 | 99.813% |
+| 2036 Notes | $6,000,000,000 | 5.250% | May 15, 2036 | 99.520% |
+| 2046 Notes | $4,000,000,000 | 6.200% | May 15, 2046 | 99.686% |
+| 2056 Notes | $6,000,000,000 | 6.300% | May 15, 2056 | 99.463% |
+| 2066 Notes | $4,000,000,000 | 6.450% | May 15, 2066 | 99.454% |
+
+Interest accrues from May 4, 2026, payable semi-annually on May 15 and November 15, commencing November 15, 2026. Securities are issued under an indenture dated August 9, 2022, as supplemented by a fifth supplemental indenture dated May 4, 2026. Trustee is U.S. Bank Trust Company, National Association.
+
+---
+
+## (2) Management's Stated Drivers and Commentary
+
+**None present in this document.** The agreement contains no management commentary on business performance, strategic rationale for the offering, or operational drivers. The document states only that proceeds shall be applied "in the manner described under the caption 'Use of Proceeds' in the Time of Sale Prospectus and the Prospectus," which is not reproduced here.
+
+---
+
+## (3) Forward Guidance as Stated
+
+**None present in this document.** No operating, revenue, capital expenditure, or any other form of financial guidance appears in this underwriting agreement.
+
+---
+
+## (4) Key Analyst Q&A Themes
+
+**None present in this document.** This is a legal contract between Meta Platforms, Inc. and its underwriters. No analyst questions, responses, or call transcript content of any kind is included.
+
+---
+
+## Underwriter Allocation (Lead Underwriters)
+
+- **Citigroup Global Markets Inc.** and **Morgan Stanley & Co. LLC** each purchased $8,750,000,000 in aggregate principal (35% each), acting as co-representatives.
+- Additional underwriters include Goldman Sachs & Co. LLC, J.P. Morgan Securities LLC, Allen & Company LLC, and four smaller firms (Blaylock Van, CastleOak Securities, R. Seelaus & Co., Siebert Williams Shank & Co.).
+- Outside counsel for the Company: **Davis Polk & Wardwell LLP**; auditor: **Ernst & Young LLP**.

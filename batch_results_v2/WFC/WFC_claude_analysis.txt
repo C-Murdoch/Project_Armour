@@ -1,0 +1,41 @@
+# Wells Fargo 1Q26 Financial Analysis
+
+## 1. Financial Trajectory and Business Momentum
+
+The data reveals a **mixed but broadly constructive picture**, with meaningful divergence across business lines.
+
+**Positive signals:** Total revenue grew 6% year-over-year to $21.4 billion, driven by strong loan growth—period-end loans reached $1.017 trillion, up $103 billion (11%) from 1Q25, with commercial and industrial loans surging $91 billion (23%) year-over-year. Corporate and Investment Banking revenue rose 4% YoY to $5.3 billion, with CIB Markets up materially (FICC: $1.58B vs. $1.38B in 1Q25). WIM revenue grew 14% YoY to $3.875 billion, supported by advisory fee growth. Digital active customers reached 38.1 million, up from 36.7 million YoY, suggesting deepening consumer engagement.
+
+**Negative signals:** Net income declined 2% sequentially and PTPP fell 6% quarter-over-quarter to $7.1 billion, its lowest in four quarters. Net interest income dropped 2% sequentially to $12.1 billion, and NIM compressed sharply to 2.47% from 2.60% in 4Q25 and 2.67% in 1Q25—a 20 basis point YoY deterioration. Consumer Banking revenue declined 1% sequentially and 1% YoY. Noninterest expense surged 4% sequentially to $14.3 billion, driven by personnel costs jumping $516 million quarter-over-quarter. The efficiency ratio is deteriorating. Headcount fell 7% YoY to ~201,000, yet personnel costs rose—*[interpretation: this likely reflects compensation mix shifts, incentive accruals, or merit increases rather than headcount-driven cost control]*.
+
+**Overall momentum:** Revenue growth is real but increasingly dependent on balance sheet expansion and capital markets activity rather than margin improvement. The NIM compression trend is a structural concern.
+
+---
+
+## 2. Precision and Credibility of Guidance
+
+This is a **data supplement, not an earnings call transcript**—no explicit forward guidance is provided. The document itself cautions that "financial results reported in this document are preliminary" and that "final financial results...may differ materially." Capital ratios are explicitly labeled "preliminary estimates."
+
+*[Interpretation: The absence of guidance language limits this assessment. However, the capital methodology change—allocated capital for Consumer Banking dropped from $45.5B to $33.0B in 1Q26 due to "updated assumptions and methodologies"—is a significant disclosure that warrants scrutiny. This 27% reduction in allocated capital mechanically boosted Consumer Banking's return on allocated capital to 23.1% from 18.8%, making segment performance appear substantially improved. Without further explanation, this reduces the credibility of period-over-period ROAC comparisons.]*
+
+---
+
+## 3. Key Risks and Uncertainties
+
+**Credit quality deterioration:** Total nonperforming assets rose to $8.77 billion (0.86% of loans) from $8.23 billion (0.90%) in 1Q25. Commercial and industrial nonaccrual loans increased to $1.65 billion from $0.97 billion in 1Q25—a 70% increase. Net charge-offs rose to $1.10 billion (0.45% annualized) from $1.01 billion in 1Q25, with commercial charge-offs up 71% YoY. The ACL-to-loans ratio declined to 1.41% from 1.59% in 1Q25, while charge-offs are rising—*[interpretation: this compression in coverage warrants monitoring if credit conditions deteriorate further]*.
+
+**NIM and interest rate risk:** The loan yield fell to 5.62% from 5.96% in 1Q25, and NIM excluding Markets declined to 2.47% from 2.67%. Rising interest-bearing liability costs (though moderating) and falling asset yields are compressing the spread.
+
+**Capital adequacy pressure:** Standardized CET1 declined to 10.3% from 11.1% in 1Q25, driven by RWA growth of $93.6 billion YoY. The Tier 1 leverage ratio fell to 7.0% from 8.1%. Short-term borrowings surged to $32.3 billion from $2.3 billion in 1Q25.
+
+**Expense trajectory:** Noninterest expense of $14.33 billion is the highest in five quarters, with personnel costs at $9.59 billion versus $9.47 billion in 1Q25 despite a 7% headcount reduction.
+
+---
+
+## 4. Consistency Between Results and Management Narrative
+
+Without a management commentary section, direct comparison is limited. However, the **data itself contains internal tensions**:
+
+The capital reallocation methodology change in 1Q26 (Consumer Banking allocated capital cut 27%) inflates segment ROAC metrics, making Consumer Banking appear to have dramatically improved profitability (23.1% vs. 14.9% in 1Q25) when net income actually declined 13% sequentially. Similarly, the reclassification of wealth management clients from WIM to Consumer Banking in 1Q26 complicates YoY segment comparisons.
+
+Loan growth is robust and genuine, but it is consuming capital (CET1 down 80bps YoY) while NIM compresses—*[interpretation: this suggests balance sheet expansion is partially offsetting pricing headwinds rather than reflecting organic demand strength alone]*. The provision increase to $1.135 billion from $1.005 billion in 1Q25, alongside rising commercial nonaccruals, is consistent with a more cautious credit environment, though the ACL coverage ratio decline creates a potential inconsistency if management simultaneously signals credit vigilance.

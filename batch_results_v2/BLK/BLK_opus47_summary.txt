@@ -1,0 +1,56 @@
+# BlackRock Q1 2026 Earnings Summary
+
+**Note:** The provided document is an Earnings Release Supplement (slide deck), not an earnings call transcript. Management commentary, forward guidance, and analyst Q&A are not included in the source material. The summary below reflects only what is explicitly disclosed in the supplement.
+
+## (1) Reported Financial Figures
+
+**Assets and Fees (as of/for Q1 2026):**
+- Assets Under Management: $13.9 trillion (at March 31, 2026)
+- Q1 2026 Base Fees and Securities Lending Revenue: $5.4 billion
+
+**Quarterly Revenue – Year-over-Year Change (Q1 2026 vs. Q1 2025):**
+- Total revenue: +27% (increase of $1,422 million)
+- Base fees: +24%
+- Securities lending revenue: +14%
+- Performance fees: +353%
+- Technology services & subscription revenue: +22%
+- Distribution fees: +21%
+- Advisory & other revenue: +19%
+
+**Quarterly Revenue – Sequential Change (Q1 2026 vs. Q4 2025):**
+- Total revenue: -4% (decrease of $310 million)
+- Base fees: +3%; Securities lending: +3%; Performance fees: -64%; Tech services: flat; Distribution fees: +8%; Advisory & other: -20%
+
+**Investment Advisory, Administration Fees & Securities Lending Revenue:**
+- YoY: +$1,037 million
+- Sequential: +$160 million
+
+**Quarterly Expense, as adjusted:**
+- YoY change: +$785 million (+24%)
+- Sequential change: -$131 million (-3%)
+- Employee comp & benefits: +27% YoY / -6% sequential
+- Sales, asset & account: +25% YoY / +3% sequential
+- General & administration: +14% YoY / -3% sequential
+
+**LTM Organic Growth Rates (selected disclosures):**
+- Total BlackRock organic asset growth: figures shown including 3%, 5%, 6%, 8% across categories
+- ETFs LTM organic asset growth: 12%
+- Cash LTM organic asset growth: 13%
+
+## (2) Management's Stated Drivers and Commentary
+
+The supplement does not contain narrative management commentary. It references prior acquisitions affecting share counts:
+- **GIP Transaction** (October 2024): 6.9 million shares issued, impacting Q4 2024 weighted-average diluted shares
+- **HPS Transaction** (July 2025): ~8.5 million Class B-2 Subco Units issued, impacting Q3 2025 weighted-average diluted shares
+- Preqin Holding Limited is also referenced among "the Transactions"
+
+## (3) Forward Guidance
+
+No forward guidance is provided in the supplement. The document contains only standard forward-looking statement disclaimers and enumerated risk factors (28 items), with no specific projections, targets, or outlook figures.
+
+## (4) Analyst Q&A Themes
+
+Not applicable. The supplement does not include any analyst Q&A content, as it is a supporting exhibit (Exhibit 99.2) rather than a call transcript.
+
+---
+*To complete a full earnings call analysis, the actual Q1 2026 earnings call transcript would be required.*

@@ -1,0 +1,39 @@
+Microsoft – FY26 Q3 Earnings Call Transcript Review  
+(quarter ended 31 March 2026)  
+Approx. 440 words  
+
+1. Reported Financial Figures (exact numbers as stated)  
+• Total revenue: $82.9 billion, +18 % year-over-year (+15 % in constant currency).  
+• Operating income: $38.4 billion, +20 % (+16 % constant currency).  
+• Net income (GAAP): $31.8 billion, +23 %; Non-GAAP net income: $31.8 billion, +20 % (+18 % constant currency).  
+• Diluted EPS (GAAP): $4.27, +23 %; Non-GAAP diluted EPS: $4.27, +21 % (+18 % constant currency).  
+• Non-GAAP adjustments: $14 million reduction to net income and $0.00 impact to diluted EPS from investments in OpenAI.  
+• Microsoft Cloud revenue: $54.5 billion, +29 % (+25 % constant currency).  
+• Commercial remaining performance obligation (RPO): $627 billion, +99 %.  
+• Segment revenue:  
+   – Productivity & Business Processes: $35.0 billion, +17 % (+13 % constant currency).  
+   – Intelligent Cloud: $34.7 billion, +30 % (+28 % constant currency).  
+   – More Personal Computing: $13.2 billion, ‑1 % (-3 % constant currency).  
+• Selected workload growth:  
+   – Azure & other cloud services revenue +40 % (+39 % constant currency).  
+   – Microsoft 365 Commercial cloud revenue +19 % (+15 % constant currency).  
+   – Microsoft 365 Consumer cloud revenue +33 % (+29 % constant currency).  
+   – LinkedIn revenue +12 % (+9 % constant currency).  
+   – Dynamics 365 revenue +22 % (+17 % constant currency).  
+   – Windows OEM & Devices revenue ‑2 % (-3 % constant currency).  
+   – Xbox content & services revenue ‑5 % (-7 % constant currency).  
+   – Search advertising revenue ex-TAC +12 % (+9 % constant currency).  
+• Cash returned to shareholders: $10.2 billion (dividends + share repurchases) during the quarter.  
+• AI business annualized revenue run-rate: $37 billion, +123 % year-over-year.  
+
+2. Management’s Stated Drivers and Commentary  
+• Satya Nadella (CEO): Focused on “delivering cloud and AI infrastructure and solutions that empower every business to eval-max their outcomes in the agentic computing era.” Highlighted that AI revenue run-rate exceeded $37 billion, up 123 % YoY.  
+• Amy Hood (CFO): Results “exceeded expectations across revenue, operating income, and earnings per share,” attributing outperformance to “strong execution and growing demand for the Microsoft Cloud.”  
+• Release cites “hundreds of products, services, and enhancements” shipped each quarter, reflecting sustained R&D investment intended to boost customer productivity, security, and value.  
+
+3. Forward Guidance as Stated  
+• The transcript states: “Microsoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.”  
+• No quantitative or qualitative outlook figures for future periods are included in the document.  
+
+4. Analyst Q&A Themes  
+• The supplied transcript contains only prepared remarks and financial schedules; no analyst questions or management answers are included. Consequently, no Q&A themes are available for summary.

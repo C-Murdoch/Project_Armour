@@ -1,0 +1,44 @@
+I cannot produce the requested earnings call summary because the document provided is not an earnings call transcript. It is an **Underwriting Agreement (Exhibit 1.1)** filed by Meta Platforms, Inc. in connection with a debt securities offering. There is no management commentary, forward guidance, or analyst Q&A in this document.
+
+To remain faithful to your instruction not to infer or add outside context, here is a structured summary of what the document **actually contains**:
+
+## Document Type
+Underwriting Agreement dated April 30, 2026, between Meta Platforms, Inc. and the Underwriters (represented by Citigroup Global Markets Inc. and Morgan Stanley & Co. LLC).
+
+## Securities Issued (Exact Figures)
+Six tranches of senior notes totaling **$25,000,000,000**:
+- **$3,000,000,000** — 4.550% Senior Notes due May 15, 2031 (priced at 99.865%)
+- **$2,000,000,000** — 4.875% Senior Notes due May 15, 2033 (priced at 99.813%)
+- **$6,000,000,000** — 5.250% Senior Notes due May 15, 2036 (priced at 99.520%)
+- **$4,000,000,000** — 6.200% Senior Notes due May 15, 2046 (priced at 99.686%)
+- **$6,000,000,000** — 6.300% Senior Notes due May 15, 2056 (priced at 99.463%)
+- **$4,000,000,000** — 6.450% Senior Notes due May 15, 2066 (priced at 99.454%)
+
+Interest accrues from May 4, 2026; semiannual payments on May 15 and November 15, commencing November 15, 2026.
+
+## Key Transaction Parties
+- **Issuer:** Meta Platforms, Inc. (signed by Todd Heysse, VP, Treasury and Corporate Finance)
+- **Representatives:** Citigroup Global Markets Inc.; Morgan Stanley & Co. LLC
+- **Trustee:** U.S. Bank Trust Company, National Association
+- **Indenture:** Base Indenture dated August 9, 2022, supplemented by Fifth Supplemental Indenture dated May 4, 2026
+- **Issuer Counsel:** Davis Polk & Wardwell LLP
+- **Underwriters' Counsel:** Skadden, Arps, Slate, Meagher & Flom LLP
+- **Auditor referenced:** Ernst & Young LLP
+- **Registration Statement File No.:** 333-295425
+- **Closing Date/Time:** May 4, 2026, 10:00 a.m.
+
+## Underwriter Allocations (Schedule II Highlights)
+- Citigroup and Morgan Stanley each took the largest allocations (e.g., $1.05B each of the 2031 Notes; $2.1B each of the 2036 and 2056 Notes)
+- Goldman Sachs and J.P. Morgan as co-managers
+- Additional underwriters: Allen & Company, Blaylock Van, CastleOak Securities, R. Seelaus & Co., Siebert Williams Shank & Co.
+
+## Use of Proceeds
+The Agreement states proceeds will be applied as described under "Use of Proceeds" in the Time of Sale Prospectus and Prospectus — **the specific use is not disclosed within this document**.
+
+## Items Not Present in This Document
+- Earnings figures (revenue, EPS, operating income, etc.)
+- Management commentary on business drivers
+- Forward guidance
+- Analyst Q&A
+
+If you have the actual earnings call transcript, please share it and I will produce the requested 400–500 word structured summary.

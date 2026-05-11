@@ -1,0 +1,55 @@
+# Pfizer Q1 2026 Earnings Summary
+
+## 1. Financial Figures Reported
+
+**Q1 2026 Results (vs. Q1 2025):**
+- Total Revenues: $14,451M vs. $13,715M (+5% total, +2% operational)
+- Reported Net Income: $2,687M vs. $2,967M (-9%)
+- Reported Diluted EPS: $0.47 vs. $0.52 (-10%)
+- Adjusted Income: $4,290M vs. $5,237M (-18%)
+- Adjusted Diluted EPS: $0.75 vs. $0.92 (-18%)
+- Revenues ex-Comirnaty/Paxlovid: +7% operationally
+- Launched and Acquired Products revenue: +22% operationally
+
+**Segment/Product (operational growth):**
+- Biopharma: $14,161M (+2% op); Pfizer CentreOne: +1% op
+- Padcev +39%; Eliquis +8%; Oncology biosimilars +52%; Nurtec ODT/Vydura +41%; Lorbrena +32%; Vyndaqel family +4%; Xeljanz +34%; Abrysvo +31%
+- Comirnaty -59%; Paxlovid -63%
+
+**Costs/Margins:**
+- Reported Cost of Sales: $3,548M (24.6% of revenues, +3.8 pts)
+- Adjusted Cost of Sales: 23.6% of revenues (vs. 18.9%)
+- Reported R&D: $2,490M (+12% op); Adjusted R&D: $2,434M (+11% op)
+- Reported SI&A: $2,961M (-4% op)
+- Effective tax rate (Reported): 14.6% vs. (6.8)%; Adjusted: 16.9% vs. 7.8%
+
+**Capital Allocation:**
+- $2.5B internal R&D; ~$110M business development
+- $2.4B dividends ($0.43/share)
+- No share repurchases; $3.3B authorization remaining
+- $1.875B proceeds from ViiV exit (~$1.65B net cash)
+
+## 2. Management Drivers/Commentary
+
+- **Bourla:** "Strong start to 2026"; pipeline advancing with positive Phase 3 and mid-stage readouts; oncology and obesity highlighted as leadership areas.
+- **Denton:** Cited solid global commercial performance and operational efficiency; emphasized 22% growth in Launched and Acquired Products.
+- Cost of sales increase driven by non-recurrence of favorable royalty estimate revision in Q1 2025 and unfavorable FX.
+- SI&A decline driven by targeted marketing investments and productivity improvements.
+- R&D increase driven by oncology and obesity product candidates.
+- Padcev growth from market share gains in la/mUC and MIBC launch momentum.
+- Comirnaty/Paxlovid declines from lower COVID-19 utilization, narrower vaccination recommendation, and lower government purchases.
+
+## 3. Forward Guidance (Reaffirmed FY2026)
+
+- Revenues: $59.5–$62.5B
+- Adjusted SI&A: $12.5–$13.5B
+- Adjusted R&D: $10.5–$11.5B
+- Effective Tax Rate (Adjusted): ~15.0%
+- Adjusted Diluted EPS: $2.80–$3.00
+- ~$1.5B unfavorable revenue impact from generic/biosimilar competition assumed
+- Diluted weighted-avg shares ~5.74B; no share repurchases assumed
+- ~20 key pivotal studies on track to start in 2026
+
+## 4. Key Analyst Q&A Themes
+
+Not applicable — the provided document is the earnings press release. No analyst Q&A transcript was included.

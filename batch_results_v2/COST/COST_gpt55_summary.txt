@@ -1,0 +1,21 @@
+**Source note:** The provided transcript is a supplemental-information exhibit, not a spoken earnings-call transcript; it contains no analyst Q&A. Summary is limited to what is explicitly stated.
+
+### 1) Exact reported financial figures
+**Q2 FY 2026:** Net sales were **$68.2B**, up **+9.1%**. Total company comparable sales were **+7.4%**; adjusted comparable sales were **+6.7%** excluding impacts from gasoline prices and foreign exchange. Comparable traffic was **+3.1%**; comparable ticket was **+4.2%**, or **+3.5%** adjusted. Digitally-enabled comparable sales were **+22.6%**, or **+21.7%** adjusted for FX.
+
+By segment, comparable sales/ticket/traffic were: **U.S. +5.9%/+3.4%/+2.4%**; **Canada +10.1%/+5.5%/+4.3%**; **Other International +13.0%/+8.0%/+4.6%**; **Total Company +7.4%/+4.2%/+3.1%**. Adjusted comparable sales were **U.S. +6.4%**, **Canada +7.6%**, **Other International +7.1%**, **Total Company +6.7%**.
+
+Gross margin was **11.02%**, up **+17 bps vs. Q2 FY’25**, or **+11 bps ex-gas**. SG&A was **9.19%**, **-13 bps vs. Q2 FY’25**, or **-8 bps ex-gas**. Diluted EPS was **$4.58**, up **+13.9%**; net income was **$2.04B**, up **+13.8%**.
+
+Membership income grew **+13.6%**, or **+12.2% ex-FX**. Worldwide membership renewal rate was **89.7%**; **US/CN renewal rate** was **92.1%**. Paid memberships were **82.1MM**, up **+4.8%**; total cardholders were **147.2MM**, up **+4.7%**; executive memberships were **40.4MM**; executive-member sales penetration was **75.8%**.
+
+### 2) Stated drivers/commentary
+The financial-performance bridge listed gross margin items including **Core -3 bps reported/-7 bps ex-gas**, **Other Bus +19/+17**, **LIFO -4/-4**, **Other +5/+5**, and total **+17/+11**; it also stated **“Core on Core Sales: +22 bps.”** SG&A items shown included **Ops -2/+2**, **Central -4/-3**, **Equity Comp 0/0**, **Preopening -1/-1**, **Other -6/-6**, and total **-13/-8**. Footnotes referenced a **non-recurring legal settlement received in Q2** and an **increase in general liability reserve** for prior-year claims not yet settled.
+
+Digital top categories were **Gold/Jewelry, Toys, Small Electrics, Housewares, Pharmacy**. Digital metrics: app visits **+63%**, ecommerce site traffic **+32%**, ecommerce average order value **+15%**.
+
+### 3) Forward guidance as stated
+Warehouse expansion estimates for the **rest of FY’26**: **U.S. 15**, **Canada 1**, **Other International 2**, **Total 18**. Estimated **FY’26 ending warehouses**: **U.S. 649**, **Canada 115**, **Other International 178**, **Total 942**. No sales, EPS, margin, or membership guidance was stated.
+
+### 4) Key analyst Q&A themes
+None provided; the transcript contains no analyst questions or answers.

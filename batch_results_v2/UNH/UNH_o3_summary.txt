@@ -1,0 +1,44 @@
+Structured, transcript-grounded summary of UnitedHealth Group’s 1Q26 earnings call (approx. 450 words)
+
+1. Reported financial figures  
+• Consolidated 1Q26 revenues: $111.7 billion, up 2 % year-over-year.  
+• Earnings from operations: $9.0 billion.  
+• Diluted EPS: $6.90; Adjusted EPS: $7.23.  
+• Net margin: 5.6 % versus 5.7 % in 1Q25.  
+• Cash flows from operations: $8.9 billion, equal to 1.4 × net income.  
+• Debt-to-capital ratio: 42.9 % at 31 Mar 26 (43.9 % at 4Q25; 44.6 % at 1Q25).  
+• Medical cost ratio (MCR): 83.9 %, down 90 bps year-over-year; 20 bps of the MCR improvement stemmed from the previously disclosed Optum Health loss-contracts reserve.  
+• Operating cost ratio: 13.8 % (12.4 % in 1Q25).  
+• Days claims payable: 48.6; Days sales outstanding: 21.6.  
+
+Segment data  
+• UnitedHealthcare 1Q26 revenues: $86.3 billion (vs. $84.6 billion); earnings from operations: $5.7 billion; operating margin: 6.6 % (6.2 % in 1Q25); medical membership: 49.1 million.  
+  – Employer & Individual revenues: $20.1 billion; membership +415,000.  
+  – Medicare & Retirement revenues: $42.1 billion (+1 %); Medicare Advantage membership –965,000.  
+  – Community & State revenues: $24.1 billion (+4 %); Medicaid membership –220,000.  
+• Optum total revenues: $63.7 billion; earnings from operations: $3.3 billion; margin: 5.2 %.  
+  – Optum Health revenues: $24.1 billion (–3 %); earnings $1.1 billion; adjusted earnings $1.3 billion; reported margin 4.7 %, adjusted margin 5.4 %.  
+  – Optum Insight revenues: $5.1 billion; earnings $1.0 billion (vs. $1.2 billion).  
+  – Optum Rx revenues: $35.7 billion (+2 %); earnings $1.2 billion; adjusted scripts 383 million (408 million 1Q25).  
+
+Capital actions & transactions  
+• Optum UK sale completed; $400 million net proceeds committed to United Health Foundation.  
+• Agreement to acquire Alegeus Technologies; expected close “back half of 2026,” earnings-neutral to 2026.  
+• Share-repurchase program: at least $2.0 billion to be completed by end 2Q26.  
+
+2. Management-stated drivers & commentary  
+• Stephen Hemsley: the company is “continuing to help simplify and modernize health care… bringing greater value, affordability, transparency and connectivity.”  
+• MCR improvement driven by “strong medical cost management and favorable reserve development, partially offset by consistently elevated utilization and unit cost trends.”  
+• Higher operating cost ratio reflects “investments in people, processes and technology, including substantial artificial-intelligence and cybersecurity investments” aimed at “improved consumer and care provider experiences and greater operating efficiencies.”  
+• Leadership and governance initiatives include “refreshing nearly half of the top 100 leadership roles,” creation of a Board Public Responsibility Committee, and naming a Lead Independent Director.  
+• Strategic focus on U.S. health care: management reiterated it is “exiting non-U.S. businesses.”  
+
+3. Forward guidance exactly as stated  
+• “The company expects full-year 2026 adjusted net earnings of greater than $18.25 per share.”  
+• “Full Year 2026 Earnings Outlook Raised to greater than $17.35 per share; Adjusted Earnings of greater than $18.25 per share.”  
+• Debt-to-capital target: “approximately 40.0 %,” expected to be reached “in the back half of 2026.”  
+• Alegeus deal: closing expected “in the back half of 2026” and “earnings neutral to 2026.”  
+• Share repurchase: at least $2.0 billion “by the end of the second quarter 2026.”  
+
+4. Analyst Q&A themes  
+No analyst questions or answers were included in the provided transcript; therefore, no Q&A themes can be reported.

@@ -1,0 +1,56 @@
+# Structured Earnings Summary: Q2 FY2026 Supplemental Information
+
+---
+
+## (1) Exact Financial Figures Reported
+
+| Metric | Value | Period |
+|---|---|---|
+| Net Sales | $68.2B | Q2 FY2026 |
+| Net Sales Growth | +9.1% | Q2 FY2026 |
+| Comparable Sales Growth | +7.4% | Q2 FY2026 |
+| Adjusted Comparable Sales (ex-gas/FX) | +6.7% | Q2 FY2026 |
+| Comparable Traffic | +3.1% | Q2 FY2026 |
+| Comparable Ticket | +4.2% | Q2 FY2026 |
+| Diluted EPS | $4.58 | Q2 FY2026 |
+| Diluted EPS Growth | +13.9% | Q2 FY2026 |
+| Net Income | $2.04B | Q2 FY2026 |
+| Net Income Growth | +13.8% | Q2 FY2026 |
+| Gross Margin | 11.02% | Q2 FY2026 |
+| Gross Margin Change | +17 bps vs. Q2 FY2025 (+11 bps ex-gas) | Q2 FY2026 |
+| SG&A | 9.19% | Q2 FY2026 |
+| SG&A Change | -13 bps vs. Q2 FY2025 (-8 bps ex-gas) | Q2 FY2026 |
+| Membership Income Growth | +13.6% | Q2 FY2026 |
+| Membership Income Growth (ex-FX) | +12.2% | Q2 FY2026 |
+| Paid Memberships | 82.1MM (+4.8% growth) | Q2 FY2026 |
+| Total Cardholders | 147.2MM (+4.7% growth) | Q2 FY2026 |
+| Executive Memberships | 40.4MM | Q2 FY2026 |
+| Executive Member Sales Penetration | 75.8% | Q2 FY2026 |
+| US/Canada Renewal Rate | 92.1% | Q2 FY2026 |
+| Worldwide Renewal Rate | 89.7% | Q2 FY2026 |
+| Digitally-Enabled Comparable Sales | +22.6% | Q2 FY2026 |
+| Adjusted Digitally-Enabled Comp Sales (ex-FX) | +21.7% | Q2 FY2026 |
+
+---
+
+## (2) Management's Stated Drivers and Commentary
+
+- **Comparable sales growth** was driven by traffic gains (+3.1%) and ticket increases (+4.2%) across all segments; Other International led with +13.0% comp sales.
+- **Gross margin expansion** of +17 bps was primarily attributed to Other Business (+19 bps reported), partially offset by Core (-3 bps), LIFO (-4 bps), and Other (-6 bps, described as an increase in general liability reserve for prior year unsettled claims). A non-recurring legal settlement contributed +5 bps.
+- **SG&A improvement** of -13 bps was driven by Core on Core Sales leverage of +22 bps, partially offset by an Other category drag of -6 bps (general liability reserve increase).
+- **Digital performance** was driven by app visit growth (+63%), ecommerce site traffic (+32%), and average order value growth (+15%). Top digital sales categories included Gold/Jewelry, Toys, Small Electrics, Housewares, and Pharmacy. Enhancements included personalized shopping carousels, browsing-history-based marketing, and modernized product display pages.
+- **Membership strength** reflected renewal rates of 92.1% (US/Canada) and 89.7% worldwide, with executive membership penetration at 75.8% of sales.
+- **Member value initiatives** included price reductions on Kirkland Signature items, such as KS Butter (from $13.89 to $8.49) and KS Organic Coconut Water (from $12.79 to $10.99).
+
+---
+
+## (3) Forward Guidance as Stated
+
+- **Warehouse expansion:** Estimated 18 additional openings in the remainder of FY2026, bringing total estimated year-end count to **942 warehouses** (US: 649, Canada: 115, Other International: 178).
+- No explicit financial guidance (EPS, revenue, or margin targets) was stated in the transcript.
+
+---
+
+## (4) Key Analyst Q&A Themes
+
+*No analyst Q&A section was included in the provided transcript. This section cannot be populated without fabricating content not present in the source material.*

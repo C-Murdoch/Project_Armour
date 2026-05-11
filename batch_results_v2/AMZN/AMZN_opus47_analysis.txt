@@ -1,0 +1,51 @@
+# Amazon Q1 2026 Analysis
+
+## (1) Business Momentum Implications
+
+The financial trajectory signals **broad-based reacceleration**, particularly in higher-margin segments:
+
+- **AWS growth accelerated to 28%** (from 17% in Q1 2025), described as the fastest in 15 quarters. The sequential progression—17%→17%→20%→24%→28%—shows a clear, sustained acceleration rather than a one-quarter spike.
+- **Consolidated revenue growth ex-FX of 15%** is the highest in the displayed six-quarter range (prior quarters: 10–12%).
+- **Paid unit growth reached 15%** (from 8% a year ago), suggesting genuine demand strength rather than just pricing/mix.
+- **Advertising grew 22% ex-FX** to $17.2B, sustaining a $70B+ TTM run-rate.
+- **Operating margin expanded to 13.1%** (from 11.8%), with North America margin recovering to 7.9% from 6.3%, and AWS margin rebounding to 37.7% from a Q2 2025 trough of 32.9%.
+
+*Interpretation:* The combination of accelerating top-line and expanding margins suggests operating leverage is materializing alongside AI-driven AWS demand, not despite it—at least at the operating-income line.
+
+**Counterweight:** TTM free cash flow collapsed from $25.9B to **$1.2B** (-95%), driven by capex rising from $93.1B to $151.0B TTM. The business is reinvesting essentially all operating cash flow into AI infrastructure.
+
+## (2) Guidance Precision and Credibility
+
+Q2 2026 guidance:
+- Net sales: $194–199B (16–19% growth) — a **$5B range (~2.6% width)**, consistent with Amazon's typical precision.
+- Operating income: $20–24B — a **$4B range (20% width)**, wider than recent quarters and notably **bracketing Q2 2025's $19.2B at the low end**, implying possible flat-to-down YoY operating income.
+
+*Interpretation:* The wide OI band combined with the explicit Prime Day timing assumption suggests management has limited confidence in margin trajectory amid escalating capex-related depreciation. Credibility is supported by the company's track record of detailed FX disclosure (10 bps unfavorable assumed) and explicit exclusions (no acquisitions/settlements). However, the OI range allows for deceleration the headline growth doesn't telegraph.
+
+## (3) Key Risks and Uncertainties
+
+**Explicitly cited by management:**
+- FX volatility, energy prices, tariff/trade policies, **memory chip supply volatility**, recessionary fears, interest rates.
+- Inventory management, fulfillment throughput, security incidents, regulation.
+
+**Directly implied by the data:**
+- **Capex/FCF risk:** $151B TTM capex with FCF near zero creates dependence on continued AWS/AI demand monetization. Long-term debt jumped from $65.6B to $119.1B in one quarter (+$53.4B issuance), funding the buildout.
+- **Customer concentration in AI commitments:** Massive contracted capacity to OpenAI (2 GW), Anthropic (up to 5 GW), Meta — concentration risk if any party renegotiates or fails.
+- **Anthropic mark-to-market volatility:** $16.8B pre-tax gain drove ~55% of net income. This is non-recurring and reversible — Q1 2026 EPS of $2.78 is materially inflated.
+- **AWS margin compression risk:** TTM AWS margin declined from 37.5% to 35.2% YoY despite Q1 spot recovery, suggesting AI capex depreciation is pressuring structural margins.
+- **International segment volatility:** Operating income swung from +324% to -45% to +6% growth ex-FX over four quarters — execution remains uneven.
+
+## (4) Consistency of Results with Narrative
+
+Largely consistent, with caveats:
+
+- Jassy's claim of "fastest [AWS] growth in 15 quarters" is **verified** by the 28% figure.
+- The 15% unit growth claim and $70B+ TTM advertising claim are **supported** by disclosed metrics ($17.2B Q1 advertising × ~4 ≈ matches).
+- The "$20B+ chips run-rate growing triple-digits" is **not independently disclosed** in the financial tables — investors must take it on faith.
+
+**Tensions in the narrative:**
+- The CEO's optimistic tone contrasts with Q2 OI guidance that could imply YoY decline at the midpoint.
+- Heavy emphasis on customer wins, AI launches, and product announcements (the bulk of the release) **distracts from the FCF deterioration** — the $1.2B TTM FCF figure is disclosed but not contextualized by management commentary.
+- The huge Anthropic-driven net income gain is footnoted but features prominently in the headline EPS figure ($2.78 vs. $1.59), without management quantifying "underlying" earnings.
+
+*Interpretation:* Operational results genuinely support an upbeat AWS/AI narrative, but the release underweights the magnitude of capital intensity and the non-operating nature of headline earnings strength.

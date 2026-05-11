@@ -1,0 +1,35 @@
+Structured, transcript-grounded summary (≈450 words)
+
+1. Reported Financial Figures  
+• Q4 FY26 revenue: $68.127 billion, +20 % Q/Q, +73 % Y/Y.  
+• FY26 revenue: $215.938 billion, +65 % Y/Y.  
+• Q4 Data Center revenue: $62.3 billion, +22 % Q/Q, +75 % Y/Y; FY26 Data Center revenue: $193.7 billion, +68 % Y/Y.  
+• Q4 GAAP gross margin: 75.0 %; non-GAAP gross margin: 75.2 %.  
+• FY26 GAAP gross margin: 71.1 %; non-GAAP gross margin: 71.3 %.  
+• Q4 GAAP diluted EPS: $1.76; non-GAAP diluted EPS: $1.62.  
+• FY26 GAAP diluted EPS: $4.90; non-GAAP diluted EPS: $4.77.  
+• Q4 GAAP net income: $42.960 billion, +35 % Q/Q, +94 % Y/Y.  
+• FY26 GAAP net income: $120.067 billion, +65 % Y/Y.  
+• Cash returned to shareholders in FY26: $41.1 billion (repurchases and dividends); authorization remaining: $58.5 billion.  
+• Next dividend: $0.01 per share payable April 1 2026 to holders of record March 11 2026.  
+
+2. Management-stated Drivers & Commentary  
+• CEO Jensen Huang: “Computing demand is growing exponentially — the agentic AI inflection point has arrived. Grace Blackwell with NVLink is the king of inference today…Vera Rubin will extend that leadership even further.”  
+• Huang added that “Enterprise adoption of agents is skyrocketing,” and customers “are racing to invest in AI compute — the factories powering the AI industrial revolution and their future growth.”  
+• Segment color in release:  
+  – Data Center growth “driven by the major platform shifts — accelerated computing and AI.”  
+  – Blackwell Ultra cited as delivering “up to 50× better performance and 35× lower cost for agentic AI” versus Hopper (SemiAnalysis InferenceX benchmark).  
+  – Gaming Q4 revenue of $3.7 billion benefited from “strong Blackwell demand,” while sequential decline reflected “channel inventory naturally moderated following a season of strong holiday demand.”  
+  – Professional Visualization Q4 revenue of $1.3 billion rose on “exceptional demand for Blackwell.”  
+  – Automotive growth attributed to “continued adoption of NVIDIA’s self-driving platforms.”  
+• The company highlighted numerous new products (Rubin platform, Nemotron 3, DLSS 4.5, RTX PRO 5000 72 GB) and partnerships (Meta, AWS, Synopsys, Mercedes-Benz, Anthropic, Groq, CoreWeave, Siemens, Lilly) as strategic demand catalysts.  
+
+3. Forward Guidance (as stated)  
+• Q1 FY27 revenue: $78.0 billion ±2 %; outlook excludes any Data Center compute revenue from China.  
+• Q1 FY27 GAAP gross margin: 74.9 % ±50 bps; non-GAAP gross margin: 75.0 % ±50 bps (includes 0.1 % impact from stock-based comp).  
+• Q1 FY27 GAAP operating expenses: ≈$7.7 billion; non-GAAP operating expenses: ≈$7.5 billion (both include $1.9 billion SBC).  
+• FY27 GAAP and non-GAAP tax rates projected at 17.0 %–19.0 %, excluding discrete items.  
+• Beginning Q1 FY27, stock-based compensation will be included in non-GAAP metrics.  
+
+4. Analyst Q&A Themes  
+The provided transcript contains no analyst questions or answers. Accordingly, no Q&A themes are available to summarize.

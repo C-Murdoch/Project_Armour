@@ -1,0 +1,38 @@
+Structured Summary of 1Q26 Earnings Presentation (Exhibit 99.2) – grounded only in the text provided (≈440 words)
+
+1. Reported Financial Figures (exact amounts)
+• Net revenues: $17.23 billion.  
+• Net earnings: $5.63 billion.  
+• Diluted EPS: $17.55.  
+• Annualized ROE: 19.8 %.  Annualized ROTE: 21.3 %.  
+• Book value per common share (BVPS): $361.19 (+1.0 % YTD).  
+• Efficiency ratio: 60.5 %.  Effective tax rate: 13.2 %.  
+• Provision for credit losses: $315 million.  Operating expenses: $10.426 billion.  
+Segment Net Revenues:  
+  – Global Banking & Markets (GBM): $12.738 billion (+22 % QoQ, +19 % YoY).  
+  – Asset & Wealth Management (AWM): $4.078 billion (-14 % QoQ, +10 % YoY).  
+  – Platform Solutions (PS): $0.411 billion (N.M. QoQ, –33 % YoY).  
+Key GBM detail: Investment-banking fees $2.840 billion; FICC $4.011 billion; Equities $5.326 billion; Other $0.561 billion.  
+AWM detail: Management & other fees $3.077 billion; Incentive fees $183 million; Private banking & lending $638 million; Investments $180 million; pre-tax earnings $930 million (margin 23 %).  
+Platform Solutions pre-tax earnings: $75 million.  
+Assets & Capital: total assets $2.062 trillion; deposits $561 billion; Standardized CET1 ratio 12.5 %; Advanced CET1 13.4 %; SLR 4.6 %.  Returned $6.38 billion to common shareholders (repurchases $5.00 billion; dividends $1.38 billion).  
+Record assets under supervision (AUS): $3.65 trillion, including long-term AUS $2.724 trillion; 1Q26 long-term net inflows $62 billion.  
+Net interest income: $3.56 billion (+23 % YoY).  Period-end loans: $253 billion.
+
+2. Management’s Stated Drivers & Commentary
+• CEO David Solomon: “Goldman Sachs delivered very strong performance… even as market conditions became more volatile… The geopolitical landscape remains very complex – so disciplined risk management must remain core to how we operate.”  
+• Firm level: YoY revenue growth “primarily reflecting higher net revenues in Global Banking & Markets.”  
+• Credit-loss provision “primarily reflected growth and impairments related to wholesale loans.”  
+• Expense rise attributed to “significantly higher transaction based expenses and higher compensation and benefits expenses (reflecting improved operating performance).”  
+• GBM: record revenues; advisory strength from “a significant increase in completed mergers and acquisitions volumes;” record equities financing from “significantly higher net revenues in prime financing.”  Investment-banking backlog “decreased slightly QoQ” (advisory down, debt underwriting up).  
+• AWM: fee growth driven by “higher average AUS;” private banking & lending pressured by “lower deposit spreads related to Marcus deposits,” partly offset by higher balances.  
+• PS: revenue decline due to “net markdowns… related to the Apple Card loan portfolio, which was transferred to held for sale in 2025.”  
+• Tax rate decline driven by “an increase in tax benefits on the settlement of employee share-based awards.”  
+• Capital ratios fell QoQ because of “an increase in credit and market RWAs and a decrease in CET1 capital.”
+
+3. Forward Guidance Explicitly Stated
+• The presentation identifies multiple topics as “forward-looking statements,” including future expense savings, productivity (AI opportunities), regulatory capital ratios, prospective capital distributions, effective tax rate, investment-banking backlog, benchmark debt issuances, and the timing of the Apple Card program transition.  
+• No quantitative targets, ranges, or timelines were provided within the document.
+
+4. Analyst Q&A Themes
+• The supplied document contains no analyst questions or answers; therefore, no Q&A themes are presented in this transcript.

@@ -1,0 +1,47 @@
+# Caterpillar Inc. — Quarterly Retail Sales Statistics: Structured Summary
+
+---
+
+## (1) Exact Financial Figures Reported
+
+**Total Combined Retail Sales (Year-over-Year % Change):**
+- Q1 2026: UP 14% | Q4 2025: UP 15% | Q3 2025: UP 12% | Q2 2025: UP 3% | Q1 2025: UP 3%
+
+**Power & Energy (P&E) Segment:**
+- Power Generation: Q1 2026 UP 48% | Q4 2025 UP 44% | Q3 2025 UP 33% | Q2 2025 UP 19% | Q1 2025 UP 58%
+- Oil & Gas: Q1 2026 UP 16% | Q4 2025 UP 36% | Q3 2025 UP 19% | Q2 2025 UP 4% | Q1 2025 DOWN 23%
+- Industrial: Q1 2026 UP 3% | Q4 2025 UP 14% | Q3 2025 UP 9% | Q2 2025 UP 6% | Q1 2025 UP 10%
+- P&E Total: Q1 2026 UP 32% | Q4 2025 UP 37% | Q3 2025 UP 23% | Q2 2025 UP 10% | Q1 2025 UP 15%
+
+**Construction Industries (CI) Segment (price-neutral dollars, unit sales):**
+- North America: Q1 2026 UP 12% | Q4 2025 UP 18% | Q3 2025 UP 11% | Q2 2025 UP 3% | Q1 2025 UP 1%
+- Latin America: Q1 2026 UP 4% | Q4 2025 UP 6% | Q3 2025 UP 2% | Q2 2025 DOWN 7% | Q1 2025 UP 16%
+- EAME: Q1 2026 DOWN 2% | Q4 2025 DOWN 1% | Q3 2025 UP 7% | Q2 2025 UP 5% | Q1 2025 UP 4%
+- Asia/Pacific: Q1 2026 UNCHANGED | Q4 2025 DOWN 2% | Q3 2025 DOWN 9% | Q2 2025 DOWN 2% | Q1 2025 DOWN 3%
+- CI World Total: Q1 2026 UP 7% | Q4 2025 UP 11% | Q3 2025 UP 7% | Q2 2025 UP 2% | Q1 2025 UP 3%
+
+**Resource Industries (RI) Segment:**
+- Mining, HC and Q&A: Q1 2026 UP 6% | Q4 2025 DOWN 7% | Q3 2025 UP 6% | Q2 2025 DOWN 3% | Q1 2025 DOWN 10%
+- Rail: Q1 2026 DOWN 4% | Q4 2025 UP 26% | Q3 2025 UP 114% | Q2 2025 DOWN 66% | Q1 2025 DOWN 37%
+- RI Total: Q1 2026 UP 6% | Q4 2025 DOWN 5% | Q3 2025 UP 8% | Q2 2025 DOWN 5% | Q1 2025 DOWN 11%
+
+---
+
+## (2) Management's Stated Drivers and Commentary
+
+- The report is explicitly described as supplemental information intended to convey "an approximate indication of the trends, direction and magnitude of retail sales" — **not** a substitute for audited financial statements.
+- Data is sourced from **unaudited, voluntarily provided dealer reports** not subject to Caterpillar's internal controls; management explicitly cautions the data "may not be accurate and/or complete."
+- A **structural reporting change** was disclosed: the Rail division was realigned to Resource Industries from P&E. Consequently, marine applications and product support for on-highway engines are now reported within the Industrial application rather than the former Transportation application.
+- No qualitative commentary on demand drivers, pricing, or market conditions was provided within this transcript.
+
+---
+
+## (3) Forward Guidance as Stated
+
+No quantitative forward guidance was provided. The report contains only a standard **forward-looking statements disclaimer**, identifying risk factors including: global economic conditions, commodity price changes, international trade policies and tariffs, currency fluctuations, competitive environment, IT security threats, dealer inventory management decisions, regulatory changes, and catastrophic events. Management explicitly stated: **"These statements do not guarantee future performance...and we do not undertake to update our forward-looking statements."**
+
+---
+
+## (4) Key Analyst Q&A Themes
+
+**No analyst Q&A session was included in this transcript.** The document is a supplemental retail sales statistics exhibit (Exhibit 99.2) and does not contain earnings call dialogue, management prepared remarks beyond disclosure language, or analyst questions and responses.

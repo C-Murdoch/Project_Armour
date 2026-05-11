@@ -1,0 +1,65 @@
+# Tesla Q1 2026 Earnings Update – Structured Summary
+
+---
+
+## 1. Exact Financial Figures Reported (Q1 2026)
+
+**Income Statement**
+- Total revenues: $22.387B (+16% YoY)
+ - Automotive revenues: $16.234B (+16% YoY)
+ - Energy generation and storage revenue: $2.408B (−12% YoY)
+ - Services and other revenue: $3.745B (+42% YoY)
+- Total gross profit: $4.720B; GAAP gross margin: 21.1% (+478 bps YoY)
+- Total operating expenses: $3.779B (+37% YoY)
+ - R&D: $1.946B; SG&A: $1.833B
+- Income from operations: $941M (+136% YoY); operating margin: 4.2% (+214 bps YoY)
+- GAAP net income attributable to common stockholders: $477M (+17% YoY)
+- Non-GAAP net income: $1.453B (+56% YoY)
+- Diluted EPS (GAAP): $0.13 (+8% YoY); Diluted EPS (non-GAAP): $0.41 (+52% YoY)
+- Adjusted EBITDA: $3.668B; Adjusted EBITDA margin: 16.4% (+183 bps YoY)
+- Automotive gross margin (GAAP): 21.1%; excluding regulatory credits (non-GAAP): 19.2%
+- Regulatory credit revenue: $380M
+
+**Cash & Liquidity**
+- Operating cash flow: $3.937B (+83% YoY)
+- Capital expenditures: $2.493B (+67% YoY)
+- Free cash flow: $1.444B (+117% YoY)
+- Cash, equivalents and short-term investments: $44.743B (+21% YoY); sequential increase of $0.7B
+- SpaceX equity investment: $2.002B (cash outflow in Q1 2026)
+
+**Operational Metrics**
+- Total deliveries: 358,023 (+6% YoY); total production: 408,386 (+13% YoY)
+- Storage deployed: 8.8 GWh (−15% YoY)
+- Active FSD subscriptions: 1.28M (+51% YoY)
+- Supercharger stations: 8,463 (+19% YoY); connectors: 79,918 (+19% YoY)
+- Global vehicle inventory: 27 days of supply
+- Paid Robotaxi miles nearly doubled sequentially (no absolute figure stated)
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+**Revenue drivers (YoY):** Higher vehicle deliveries; growth in Services and Other; positive FX impact of $0.9B; higher vehicle ASP (excluding FX), inclusive of mix; higher automotive ancillary sales primarily from increased FSD sales and subscriptions; partially offset by lower Energy Generation and Storage revenue and lower regulatory credit revenue.
+
+**Operating income drivers (YoY):** Automotive one-time benefits related to warranty and tariffs; Services and Other gross profit growth; higher ASP (excluding FX); energy one-time tariff benefits; positive FX impact of $0.2B; higher FSD sales and subscriptions; lower average cost per vehicle due to lower material costs; partially offset by higher operating expenses driven by AI/R&D projects, 2025 CEO award SBC, and SG&A; and lower regulatory credit revenue.
+
+**Cash:** Sequential $0.7B increase driven by $1.4B free cash flow and $1.2B financing cash inflow, partly offset by $2.0B SpaceX equity investment.
+
+**Strategic commentary:** Management cited demand rebounds in EMEA and North America; continued APAC and South America growth; regionalization and vertical integration of supply chains amid trade/geopolitical uncertainty; battery pack capacity identified as the limiting factor on vehicle production ramp; FSD moving to subscription-only model with record net new subscriptions in Q1.
+
+---
+
+## 3. Forward Guidance (As Stated)
+
+- **Volume:** Focused on maximum capacity utilization; deliveries and deployments subject to aggregate demand, supply chain readiness, and fleet allocation decisions.
+- **Cash:** Will maintain a strong balance sheet with sufficient liquidity for product roadmap and long-term capacity expansion including vertical integration.
+- **Profit:** Hardware profits expected to be accompanied over time by acceleration of AI, software, and fleet-based profits.
+- **Product:** Cybercab, Tesla Semi, and Megapack 3 on schedule for volume production starting in 2026. First-generation Optimus production lines being installed in anticipation of volume production. Megapack 3 start of production on track for later this year. Volume production of Cybercab and Tesla Semi expected this year. Optimus first-generation line (designed for 1 million robots/year) to replace Model S/X lines in Fremont; second-generation line at Gigafactory Texas designed for 10 million robots/year long-term capacity.
+- **Infrastructure:** AI compute, solar, battery material, and semiconductor manufacturing capacity buildout underway as multi-year initiatives.
+- **Japan:** Plans to double service centers and expand Supercharger coverage.
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+The transcript provided does not include an analyst Q&A section. No Q&A content can be reported.

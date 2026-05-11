@@ -1,0 +1,47 @@
+# UnitedHealth Group Q1 2026 Earnings Summary
+
+## 1. Financial Figures Reported
+
+**Consolidated Q1 2026:**
+- Revenues: $111.7B (vs. $109.6B Q1 2025, +2%)
+- Earnings from operations: $9.0B (vs. $9.1B Q1 2025)
+- Net earnings: $6,481M; Net margin: 5.6% (vs. 5.7% prior year)
+- Diluted EPS: $6.90; Adjusted EPS: $7.23 (vs. $6.85 / $7.20 Q1 2025)
+- Cash flow from operations: $8.9B (1.4x net income)
+- Medical care ratio: 83.9% (vs. 84.8%, down 90 bps; included 20 bps positive impact from Optum Health loss contracts reserve)
+- Operating cost ratio: 13.8% (vs. 12.4%)
+- Days claims payable: 48.6 (vs. 44.1 Q4 2025; 45.5 Q1 2025)
+- Debt-to-capital: 42.9% (vs. 43.9% Q4 2025)
+
+**UnitedHealthcare:** Revenues $86.3B (vs. $84.6B); Earnings from operations $5.7B (vs. $5.2B); Operating margin 6.6% (vs. 6.2%); 49.1M people served
+- E&I revenues: $20.1B; +415,000 people
+- Medicare & Retirement: $42.1B (+1%); MA seniors declined 965,000
+- Community & State: $24.1B (+4%); people served contracted 220,000
+
+**Optum:** Revenues $63.7B; Earnings $3.3B; Margin 5.2%
+- Optum Health: Revenue $24.1B (-3%); Earnings $1.1B (4.7% margin); Adjusted earnings $1.3B (5.4% margin)
+- Optum Insight: Revenue $5.1B; Earnings $1.0B (vs. $1.2B)
+- Optum Rx: Revenue $35.7B (+2%); Earnings $1.2B (vs. $1.3B); Adjusted scripts 383M (vs. 408M)
+
+## 2. Management Drivers and Commentary
+
+- MCR improvement driven by "strong medical cost management and favorable reserve development, partially offset by consistently elevated utilization and unit cost trends"
+- Operating cost ratio increase reflects investments in people, processes, technology, AI, and cybersecurity
+- UnitedHealthcare margin expansion attributed to "repricing across all lines of business in response to cost trends that remain elevated but in line with expectations"
+- Optum Health decline driven by "fewer value-based care members" and elevated medical costs
+- Optum Rx decrease tied to UHC membership attrition
+- Strategic actions: refocusing on U.S. health care (exiting non-U.S.); refreshing ~half of top 100 leadership; AI/cybersecurity investments; governance changes (Public Responsibility Committee, Lead Independent Director); Alegeus Technologies acquisition agreement; completed Optum UK sale ($400M to United Health Foundation)
+
+## 3. Forward Guidance
+
+- Full year 2026 net earnings: greater than $17.35 per share
+- Full year 2026 adjusted net earnings: greater than $18.25 per share
+- Adjusted net earnings attributable to shareholders: >$16,610M
+- At least $2.0B common stock repurchase expected by end of Q2 2026
+- Long-term debt-to-capital target ~40%, expected in back half of 2026
+- Alegeus acquisition expected to close back half of 2026, earnings neutral to 2026
+- Projected reduction of loss contracts reserves of $402M (in addition to $137M recognized Q1 2026)
+
+## 4. Analyst Q&A Themes
+
+Not included in the provided transcript (earnings release document only; Q&A from the conference call was not provided).

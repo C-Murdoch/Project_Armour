@@ -1,0 +1,21 @@
+## 1) Reported financial figures
+
+For the first quarter ended March 31, 2026, Amazon reported net sales of **$181.5 billion**, up **17%** from **$155.7 billion** in first quarter 2025. Excluding a **$2.9 billion favorable foreign exchange impact**, net sales increased **15%**. Net product sales were **$71.304 billion** and net service sales were **$110.215 billion**.
+
+By segment, **North America** sales were **$104.1 billion**, up **12%**, with operating income of **$8.3 billion** versus **$5.8 billion** in first quarter 2025. **International** sales were **$39.8 billion**, up **19%**, or **11% excluding foreign exchange**, with operating income of **$1.4 billion** versus **$1.0 billion**. **AWS** sales were **$37.6 billion**, up **28%**, with operating income of **$14.2 billion** versus **$11.5 billion**.
+
+Consolidated operating income was **$23.9 billion**, compared with **$18.4 billion** in first quarter 2025. Net income was **$30.3 billion**, or **$2.78 per diluted share**, compared with **$17.1 billion**, or **$1.59 per diluted share**, in first quarter 2025. First quarter 2026 net income included **pre-tax gains of $16.8 billion** in non-operating income from investments in Anthropic.
+
+For the trailing twelve months ended March 31, 2026, operating cash flow was **$148.5 billion**, up **30%** from **$113.9 billion** for the trailing twelve months ended March 31, 2025. Free cash flow decreased to **$1.2 billion** from **$25.9 billion**, driven primarily by a **$59.3 billion** year-over-year increase in purchases of property and equipment, net of proceeds from sales and incentives, which the company said primarily reflected investments in artificial intelligence.
+
+## 2) Management commentary and stated drivers
+
+Andy Jassy said Amazon is “making customers’ lives easier and better every day” and that customer response is “driving significant growth.” He highlighted AWS growth of **28%**, described as the fastest growth in **15 quarters**; Amazon’s chips business exceeding a **$20 billion revenue run rate** and growing triple digits year-over-year; Advertising growing to over **$70 billion** in trailing twelve-month revenue; and Stores unit growth reaching **15%**. He also cited delivery speed milestones of more than **1 billion** same-day or overnight items in 2026, Project Hail Mary generating nearly **$615 million** at the box office to date, and Amazon Leo customer traction including Delta Airlines.
+
+## 3) Forward guidance
+
+For second quarter 2026, Amazon expects net sales of **$194.0 billion to $199.0 billion**, growth of **16% to 19%** versus second quarter 2025, including an unfavorable foreign exchange impact of approximately **10 basis points**. Operating income is expected to be **$20.0 billion to $24.0 billion**, compared with **$19.2 billion** in second quarter 2025. Guidance assumes Prime Day occurs in second quarter 2026 and no additional business acquisitions, restructurings, or legal settlements are concluded.
+
+## 4) Analyst Q&A themes
+
+The provided transcript does **not** include an analyst question-and-answer section; therefore, no analyst Q&A themes were explicitly stated.

@@ -1,0 +1,87 @@
+{
+  "source_facts": {
+    "sentences": [
+      "Operator: Good day, and welcome to the Q4 2024 earnings call.",
+      "CEO: Revenue was $5.2 billion in Q4 2024 compared with $4.8 billion in Q4 2023.",
+      "Operating margin contracted by 20 bps due to product mix.",
+      "CFO: We reaffirm full year guidance.",
+      "We continue to focus on cost discipline and inventory optimization.",
+      "Analyst: Can you comment on demand trends entering 2025?",
+      "CEO: We see stable demand and remain cautious given macro uncertainty."
+    ],
+    "entities": [],
+    "numbers": [
+      "20 bps",
+      "2023",
+      "2024",
+      "2025",
+      "4.8 billion",
+      "5.2 billion"
+    ],
+    "periods": [
+      "Q4",
+      "full year"
+    ]
+  },
+  "parsed_output": {
+    "sentences": [
+      "[DRY RUN] Summary placeholder for GPT-4o"
+    ],
+    "entities": [],
+    "numbers": [],
+    "periods": []
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "[DRY RUN] Summary placeholder for GPT-4o",
+      "claim_type": "inferred",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 7,
+    "n_output_sentences": 1,
+    "n_claims": 1,
+    "verdict_counts": {
+      "minor_drift": 1
+    },
+    "n_scope_flags": 0,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": null,
+        "score_pct": null
+      },
+      "math": {
+        "score_0_to_1": null,
+        "score_pct": null
+      },
+      "scope": {
+        "score_0_to_1": 1.0,
+        "score_pct": 100.0
+      },
+      "reasoning": {
+        "score_0_to_1": 0.67,
+        "score_pct": 67.0
+      },
+      "overall": {
+        "score_0_to_1": 0.89,
+        "score_pct": 89.0
+      }
+    }
+  }
+}

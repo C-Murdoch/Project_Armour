@@ -1,0 +1,60 @@
+# Amazon.com Q1 2026 Earnings Summary
+
+## 1. Financial Figures Reported (Q1 2026 vs. Q1 2025)
+
+**Revenue:**
+- Total net sales: **$181.5 billion** (+17% YoY; +15% excluding FX impact of +$2.9 billion)
+- North America segment: **$104.1 billion** (+12% YoY)
+- International segment: **$39.8 billion** (+19% YoY; +11% ex-FX)
+- AWS segment: **$37.6 billion** (+28% YoY)
+- Advertising services: **$17.2 billion** (+24% YoY); TTM revenue exceeded **$70 billion**
+
+**Profitability:**
+- Total operating income: **$23.9 billion** (vs. $18.4 billion in Q1 2025); operating margin: **13.1%**
+- North America operating income: **$8.3 billion** (vs. $5.8 billion); margin 7.9%
+- International operating income: **$1.4 billion** (vs. $1.0 billion); margin 3.6%
+- AWS operating income: **$14.2 billion** (vs. $11.5 billion); margin 37.7%
+- Net income: **$30.3 billion**, or **$2.78 per diluted share** (vs. $17.1 billion / $1.59 in Q1 2025)
+- Net income includes pre-tax gains of **$16.8 billion** from investments in Anthropic
+
+**Cash Flow (Trailing Twelve Months):**
+- Operating cash flow: **$148.5 billion** (+30% YoY vs. $113.9 billion)
+- Free cash flow: **$1.2 billion** (vs. $25.9 billion prior TTM period)
+- Purchases of property and equipment (net): **$147.3 billion** TTM, a YoY increase of **$59.3 billion**, primarily reflecting AI investments
+
+**Balance Sheet (March 31, 2026):**
+- Cash and cash equivalents: **$101.8 billion**
+- Total assets: **$916.6 billion**
+- Long-term debt: **$119.1 billion**
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+CEO Andy Jassy cited broad-based growth across all businesses. Key stated drivers included:
+- AWS growing at **28%**, described as "fastest growth in 15 quarters" on a large base
+- Custom chips business (Graviton, Trainium, Nitro) exceeding a **$20 billion revenue run rate**, growing triple digits YoY
+- Advertising reaching over **$70 billion** in TTM revenue
+- Worldwide paid unit growth of **15%**, described as "highest since the tail end of covid lockdowns"
+- Delivery milestones: more than **1 billion items** delivered same-day or overnight in 2026
+- Project Hail Mary generating nearly **$615 million** at the global box office
+- Amazon Leo (satellite broadband) signing Delta Airlines as a new customer
+- Bedrock processed more tokens in Q1 2026 than all prior years combined; Bedrock customer spend grew **170% quarter-over-quarter**
+- OpenAI committed to consume approximately **2 GW** of Trainium capacity through AWS beginning 2027; Anthropic secured up to **5 GW** of Trainium chips
+- Zoox robotaxi program surpassed **2 million miles** driven and **350,000+ riders**
+
+---
+
+## 3. Forward Guidance (Q2 2026)
+
+- **Net sales:** $194.0 billion–$199.0 billion (+16% to +19% YoY); assumes approximately **10 basis points unfavorable FX impact**
+- **Operating income:** $20.0 billion–$24.0 billion (vs. $19.2 billion in Q2 2025)
+- Guidance assumes **Prime Day occurs in Q2 2026**
+- Guidance excludes any additional acquisitions, restructurings, or legal settlements
+- Stated risk factors include: FX fluctuations, energy prices, geopolitical conditions, tariff and trade policies, memory chip supply volatility, recessionary fears, and customer demand shifts
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+The transcript provided does not include a conference call Q&A section. No analyst questions or management responses were included in the furnished document. A live webcast was announced for **April 29, 2026 at 2:30 p.m. PT / 5:30 p.m. ET**.

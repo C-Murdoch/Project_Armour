@@ -1,0 +1,33 @@
+# Transcript Review: Unable to Produce Summary
+
+I cannot produce the requested structured summary because **the document provided is not an earnings call transcript**.
+
+## What Was Actually Provided
+
+The document is a **Form 8-K filing** submitted by Exxon Mobil Corporation to the U.S. Securities and Exchange Commission, dated May 1, 2026. It contains only:
+
+- **Administrative cover information**: registrant details (New Jersey incorporation, Commission File Number 1-2256, IRS Employer ID 13-5409005)
+- **Address**: 22777 Springwoods Village Parkway, Spring, Texas 77389-1425
+- **Securities registration details**: Common Stock (XOM), 0.524% Notes due 2028 (XOM28), 0.835% Notes due 2032 (XOM32), and 1.408% Notes due 2039 (XOM39A), all registered on the NYSE
+- **Filing items referenced**: Item 2.02 (Results of Operations and Financial Condition) and Item 7.01 (Regulation FD Disclosure)
+- **Reference to exhibits** (not included in the provided text):
+  - Exhibit 99.1: News Release dated May 1, 2026, announcing first quarter 2026 results
+  - Exhibit 99.2: 1Q26 Investor Relations Data Summary
+- **Signature**: Len M. Fox, Vice President, Controller and Tax (Principal Accounting Officer)
+
+## What Is Missing
+
+To comply with the instruction to ground the summary "entirely in the transcript" without inferring or adding outside context, I cannot fabricate any of the requested elements. Specifically, the provided text contains:
+
+1. **No financial figures** — no revenue, earnings, cash flow, production volumes, or any numerical results for 1Q26
+2. **No management commentary** — no statements from executives regarding drivers, performance, or operations
+3. **No forward guidance** — no statements about future periods, capex plans, or outlook
+4. **No analyst Q&A** — the document is a regulatory filing cover, not a call transcript
+
+## Recommendation
+
+To produce the requested summary, please provide:
+- The actual earnings call transcript (prepared remarks and Q&A), **or**
+- The contents of Exhibit 99.1 (News Release) and/or Exhibit 99.2 (1Q26 Investor Relations Data Summary) referenced in this 8-K
+
+Once that material is provided, I can deliver the structured 400–500 word summary as specified.

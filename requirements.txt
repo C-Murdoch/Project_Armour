@@ -1,0 +1,19 @@
+# Core LLM providers (used by the panel runner; not by the audit layer)
+openai>=1.30.0
+anthropic>=0.28.0
+
+# Source ingestion
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pdfplumber>=0.10.0
+python-dotenv>=1.0.0
+
+# Verification layer (deterministic — NO generative AI)
+spacy>=3.7.0                 # named entity recognition (graceful fallback if absent)
+sentence-transformers>=2.2.0 # semantic anchor (graceful fallback to token overlap)
+
+# Service layer
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+jinja2>=3.1.0                # HTML report templating

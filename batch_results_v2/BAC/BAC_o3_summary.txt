@@ -1,0 +1,36 @@
+Structured Summary of Bank of America 1Q26 Earnings Call Materials (all figures exactly as stated in the transcript)
+
+1. Reported Financial Results
+• Net income $8.6 B (+17 % YoY); diluted EPS $1.11 (+25 % YoY).  
+• Revenue, net of interest expense, $30.3 B (+7 % YoY); FTE revenue $30.4 B.  
+   – Net interest income (GAAP) $15.7 B; FTE $15.9 B (+9 % YoY).  
+   – Non-interest income $14.5 B (+5 % YoY).  
+• Provision for credit losses $1.3 B (down from $1.5 B in 1Q25); net charge-offs $1.409 B; net reserve release $72 MM.  
+• Non-interest expense $18.5 B (+4 % YoY); efficiency ratio 61 % (improved ~170 bps YoY).  
+• Operating leverage 2.9 %.  
+• Profitability: ROA 0.99 %; ROE 12.0 %; ROTCE 16.0 %.  
+• Balance sheet: average deposits $2.02 T (+3 % YoY); average loans and leases $1.19 T (+9 % YoY); CET1 capital $200 B; CET1 ratio 11.2 %; average Global Liquidity Sources $960 B.  
+Segment detail  
+– Consumer Banking: revenue $11.049 B, net income $3.060 B, ROAC 27 %, efficiency 53 %, average deposits $950.8 B, average loans $322.2 B.  
+– Global Wealth & Investment Management (GWIM): revenue $6.712 B, net income $1.329 B, ROAC 24 %; client balances $4.572 T; AUM flows $20.4 B.  
+– Global Banking: revenue $6.287 B, net income $2.087 B, ROAC 16 %; investment-banking fees within segment $1.047 B.  
+– Global Markets: revenue $7.109 B, net income $2.007 B, ROAC 15 %; sales & trading revenue $6.387 B (FICC $3.496 B; Equities $2.828 B, all excl. DVA).  
+– All Other: net income $0.101 B; stated tax rate 17.5 %.
+
+2. Management-Stated Drivers & Commentary
+• Consolidated revenue increase “reflecting higher net interest income, sales and trading revenue, asset management fees, and investment banking fees.”  
+• NII growth driven by “higher deposit and loan balances, fixed-rate asset repricing, and Global Markets activity,” partially offset by “lower interest rates.”  
+• Non-interest expense rose “due to higher revenue-related incentive and transaction expenses, as well as investments in people and technology.”  
+• Credit costs declined YoY; card charge-off rate 3.64 % versus 4.05 % prior year, described as “seasonally higher in 1Q vs. 4Q.”  
+• Balance-sheet characterized as “strong,” with CET1 “well above regulatory minimum” and GLS “robust.”  
+• Consumer Banking revenue growth attributed to “higher net interest income,” while GWIM growth was “primarily by higher asset management fees reflecting higher market valuations and strong AUM flows.”  
+• Global Banking revenue gain tied to “higher investment banking fees, leasing revenue, and net interest income.”  
+• Global Markets revenue increase credited to “higher sales and trading revenue,” notably “Equities revenue increased 30 % driven by increased client activity.”
+
+3. Forward Guidance / Outlook Statements Explicitly Provided
+• Rate sensitivity: “A 100 bps parallel shift below the March 31, 2026 forward interest-rate yield curve is estimated to reduce net interest income relative to the baseline forecast by $2.0 B over the next 12 months.”  
+• Macro backdrop (BofA Global Research estimates shown by management): U.S. CPI inflation 2.2 % for 2026E and U.S. real GDP growth 2.3 % for 2026E; Global GDP growth 3.3 % for 2026E.  
+• No quantitative expense, revenue, capital or share-repurchase targets for future quarters were given beyond the rate-sensitivity disclosure and macro estimates.
+
+4. Analyst Q&A Themes
+The supplied transcript consists solely of management presentation slides; no analyst question-and-answer session was included. Accordingly, no Q&A themes were available to summarize.

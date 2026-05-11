@@ -1,0 +1,64 @@
+# Chevron Corporation – First Quarter 2026 Earnings Summary
+
+**Note:** The provided document is a press release (Exhibit 99.1), not an earnings call transcript. There is no analyst Q&A content available. The summary below is grounded entirely in the press release.
+
+## 1. Reported Financial Figures
+
+**Earnings (1Q 2026 vs. 1Q 2025):**
+- Total earnings: $2.2 billion ($1.11/share diluted) vs. $3.5 billion ($2.00/share diluted)
+- Adjusted earnings: $2.8 billion ($1.41/share diluted) vs. $3.8 billion ($2.18/share diluted)
+- Included a net loss of $360 million related to a legal reserve
+- Foreign currency effects decreased earnings by $223 million
+
+**Segment Earnings (1Q 2026):**
+- Upstream: $3,909M (U.S. $2,112M; International $1,797M)
+- Downstream: $(817)M
+- All Other: $(882)M
+
+**Cash Flow & Capital:**
+- CFFO: $2.5 billion (vs. $5.2B in 1Q 2025)
+- CFFO ex-working capital: $7.1 billion
+- Free Cash Flow: $(1.5) billion; Adjusted FCF: $4.1 billion
+- Capex: $4.1 billion; Affiliate Capex: $0.3 billion
+- ROCE: 4.5% (vs. 8.3% prior year)
+- Debt-to-CFFO: 1.5x; Net debt-to-CFFO: 1.3x
+
+**Production:**
+- Worldwide production: 3,858 MBOED (+15% YoY)
+- U.S. production: 2,024 MBOED (+24% YoY; +388,000 bpd)
+- U.S. exceeded 2 million BOED for third consecutive quarter
+- U.S. refinery crude unit inputs: 1,054 MBD (record in March 2026)
+
+**Shareholder Returns:**
+- $6.0 billion returned ($2.5B buybacks; $3.5B dividends) – 16th consecutive quarter over $5B
+- Quarterly dividend declared: $1.78/share, payable June 10, 2026
+
+## 2. Management's Stated Drivers (Mike Wirth, Chairman & CEO)
+
+- Performance reflected "resilience of our portfolio and the value of disciplined execution" amid "heightened geopolitical volatility and related supply disruptions"
+- Production growth driven by Hess integration, Gulf of America, and Permian Basin
+- U.S. refineries achieved record crude throughput in March
+- Earnings decline vs. 1Q 2025 attributed to ~$2.9 billion unfavorable timing effects (mark-to-market derivatives, LIFO)
+- Lower CFFO due to higher working capital outflows from sharp commodity price increase in March 2026
+- Adjusted FCF benefited from $1 billion TCO loan repayment
+- Production offsets: TCO downtime; curtailments in Israel and the Saudi Arabia/Kuwait Partitioned Zone
+
+## 3. Forward Guidance (As Stated)
+
+- Capital spending "remains within guidance"
+- Structural cost reductions "firmly on track" (vs. 2024 levels)
+- Monitoring Middle East developments
+- Detailed "Sensitivities and Forward Guidance" document referenced as posted separately on Chevron's website
+
+## 4. Business Highlights
+
+- Venezuela: Expanded heavy oil interest (Petroindependencia, Petropiar/Ayacucho 8)
+- Microsoft/Engine No. 1 exclusivity agreement for West Texas power project
+- Tamar and Leviathan (Israel) expansions started up
+- FID on Aseng gas project (Equatorial Guinea)
+- Bandit prospect oil discovery (Gulf of America)
+- Entered Libya (Sirte Basin); awarded four offshore leases in Greece; farmed into OFF-7 block in Uruguay
+
+## 5. Analyst Q&A Themes
+
+Not applicable – no Q&A transcript was provided in the source document.

@@ -1,0 +1,67 @@
+# Genuine Parts Company – Q4 & Full Year 2024 Earnings Call Summary
+**February 18, 2025**
+
+---
+
+## 1. Financial Figures Reported
+
+**Full Year 2024:**
+- Total sales: **$23.5 billion** (+1.7% vs. 2023)
+- Global Automotive segment sales: **$14.8 billion** (+~4% YoY; comparable sales ~flat)
+- Global Industrial segment sales: **$8.7 billion** (-~1.4% YoY; comparable sales -~2%)
+- Motion North America segment margin: **~13%**
+- Adjusted gross margin expansion: **+70 basis points**
+- Adjusted EBITDA margin: **8.5%** (-~80 bps YoY)
+- Adjusted net income: **~$1.1 billion** / **$8.16 per diluted share**
+- Operating cash flow: **$1.3 billion**
+- Shareholder distributions (dividends + buybacks): **>$700 million**
+- Dividend increase: **3%** (69th consecutive annual increase)
+- Restructuring savings realized: **~$45 million**
+- Acquisitions completed: **>100**
+
+**Q4 2024:**
+- Total sales growth: **3.3%** (~320 bps from acquisitions)
+- Adjusted gross margin: **36.9%** (+50 bps YoY)
+- Adjusted net income: **$224 million** / **$1.61 per diluted share** (vs. consensus of $1.64)
+- U.S. Automotive comparable sales: **~flat**
+- European Automotive comparable sales: **down low-single digits**
+- Australasia comparable sales: **mid-single-digit growth**
+- Industrial comparable sales: **-~1.5%**
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+- Automotive growth was **driven primarily by acquisitions** rather than organic comparable sales
+- Industrial weakness attributed to **soft manufacturing activity and lower customer capital spending**
+- Adjusted EBITDA margin contraction driven by **cost inflation and lower sales growth leverage**
+- Gross margin expansion attributed to **positive mix and pricing discipline**
+- Employee engagement rate cited at **81%**; management highlighted culture as a strategic priority
+- European operations described as facing a **soft market environment** with no meaningful recovery embedded in guidance
+- Industrial end markets showing **early stabilization** in food and beverage, aggregate/cement, and general manufacturing; semiconductor equipment, automotive manufacturing, and certain aerospace areas remain weak
+- Aging U.S. vehicle fleet cited at **record average age of over 12.5 years** as a long-term tailwind
+
+---
+
+## 3. Forward Guidance (2025)
+
+- Total company sales growth: **2% to 4%**
+- GAAP diluted EPS: **$6.95 to $7.45**
+- Adjusted diluted EPS: **$7.75 to $8.25**
+- Free cash flow: **$800 million to $1 billion**
+- Restructuring costs (excluded from adjusted EPS): **$150 million to $180 million**
+- Restructuring savings: **$100 million to $125 million** (targeting ~$200 million annualized run-rate by 2026)
+- EPS phasing: **H1 decline of ~15%–20%**; **H2 growth of ~15%–20%**
+- Key EPS headwinds: pension income decline (~$0.28/share), FX (~$0.15/share), depreciation and interest (~$0.06/share)
+- Acquisition activity expected to be **smaller contributor than 2024**; focus on integrating existing assets
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+- **U.S. Automotive trends (Jefferies):** January/early February trends consistent with Q4; do-it-for-me channel stable but no meaningful acceleration observed
+- **European headwinds (Jefferies):** Continued softness expected in H1 2025; focus on cost management and acquisition integration
+- **Restructuring savings sourcing and flow-through (JP Morgan):** Savings split ~40% organizational simplification, ~35% supply chain/distribution, ~25% technology/automation; ~70%–75% expected to flow to bottom line
+- **Pension headwind (JP Morgan):** Characterized as largely a one-time reset; pension income expected to be relatively stable beyond 2025 at the new lower level
+- **Industrial end market detail (Evercore ISI):** Stabilization described as occurring "at low levels rather than recovering"
+- **Capital allocation and M&A pipeline (Evercore ISI):** Pipeline remains active; 2025 prioritizes integration of 2024 acquisitions over new deal volume

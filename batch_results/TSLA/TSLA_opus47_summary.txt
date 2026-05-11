@@ -1,0 +1,53 @@
+# Tesla Q1 2026 Earnings Summary
+
+## 1. Financial Figures Reported (Q1 2026)
+
+**Revenue & Profitability:**
+- Total revenues: $22,387M (+16% YoY)
+- Total automotive revenues: $16,234M (+16% YoY)
+- Energy generation and storage revenue: $2,408M (-12% YoY)
+- Services and other revenue: $3,745M (+42% YoY)
+- Automotive regulatory credits: $380M
+- Total gross profit: $4,720M (+50% YoY); GAAP gross margin: 21.1% (+478 bp)
+- Income from operations: $941M (+136% YoY); operating margin: 4.2% (+214 bp)
+- Adjusted EBITDA: $3,668M (+30% YoY); margin 16.4%
+- GAAP net income (common stockholders): $477M (+17% YoY)
+- Non-GAAP net income: $1,453M (+56% YoY)
+- GAAP diluted EPS: $0.13; Non-GAAP diluted EPS: $0.41
+- Automotive gross margin ex-regulatory credits (non-GAAP): 19.2%
+
+**Cash Flow & Balance Sheet:**
+- Operating cash flow: $3,937M (+83% YoY)
+- Capex: $2,493M (+67% YoY)
+- Free cash flow: $1,444M (+117% YoY)
+- Cash, cash equivalents and short-term investments: $44,743M (+$0.7B sequentially)
+- $2.0B used for SpaceX equity investment
+
+**Operational:**
+- Total production: 408,386 (+13% YoY); Total deliveries: 358,023 (+6% YoY)
+- Active FSD subscriptions: 1.28M (+51% YoY)
+- Storage deployed: 8.8 GWh (-15% YoY)
+- Supercharger stations: 8,463 (+19% YoY); >2,200 net new stalls added
+- Paid Robotaxi miles nearly doubled sequentially
+
+## 2. Management's Stated Drivers
+
+**Revenue drivers (YoY):** Higher vehicle deliveries, growth in Services & Other, $0.9B positive FX impact, higher ASP including mix, higher FSD sales/subscriptions. Offsets: lower Energy revenue and lower regulatory credits.
+
+**Operating income drivers:** One-time benefits related to warranty and tariffs (auto and energy), Services growth, higher ASP, $0.2B FX, higher FSD sales, lower material costs. Offsets: higher OpEx from AI/R&D, 2025 CEO award SBC, SG&A; lower regulatory credits.
+
+**Commentary:** Demand rebound in EMEA and North America; growth in APAC and South America. Battery pack capacity remains the limiting factor on vehicle production. Cortex 2 online running training workloads. AI5 chip design completed in April. SpaceX partnership announced for chip fab.
+
+## 3. Forward Guidance (As Stated)
+
+- Cybercab, Tesla Semi, and Megapack 3 on schedule for volume production starting in 2026
+- Megafactory Houston (Megapack 3): start of production on track for later this year
+- First-generation Optimus production lines being installed; Fremont line designed for 1M robots/year to replace Model S/X lines; Gigafactory Texas being prepared for second-gen line designed for 10M robots/year long-term
+- Volume production of Cybercab and Tesla Semi expected this year
+- Plans to double service centers in Japan and expand Supercharger coverage
+- Expectation of hardware profits being accompanied by acceleration of AI, software, and fleet-based profits over time
+- No specific revenue, margin, or delivery guidance provided
+
+## 4. Analyst Q&A Themes
+
+Not applicable — the document provided is a Q1 2026 shareholder update/exhibit. No analyst Q&A transcript was included in the source material.

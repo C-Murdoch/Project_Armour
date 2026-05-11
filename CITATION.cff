@@ -1,0 +1,62 @@
+# CITATION.cff: Citation File Format v1.2.0
+# GitHub renders a "Cite this repository" button when this file is present.
+# Spec: https://citation-file-format.github.io/
+
+cff-version: 1.2.0
+title: "Project Armour: A Deterministic Verification Layer for LLM-Generated Financial Analysis"
+message: "If you use Project Armour or reference its evaluation in your work, please cite it as below."
+type: software
+authors:
+  - given-names: Cameron
+    family-names: Murdoch
+    email: cameron.murdoch1802@gmail.com
+    affiliation: "Murdoch Capital"
+repository-code: "https://github.com/your-username/project-armour"
+url: "https://github.com/your-username/project-armour"
+abstract: >-
+  Project Armour is a deterministic verifier for AI-generated financial analysis,
+  built to the constraint that no generative AI sits in the audit loop. Given a
+  source document and an LLM output, it parses both into structured signals,
+  classifies every claim by origin (restatement, derived, inference, fabrication),
+  and applies a fixed pipeline of regex extraction, arithmetic recompute, period
+  alignment, scope fingerprinting, and embedding anchoring to assign a graduated
+  verdict per claim. The v0.4 evaluation audited 7,372 claims across 30
+  sector-diversified US large-cap earnings releases under four frontier LLMs.
+keywords:
+  - large language models
+  - hallucination
+  - model risk
+  - financial services
+  - audit
+  - verification
+  - LLM evaluation
+  - compliance
+  - SR 11-7
+license: Apache-2.0
+version: "0.4"
+date-released: "2026-05-06"
+
+preferred-citation:
+  type: report
+  title: "Project Armour: A Deterministic Verification Layer for LLM-Generated Financial Analysis"
+  authors:
+    - given-names: Cameron
+      family-names: Murdoch
+      email: cameron.murdoch1802@gmail.com
+      affiliation: "Murdoch Capital"
+  year: 2026
+  month: 5
+  url: "https://github.com/your-username/project-armour/blob/main/WHITEPAPER.md"
+  institution: "Murdoch Capital"
+  abstract: >-
+    We evaluate four frontier large language models (GPT-5.5 Pro, OpenAI o3,
+    Claude Opus 4.7, Claude Sonnet 4.6) on a panel of 30 sector-diversified US
+    large-cap earnings releases, producing 203 (model, ticker, task) pairs and
+    7,372 audited claims. The audit is conducted by a deterministic verifier
+    containing no generative AI in the audit loop, comprising regex extraction,
+    arithmetic recompute, period alignment, scope fingerprinting, and embedding
+    anchoring. We find that every frontier model in the panel fabricates between
+    5.1% and 10.6% of its claims, with the marketed flagship model (Claude Opus
+    4.7) posting the highest fabrication rate. Summaries fabricate more than
+    analyses across all models. We argue that deterministic verification is a
+    viable, defensible product surface between LLM output and financial decision-making.

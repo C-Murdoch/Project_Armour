@@ -1,0 +1,43 @@
+Alphabet Inc. – Q1 2026 Earnings Call Transcript Review  
+Length: ≈470 words.  All content below is taken verbatim or paraphrased directly from the supplied transcript; nothing is inferred.
+
+1) Reported Financial Figures (GAAP unless noted)  
+• Consolidated revenues: $109.9 billion, +22 % year-over-year (19 % in constant currency).  
+• Google Services revenues: $89.6 billion, +16 %.   
+ – Google Search & other: $60.399 billion, +19 %.  
+ – Google subscriptions, platforms, and devices: $12.384 billion, +19 %.  
+ – YouTube ads: $9.883 billion, +11 %.  
+• Google Cloud revenues: $20.0 billion (reported $20.028 billion), +63 %.  
+• Other Bets revenues: $0.411 billion.  
+• Consolidated operating income: $39.696 billion, +30 %; operating margin expanded 2 ppt to 36.1 %.  
+ – Google Services operating income: $40.589 billion.  
+ – Google Cloud operating income: $6.598 billion.  
+ – Other Bets operating loss: $(2.100) billion.  
+• Other income (expense), net: +$37.716 billion, “primarily the result of net unrealized gains on our non-marketable equity securities.”  
+• Net income: $62.578 billion, +81 %.  
+• Diluted EPS: $5.11, +82 %.  
+• Total TAC: $15.228 billion.  
+• Cash & cash equivalents at 3/31/26: $38.063 billion.  
+• Employees: 194,668 (vs. 185,719 a year ago).  
+• Senior unsecured notes issued: $31.1 billion in net proceeds.  
+• Dividend: 5 % increase to $0.22 per share (payable 6/15/26).  
+
+2) Management Commentary — Stated Drivers  
+CEO Sundar Pichai:  
+• “2026 is off to a terrific start. Our AI investments and full stack approach are lighting up every part of the business.”  
+• Search: “queries at an all-time high” with AI experiences; 19 % revenue growth.  
+• Google Cloud: revenues grew 63 %; “backlog nearly doubling quarter on quarter to over $460 billion.”  
+• Consumer AI subscription plans: “strongest quarter ever,” driven by the Gemini App. Total paid subscriptions now “350 million,” with YouTube and Google One as the “key drivers.”  
+• Gemini Enterprise: “40 % quarter on quarter growth in paid monthly active users.”  
+• Waymo: “surpass 500,000 fully autonomous rides a week.”  
+• First-party models such as Gemini “are now processing more than 16 billion tokens per minute via direct API use by our customers, up 60 % from last quarter.”  
+• Pichai concluded: “Our AI investments are delivering value for our users, customers and business.”  
+
+3) Forward Guidance as Explicitly Stated  
+• The transcript contains no quantitative or qualitative forward-period revenue, margin, EPS, cap-ex, or cash-flow targets.  
+• A standard “Forward-Looking Statements” disclaimer notes that “actual results may differ materially,” but no guidance metrics are provided.  
+
+4) Analyst Q&A Themes  
+• The supplied document is a press-release-style transcript and does not include any analyst questions or management answers. Consequently, no Q&A themes are available to summarize.  
+
+End of summary.

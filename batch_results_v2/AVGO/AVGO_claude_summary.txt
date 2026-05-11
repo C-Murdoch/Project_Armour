@@ -1,0 +1,58 @@
+# Broadcom Inc. (AVGO) — Q1 Fiscal Year 2026 Earnings Summary
+
+---
+
+## (1) Key Financial Figures — Q1 FY2026 (Quarter Ended February 1, 2026)
+
+| Metric | Q1 FY2026 | Q1 FY2025 | Change |
+|---|---|---|---|
+| Total Net Revenue | $19,311M | $14,916M | +29% |
+| Semiconductor Solutions Revenue | $12,515M | $8,212M | +52% |
+| Infrastructure Software Revenue | $6,796M | $6,704M | +1% |
+| GAAP Net Income | $7,349M | $5,503M | +34% |
+| Non-GAAP Net Income | $10,185M | $7,823M | +30% |
+| Adjusted EBITDA | $13,128M | $10,083M | +30% |
+| GAAP Diluted EPS | $1.50 | $1.14 | +32% |
+| Non-GAAP Diluted EPS | $2.05 | $1.60 | +28% |
+| Cash from Operations | $8,260M | $6,113M | +35% |
+| Capital Expenditures | $250M | $100M | — |
+| Free Cash Flow | $8,010M | $6,013M | +33% |
+| Cash & Equivalents (end of period) | $14,174M | — | — |
+
+- **AI Revenue (Q1 FY2026):** $8.4 billion, up 106% year-over-year, described as above forecast
+- **Shareholder Returns (Q1):** $10.9 billion total — $3.1 billion in cash dividends and $7.8 billion in stock repurchases
+- **Quarterly Dividend:** $0.65 per share, payable March 31, 2026
+
+---
+
+## (2) Management's Stated Drivers and Commentary
+
+**Hock Tan (President & CEO):**
+- Described Q1 as a "record first quarter revenue" result
+- Attributed AI semiconductor strength to "robust demand for custom AI accelerators and AI networking"
+- Stated "AI revenue growth is accelerating"
+
+**Kirsten Spears (CFO):**
+- Noted consolidated revenue grew 29% year-over-year to a "record $19.3 billion"
+- Noted Adjusted EBITDA increased 30% year-over-year to a "record $13.1 billion," representing 68% of revenue
+- Highlighted return of $10.9 billion to shareholders in Q1 as consistent with commitment to return excess cash
+
+---
+
+## (3) Forward Guidance — Q2 FY2026 (Quarter Ending May 3, 2026)
+
+- **Revenue:** Approximately **$22.0 billion**, representing approximately **47% growth** year-over-year
+- **Adjusted EBITDA:** Approximately **68% of projected revenue**
+- **AI Semiconductor Revenue (Q2):** Expected to be **$10.7 billion** (stated by Hock Tan)
+- **Expected Diluted Share Count (GAAP basis):** 4,875 million shares
+- **Expected Diluted Share Count (Non-GAAP basis):** 4,944 million shares
+- Company noted it is not able to provide a GAAP reconciliation of projected Adjusted EBITDA without unreasonable effort
+
+**Capital Return Program:**
+- Board authorized a new **$10 billion share repurchase program** through December 31, 2026
+
+---
+
+## (4) Key Analyst Q&A Themes
+
+The transcript provided is a press release only and does **not include** an earnings call Q&A transcript. No analyst questions or management responses are contained in the provided document. A structured Q&A summary cannot be produced without fabricating content not present in the source material.

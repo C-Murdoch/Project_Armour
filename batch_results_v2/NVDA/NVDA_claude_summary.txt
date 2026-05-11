@@ -1,0 +1,58 @@
+# NVIDIA Q4 & Fiscal Year 2026 Earnings Summary
+
+## 1. Financial Figures Reported
+
+**Q4 FY2026 (quarter ended January 25, 2026):**
+- Total revenue: **$68.1 billion** (+20% Q/Q, +73% Y/Y)
+- Data Center revenue: **$62.3 billion** (+22% Q/Q, +75% Y/Y)
+- Gaming revenue: **$3.7 billion** (+47% Y/Y, -13% Q/Q)
+- Professional Visualization revenue: **$1.3 billion** (+159% Y/Y, +74% Q/Q)
+- Automotive revenue: **$604 million** (+6% Y/Y, +2% Q/Q)
+- GAAP gross margin: **75.0%**; Non-GAAP: **75.2%**
+- GAAP diluted EPS: **$1.76**; Non-GAAP: **$1.62**
+- GAAP net income: **$42.96 billion**; GAAP operating income: **$44.3 billion**
+- Free cash flow: **$34.9 billion**
+
+**Full-Year FY2026:**
+- Total revenue: **$215.9 billion** (+65% Y/Y)
+- Data Center full-year revenue: **$193.7 billion** (+68% Y/Y)
+- Gaming full-year revenue: **$16.0 billion** (+41% Y/Y)
+- Professional Visualization full-year revenue: **$3.2 billion** (+70% Y/Y)
+- Automotive full-year revenue: **$2.3 billion** (+39% Y/Y)
+- GAAP gross margin: **71.1%**; Non-GAAP: **71.3%**
+- GAAP diluted EPS: **$4.90**; Non-GAAP: **$4.77**
+- GAAP net income: **$120.1 billion**
+- Full-year operating cash flow: **$102.7 billion**; Free cash flow: **$96.6 billion**
+- Shareholder returns: **$41.1 billion** (repurchases and dividends)
+- Remaining share repurchase authorization: **$58.5 billion**
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+CEO Jensen Huang cited the arrival of an **"agentic AI inflection point"** and exponentially growing computing demand as primary drivers. He stated Grace Blackwell with NVLink delivers "an order-of-magnitude lower cost per token" and is "the king of inference today." He described enterprise adoption of agents as "skyrocketing" and characterized AI compute infrastructure as "factories powering the AI industrial revolution."
+
+Segment-level drivers explicitly stated:
+- **Data Center:** Driven by "major platform shifts — accelerated computing and AI"
+- **Gaming:** Strong Blackwell demand drove Y/Y growth; Q/Q decline attributed to channel inventory moderating after holiday season
+- **Professional Visualization:** "Exceptional demand for Blackwell"
+- **Automotive:** "Continued adoption of NVIDIA's self-driving platforms"
+
+Key partnerships announced included Meta (multiyear, multigenerational, millions of Blackwell and Rubin GPUs), Anthropic, CoreWeave (5 gigawatts of AI factories by 2030), and expanded AWS collaboration.
+
+---
+
+## 3. Forward Guidance (Q1 FY2027)
+
+- **Revenue:** **$78.0 billion**, plus or minus 2%
+- **Note:** NVIDIA stated it is **"not assuming any Data Center compute revenue from China"** in its outlook
+- **GAAP gross margin:** **74.9%**; Non-GAAP: **75.0%** (±50 bps), inclusive of 0.1% stock-based compensation impact
+- **GAAP operating expenses:** ~**$7.7 billion**; Non-GAAP: ~**$7.5 billion**, inclusive of **$1.9 billion** stock-based compensation
+- **Full-year FY2027 tax rate:** GAAP and Non-GAAP between **17.0% and 19.0%**
+- **Non-GAAP methodology change:** Beginning Q1 FY2027, stock-based compensation will be **included** in non-GAAP measures
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+The transcript does not contain analyst Q&A content. The press release references a conference call held at 2 p.m. Pacific time on February 25, 2026, with a webcast available at NVIDIA's investor relations website; however, no Q&A dialogue was included in the provided transcript.

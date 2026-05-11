@@ -1,0 +1,71 @@
+# Apple Inc. — Fiscal Q2 2026 Earnings Summary
+**Quarter Ended March 28, 2026**
+
+---
+
+## 1. Financial Figures Reported
+
+**Income Statement (Q2 FY2026 vs. Q2 FY2025):**
+- Total net sales: **$111.184 billion** vs. $95.359 billion (+17% YoY)
+- Products revenue: **$80.208 billion** vs. $68.714 billion
+- Services revenue: **$30.976 billion** vs. $26.645 billion
+- Gross margin: **$54.781 billion** vs. $44.867 billion
+- R&D expense: **$11.419 billion** vs. $8.550 billion
+- SG&A expense: **$7.477 billion** vs. $6.728 billion
+- Operating income: **$35.885 billion** vs. $29.589 billion
+- Net income: **$29.578 billion** vs. $24.780 billion
+- Diluted EPS: **$2.01** vs. $1.65 (+22% YoY)
+
+**Revenue by Category (Q2 FY2026):**
+- iPhone: **$56.994 billion** vs. $46.841 billion
+- Mac: **$8.399 billion** vs. $7.949 billion
+- iPad: **$6.914 billion** vs. $6.402 billion
+- Wearables, Home and Accessories: **$7.901 billion** vs. $7.522 billion
+- Services: **$30.976 billion** vs. $26.645 billion
+
+**Revenue by Segment (Q2 FY2026):**
+- Americas: **$45.093 billion** | Europe: **$28.055 billion**
+- Greater China: **$20.497 billion** | Japan: **$8.401 billion**
+- Rest of Asia Pacific: **$9.138 billion**
+
+**Cash Flow (Six Months Ended March 28, 2026):**
+- Operating cash flow: **$82.627 billion** vs. $53.887 billion
+- Q2 operating cash flow (as stated by CFO): **over $28 billion**
+- Capital expenditures: **$4.344 billion**
+- Common stock repurchases: **$36.989 billion**
+- Dividends paid: **$7.743 billion**
+
+**Balance Sheet (March 28, 2026):**
+- Cash and cash equivalents: **$45.572 billion**
+- Total assets: **$371.082 billion**
+- Term debt (current + non-current): **$82.714 billion**
+- Total shareholders' equity: **$106.491 billion**
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+- **Tim Cook** cited "extraordinary demand for the iPhone 17 lineup" as the driver of a March quarter iPhone revenue record.
+- Cook noted **double-digit growth across every geographic segment**.
+- New products introduced during the quarter included the **iPhone 17e**, **M4-powered iPad Air**, and **MacBook Neo**, described as "captivating customers all around the world."
+- Services achieved **"yet another all-time record."**
+- **Kevan Parekh (CFO)** highlighted that strong customer demand drove a **new all-time high for the installed base of active devices** across all major product categories and geographic segments.
+- Parekh noted new March quarter records for both **operating cash flow and EPS**.
+
+---
+
+## 3. Forward Guidance as Stated
+
+- The transcript contains **no explicit quantitative forward guidance** for future quarters.
+- Apple declared a **cash dividend of $0.27 per share**, an increase of **4%**, payable **May 14, 2026**, to shareholders of record as of **May 11, 2026**.
+- The board authorized an additional **$100 billion common stock repurchase program**.
+- The press release notes forward-looking statements carry risks including global economic conditions, trade disputes, geopolitical tensions, product transition risks, IT system failures, and legal/regulatory changes.
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+The transcript provided is a **press release only** and does not include an earnings call Q&A transcript. No analyst questions or management responses are available to summarize.
+
+---
+*All figures sourced exclusively from the provided transcript and financial statements.*

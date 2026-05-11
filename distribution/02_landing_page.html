@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Project Armour: Deterministic Audit for AI-Generated Financial Analysis</title>
+<meta name="description" content="The marketed flagship LLM fabricates 10.6% of claims. We tested 4 frontier models on 30 large-cap earnings releases, 7,372 audited claims, zero LLMs in the audit loop." />
+<style>
+  :root {
+    --ink: #0c1722;
+    --ink-soft: #2a3845;
+    --paper: #fbfaf6;
+    --paper-warm: #f5f1e8;
+    --rule: #d8d2c2;
+    --accent: #8b1a1a;
+    --accent-soft: #f4e6e6;
+    --good: #1d5c2c;
+    --serif: 'Charter', 'Iowan Old Style', 'Cambria', 'Georgia', serif;
+    --sans: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', 'SF Mono', 'Consolas', monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: var(--serif);
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  header.top {
+    border-bottom: 1px solid var(--rule);
+    padding: 22px 0;
+    font-family: var(--sans);
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  header.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  header.top strong { color: var(--ink); letter-spacing: 0.06em; }
+  header.top a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid transparent; }
+  header.top a:hover { border-bottom-color: var(--ink-soft); }
+
+  section.hero { padding: 72px 0 56px; }
+  .eyebrow {
+    font-family: var(--sans);
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 22px;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    margin: 0 0 22px;
+    color: var(--ink);
+  }
+  h1 em { font-style: italic; color: var(--accent); }
+  .subhead {
+    font-size: 20px;
+    color: var(--ink-soft);
+    margin: 0 0 36px;
+    max-width: 640px;
+  }
+
+  table.results {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 28px 0 12px;
+    font-family: var(--sans);
+    font-size: 15px;
+  }
+  table.results th, table.results td {
+    text-align: right;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--rule);
+  }
+  table.results th:first-child, table.results td:first-child { text-align: left; }
+  table.results thead th {
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 12px;
+    color: var(--ink-soft);
+    border-bottom: 2px solid var(--ink);
+  }
+  table.results tr.flagship td { background: var(--accent-soft); }
+  table.results tr.flagship td.fab {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  table.results td.num { font-variant-numeric: tabular-nums; }
+  .caption {
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--ink-soft);
+    margin-top: 6px;
+    line-height: 1.5;
+  }
+
+  section { padding: 44px 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-family: var(--serif);
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 16px;
+    letter-spacing: -0.005em;
+  }
+  h3 {
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+    margin: 28px 0 8px;
+  }
+  p { margin: 0 0 18px; }
+  p strong { color: var(--ink); }
+
+  .findings { display: grid; gap: 22px; margin-top: 24px; }
+  .finding {
+    border-left: 3px solid var(--accent);
+    padding: 4px 0 4px 18px;
+  }
+  .finding h4 {
+    font-family: var(--sans);
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 6px;
+    color: var(--ink);
+  }
+  .finding p { margin: 0; color: var(--ink-soft); font-size: 17px; }
+
+  .compare {
+    border: 1px solid var(--rule);
+    background: var(--paper-warm);
+    padding: 22px 26px;
+    margin: 24px 0;
+    font-family: var(--sans);
+    font-size: 15px;
+  }
+  .compare h4 { margin: 0 0 12px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
+  .compare ul { margin: 0; padding-left: 20px; color: var(--ink-soft); }
+  .compare li { margin: 8px 0; }
+  .compare li b { color: var(--ink); font-weight: 600; }
+
+  .pillars { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 18px; font-family: var(--sans); font-size: 15px; }
+  .pillar {
+    border: 1px solid var(--rule);
+    padding: 16px 18px;
+  }
+  .pillar b { display: block; font-weight: 600; margin-bottom: 4px; color: var(--ink); }
+  .pillar span { color: var(--ink-soft); }
+
+  .audience { font-family: var(--sans); font-size: 16px; }
+  .audience li { margin: 12px 0; color: var(--ink-soft); }
+  .audience li b { color: var(--ink); font-weight: 600; }
+
+  section.cta {
+    background: var(--ink);
+    color: var(--paper);
+    border-top: none;
+    padding: 56px 0;
+  }
+  section.cta h2 { color: var(--paper); margin-bottom: 12px; }
+  section.cta p { color: #c9d1da; max-width: 560px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .btn {
+    display: inline-block;
+    padding: 14px 22px;
+    font-family: var(--sans);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    border: 1px solid var(--paper);
+    color: var(--paper);
+    background: transparent;
+    transition: background 0.15s, color 0.15s;
+  }
+  .btn.primary { background: var(--paper); color: var(--ink); }
+  .btn:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+  .btn.primary:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+
+  footer.bottom {
+    padding: 28px 0 48px;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--ink-soft);
+    border-top: 1px solid var(--rule);
+  }
+  footer.bottom .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
+  footer.bottom a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+  footer.bottom a:hover { color: var(--ink); border-bottom-color: var(--ink); }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 32px; }
+    .subhead { font-size: 17px; }
+    table.results { font-size: 13px; }
+    table.results th, table.results td { padding: 10px 8px; }
+    section.hero { padding: 48px 0 36px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <strong>Project Armour</strong>
+    <span><a href="WHITEPAPER.md">Whitepaper</a> &nbsp;·&nbsp; <a href="EXEC_SUMMARY.md">Brief</a> &nbsp;·&nbsp; <a href="#contact">Walkthrough</a></span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">v0.4 evaluation · May 2026</div>
+    <h1>The marketed flagship LLM has the <em>highest fabrication rate</em> in the panel.</h1>
+    <p class="subhead">7,372 claims audited across 30 sector-diversified US large-cap earnings releases. Four frontier LLMs. Zero LLMs in the audit loop.</p>
+
+    <table class="results">
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Claims</th>
+          <th>Accuracy</th>
+          <th>Fabrication</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>GPT-5.5 Pro</td>
+          <td class="num">742</td>
+          <td class="num">74.3 %</td>
+          <td class="num">5.1 %</td>
+        </tr>
+        <tr>
+          <td>OpenAI o3</td>
+          <td class="num">2,038</td>
+          <td class="num">71.5 %</td>
+          <td class="num">5.3 %</td>
+        </tr>
+        <tr>
+          <td>Claude Sonnet 4.6</td>
+          <td class="num">2,372</td>
+          <td class="num">59.6 %</td>
+          <td class="num">8.5 %</td>
+        </tr>
+        <tr class="flagship">
+          <td><b>Claude Opus 4.7</b> <span style="font-family:var(--sans);font-size:13px;color:var(--ink-soft)">(extended thinking, flagship)</span></td>
+          <td class="num">2,220</td>
+          <td class="num">60.0 %</td>
+          <td class="num fab">10.6 %</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="caption">A <em>fabrication</em> is a claim with no traceable anchor in the source document. Every single one is, by definition, an audit failure waiting to happen. 95 % cluster-bootstrap CIs on every headline number; the OpenAI–Anthropic gap is robust on both the full 203-pair panel and a fully balanced 13-ticker matched subset.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Why this isn't visible without Project Armour</h2>
+    <p>Frontier LLMs produce confident, plausible, factually wrong claims at a rate that no prompt or model upgrade eliminates. The two industry-standard fixes both fail in characteristic ways.</p>
+
+    <div class="compare">
+      <h4>Standard fixes, and why they don't close the gap</h4>
+      <ul>
+        <li><b>LLM-as-a-judge.</b> The judge shares training distribution with the model under test. Errors are correlated. The judge agrees with the wrong answer.</li>
+        <li><b>RAG / better grounding.</b> Grounds the input. Does not constrain the output. The model still interpolates and embellishes.</li>
+        <li><b>"Use a better model."</b> Reasoning models editorialise <em>more</em>, not less, and the data above shows it.</li>
+        <li><b>"Trust the model and review."</b> Not an audit trail. A compliance officer cannot defend a sign-off on the basis that the analyst skim-read it.</li>
+      </ul>
+    </div>
+
+    <p>The missing primitive is a <strong>non-generative verifier</strong>: a system that answers, for each claim in an LLM output, <em>what specific source content backs this, and how confident are we in the match?</em>, without itself being subject to hallucination.</p>
+    <p>That is the design centre of Project Armour.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Three findings a buyer should care about</h2>
+    <div class="findings">
+      <div class="finding">
+        <h4>1. Every frontier model fabricates.</h4>
+        <p>Range: 5.1 % (GPT-5.5 Pro) to 10.6 % (Claude Opus 4.7). The cleanest model in the panel still invents one in twenty claims. <em>That is the market.</em></p>
+      </div>
+      <div class="finding">
+        <h4>2. Summaries fabricate more than analyses.</h4>
+        <p>Counter-intuitive and audit-relevant: the one-page summary emailed to the PM is the <em>riskier</em> artefact. Fabrication concentrates exactly where the model is trying to be precise.</p>
+      </div>
+      <div class="finding">
+        <h4>3. Different models fail differently.</h4>
+        <p>Opus invents. Sonnet misstates. o3 drifts. The right model depends on which failure mode your reviewer can catch by hand. No LLM-as-judge can produce this signal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How Armour works</h2>
+    <p>A deterministic verifier built to a single hard constraint: <strong>no generative AI in the audit loop</strong>. Identical input produces an identical verdict, every time. The verifier cannot hallucinate, because it cannot generate.</p>
+
+    <div class="pillars">
+      <div class="pillar"><b>Source parsing</b><span>spaCy NER + regex extraction → structured fact store of entities, numbers, periods, table values.</span></div>
+      <div class="pillar"><b>Claim extraction</b><span>Every sentence in the LLM output classified by type (numeric, temporal, directional, quote, entity) and origin (restatement, derived, inference, fabrication).</span></div>
+      <div class="pillar"><b>Anchoring</b><span>Token-set Jaccard with sentence-embedding fallback (MiniLM, non-generative) for paraphrased restatement.</span></div>
+      <div class="pillar"><b>Per-claim checks</b><span>Numeric tolerance, arithmetic recompute, period alignment, direction sign-check, scope fingerprint, source presence.</span></div>
+      <div class="pillar"><b>Verdict ladder</b><span>Seven graduated outcomes from <code>pass</code> to <code>fabrication</code>, with full audit trail. Not a binary score.</span></div>
+      <div class="pillar"><b>Profiles</b><span>Three configurations, <code>compliance</code> (strictest), <code>balanced</code>, <code>research</code>. Same engine, different verdict thresholds. Trade-offs surfaced explicitly.</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Who it's for</h2>
+    <ul class="audience">
+      <li><b>Boutique asset managers ($500m–$10bn AUM).</b> Use AI-generated research routinely. No in-house model-risk function. Need a defensible audit trail to show a regulator or LP.</li>
+      <li><b>Independent research firms.</b> Sell research on subscription. A per-note audit ledger is a credential, not a cost.</li>
+      <li><b>Mid-tier bank compliance and MRM.</b> Same regulatory pressure as Goldman or JPM, no in-house ML capacity to match. Vendor-supplied deterministic audit is exactly what the SR 11-7 frame is built to consume.</li>
+    </ul>
+    <p style="margin-top: 22px; color: var(--ink-soft); font-size: 16px;">The large incumbents (Bloomberg, FactSet, S&amp;P) will eventually build something like this. They will build it badly first, and to defend their data moat. <strong>There is a window.</strong></p>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <h2>Worth fifteen minutes?</h2>
+    <p>If you run AI-assisted research, compliance, or model-risk at a firm where "we used a smarter model" isn't a defensible audit trail, I'd value pushback on these findings before v0.5.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:cameron.murdoch1802@gmail.com?subject=Project%20Armour%20%E2%80%94%2015-minute%20walkthrough">Book a 15-minute walkthrough</a>
+      <a class="btn" href="WHITEPAPER.md">Read the whitepaper</a>
+      <a class="btn" href="Project_Armour_Whitepaper.pdf">Download PDF</a>
+    </div>
+  </div>
+</section>
+
+<footer class="bottom">
+  <div class="wrap">
+    <span>Project Armour · Murdoch Capital · Cameron Murdoch</span>
+    <span><a href="mailto:cameron.murdoch1802@gmail.com">cameron.murdoch1802@gmail.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

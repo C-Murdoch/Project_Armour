@@ -1,0 +1,39 @@
+# Caterpillar Retail Sales Analysis – Q1 2026 Supplemental Report
+
+## (1) Business Momentum Implications
+
+The trajectory shows **clear and accelerating momentum** through 2025 into Q1 2026. Total combined retail sales moved from +3% (Q1 2025) → +3% (Q2) → +12% (Q3) → +15% (Q4) → +14% (Q1 2026), indicating a step-change in growth beginning mid-2025 that has sustained at low-double-digit levels.
+
+The momentum is **disproportionately driven by Power & Energy**, which posted +32% in Q1 2026 following +37%, +23%, +10%, and +15% in prior quarters. Within P&E, **Power Generation is the standout**: five consecutive quarters of growth ranging from +19% to +58%, with Q1 2026 at +48%. *Interpretation:* this pattern is consistent with secular demand tied to data center / electrification build-out, though the transcript itself does not name the driver.
+
+Oil & Gas recovered sharply from -23% (Q1 2025) to +16% (Q1 2026), with a peak of +36% in Q4 2025 — suggesting a cyclical rebound that may be moderating.
+
+Construction Industries shows **regionally uneven but improving** trends: North America accelerated from +1% to a peak of +18% before moderating to +12%; Asia/Pacific remains flat-to-negative across all five quarters; EAME turned negative in the most recent two quarters (-1%, -2%).
+
+Resource Industries is the **weakest segment**, with Mining/HC/Q&A only just turning positive (+6%) after multiple negative quarters. Rail is highly volatile (-66%, -37%, +114%, +26%, -4%), reflecting lumpiness of direct sales — *interpretation: small base effects likely distort these figures*.
+
+## (2) Precision and Credibility of Guidance
+
+**No forward guidance is provided.** The document is explicitly a backward-looking retail sales statistics release. Management itself flags significant credibility caveats:
+
+- Data is "primarily based on unaudited reports that are voluntarily provided to Caterpillar by its independent dealers"
+- Data is **"not subject to Caterpillar's internal controls over financial reporting"**
+- Data "may not be accurate and/or complete"
+- Intended only as "an approximate indication of trends, direction and magnitude"
+
+Additionally, percentages are presented without absolute dollar figures, base values, or unit counts, which limits analytical precision. P&E and Rail are reported in dollars, while CI and Mining are in "price-neutral dollars" based on units — making cross-segment comparison non-uniform.
+
+## (3) Key Risks/Uncertainties
+
+**Explicitly mentioned** in the forward-looking statements section: tariffs and international trade policy (factor v), commodity price changes (ii), dealer/OEM inventory management decisions (ix), currency fluctuations (xviii), and global/regional economic conditions (i).
+
+**Directly implied by the data:**
+- **Geographic weakness**: EAME turned negative and Asia/Pacific has been flat/negative for five straight quarters in CI — suggesting regional demand erosion.
+- **Concentration risk in Power Generation**: the most extreme growth rates create a high bar for comparisons and exposure if the underlying driver decelerates.
+- **Segment realignment risk**: the Rail division was moved from P&E to Resource Industries, and marine/on-highway moved into Industrial — *interpretation:* this complicates period-over-period comparability and may obscure underlying trends.
+- **Volatility in Rail and Oil & Gas** indicates exposure to lumpy, project-driven demand.
+- **Industrial deceleration**: P&E Industrial dropped from +14% (Q4 2025) to +3% (Q1 2026), the lowest in five quarters.
+
+## (4) Consistency of Results With Narrative
+
+The document contains **no management narrative or commentary** beyond definitional and procedural disclosures. There are no quoted management statements, outlook discussion, or qualitative framing of results to test for consistency. Management explicitly disclaims that this data substitutes for audited financials and does not undertake to update prior periods. Therefore, a consistency assessment between "results" and "narrative" cannot be meaningfully performed from this document alone — the report is purely a data disclosure, with the only qualitative statements being risk-factor boilerplate and segment definitions.

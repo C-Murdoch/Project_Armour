@@ -1,0 +1,70 @@
+# Walmart Q4 FY2026 Earnings Call – Structured Summary
+
+---
+
+## 1. Exact Financial Figures Reported
+
+**Q4 FY2026 (Three Months Ended January 31, 2026)**
+- Total revenues: **$190.7 billion**, up 5.6% (4.9% cc)
+- Net sales: **$188.9 billion**, up 5.6%
+- Operating income: **$8.7 billion**, up 10.8%; adjusted (cc): up 10.5%
+- GAAP EPS: **$0.53**; Adjusted EPS: **$0.74** (excludes $0.21 net loss on equity/other investments)
+- Global eCommerce sales: up **24%**; Walmart U.S. eCommerce: up **27%**
+- Walmart U.S. comp sales (ex. fuel): **4.6%**; Sam's Club comp sales (ex. fuel): **4.0%**
+- Global advertising: up **37%** (including VIZIO); Walmart Connect U.S.: up **41%**
+- Membership fee revenue: up **15.1%** globally
+- Gross margin rate: up **13 bps**
+
+**Full Year FY2026 (Fiscal Year Ended January 31, 2026)**
+- Total revenues: **$713.2 billion**, up 4.7% (5.1% cc)
+- Net sales: **$706.4 billion**, up 4.7%
+- Operating income: **$29.8 billion**, up 1.6%; adjusted (cc): up 5.4%
+- GAAP EPS: **$2.73**; Adjusted EPS: **$2.64**
+- Global advertising: up **46%** to nearly **$6.4 billion** (including VIZIO)
+- ROA: **8.2%**; ROI: **15.1%** (negatively affected ~35 bps from discrete items)
+- Global inventory: up **4.3%** (2.6% cc)
+- Annual dividend increased to **$0.99 per share**
+
+**Balance Sheet & Cash Flow**
+- Cash and equivalents: **$10.7 billion**
+- Total debt: **$51.5 billion**
+- Operating cash flow: **$41.6 billion** (+$5.1 billion YoY)
+- Free cash flow: **$14.9 billion** (+$2.3 billion YoY)
+- Shares repurchased YTD: **85.0 million shares** for **$8.1 billion**
+- Inventory: **$58.9 billion**, up $2.4 billion (4.3%)
+- New share repurchase authorization: **$30 billion**
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+- CEO John Furner stated the pace of change in retail is accelerating and that results demonstrate Walmart is "leading" that change, with the future described as "fast, convenient, and personalized."
+- **Walmart U.S.:** Growth driven by customer transaction increases led by digital channels, broad-based market share gains, and omni strategy combining low prices with increased convenience. Expedited store-fulfilled delivery grew more than **50%**. eCommerce contributed ~**520 bps** to comp, versus ~290 bps in the prior year. Operating income grew faster than sales, attributed to higher gross margins, strong inventory management, expense leverage, and improved eCommerce economics.
+- **Walmart International:** Growth led by China, Walmex, and Flipkart. eCommerce up **17%** in Q4. Q4 operating income growth (cc) driven by lower eCommerce losses and lapping prior-year strategic investments. Flipkart's Big Billion Days timing shift negatively affected Q4 growth with a corresponding Q3 benefit.
+- **Sam's Club U.S.:** Sales strength led by grocery and general merchandise. Comp driven by increased transactions and unit volumes. Membership fee revenue grew **6.1%**, reflecting steady growth in member counts, renewal rates, and Plus members. Inventory grew **1.6%**, below the rate of sales growth.
+- Operating cash flow increase attributed to higher operating income, lower cash tax payments, and timing of certain payments. Capital expenditure increase of **$2.9 billion** attributed to omnichannel growth strategy support.
+
+---
+
+## 3. Forward Guidance (As Stated, February 19, 2026)
+
+**Q1 FY2027** (based on Q1 FY26 net sales of $164.0B, operating income of $7.1B, adjusted EPS of $0.61):
+- Net sales (cc): increase **3.5% to 4.5%**
+- Operating income (cc): increase **4.0% to 6.0%**
+- Adjusted EPS: **$0.63 to $0.65**
+
+**Full Year FY2027** (based on FY26 net sales of $706.4B, adjusted operating income of $31.0B, adjusted EPS of $2.64):
+- Net sales (cc): increase **3.5% to 4.5%**
+- Adjusted operating income (cc): increase **6.0% to 8.0%**
+- Interest, net: increase approximately **$200M to $300M**
+- Effective tax rate: approximately **23.5% to 24.5%**
+- Adjusted EPS: **$2.75 to $2.85**
+- Capital expenditures: approximately **3.5% of net sales**
+
+Management noted guidance is subject to risks including foreign currency fluctuations, tariff and trade policies, geopolitical conditions, and changes in customer demand.
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+The transcript provided does not include an analyst Q&A section. No analyst questions or management responses can be reported.

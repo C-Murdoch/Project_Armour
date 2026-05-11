@@ -1,0 +1,3 @@
+ticker,model,task_type,overall_pct,document_reading_pct,math_pct,scope_pct,reasoning_pct,n_claims,n_pass,n_fail,n_fabrication,n_scope_flags
+GPC,GPT-4o,summary,81.3,89.0,63.6,87.5,100.0,24,13,8,2,4
+GPC,GPT-4o,analysis,62.9,34.0,60.2,70.0,93.4,30,17,8,2,9

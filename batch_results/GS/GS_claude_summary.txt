@@ -1,0 +1,69 @@
+# Goldman Sachs 1Q26 Earnings Results – Structured Summary
+
+---
+
+## 1. Financial Figures Reported (1Q26)
+
+**Consolidated Results**
+- Net Revenues: **$17.23 billion** (+14% YoY, +28% QoQ)
+- Net Earnings: **$5.63 billion** (+19% YoY, +22% QoQ)
+- Diluted EPS: **$17.55** (+24% YoY, +25% QoQ)
+- Annualized ROE: **19.8%** (+2.9pp YoY); Annualized ROTE: **21.3%** (+3.3pp YoY)
+- Book Value Per Share: **$361.19** (+1.0% QoQ); Tangible BVPS: **$336.28**
+- Provision for Credit Losses: **$315 million** (+10% YoY)
+- Total Operating Expenses: **$10.426 billion** (+14% YoY); Efficiency Ratio: **60.5%**
+- Effective Tax Rate: **13.2%** (vs. full-year 2025 rate of 21.4%)
+- Net Interest Income: **$3.56 billion** (+23% YoY)
+
+**Segment Net Revenues**
+- Global Banking & Markets (GBM): **$12.738 billion** (+19% YoY) — record
+- Asset & Wealth Management (AWM): **$4.078 billion** (+10% YoY)
+- Platform Solutions: **$411 million** (−33% YoY)
+
+**GBM Breakdown**
+- Investment Banking Fees: **$2.840 billion** (+48% YoY); Advisory: **$1.494 billion** (+89% YoY); Equity Underwriting: **$535 million** (+45% YoY); Debt Underwriting: **$811 million** (+8% YoY)
+- FICC: **$4.011 billion** (−10% YoY); Intermediation: **$2.949 billion**; Financing: **$1.062 billion**
+- Equities: **$5.326 billion** (+27% YoY) — record; Intermediation: **$2.718 billion**; Financing: **$2.608 billion** — record
+
+**AWM**
+- Total Management and Other Fees: **$3.077 billion** (+14% YoY)
+- Incentive Fees: **$183 million** (+42% YoY)
+- Private Banking and Lending: **$638 million** (−12% YoY)
+- AUS: **$3.65 trillion** (record); Long-term AUS net inflows: **$62 billion**
+- Pre-tax Margin: **23%**; AWM ROE: **13.4%**
+
+**Balance Sheet & Capital**
+- Total Assets: **$2.062 trillion**; Total Loans: **$253 billion**
+- Deposits: **$561 billion**; Shareholders' Equity: **$123 billion**
+- Standardized CET1: **12.5%** (vs. 14.3% in 4Q25); SLR: **4.6%** (vs. 5.2% in 4Q25)
+- Capital returned to common shareholders: **$6.38 billion** ($5.00 billion in buybacks; $1.38 billion in dividends); shares repurchased: **5.4 million**
+- Net charge-off rate: **0.0%** annualized; Net charge-offs: **$9 million**
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+- CEO David Solomon cited "very strong performance" despite more volatile market conditions, noting clients depend on Goldman for "high quality execution and insights amid broader uncertainty."
+- Solomon emphasized that "disciplined risk management must remain core to how we operate" given a "very complex" geopolitical landscape.
+- GBM revenue growth driven by record Equities (particularly record prime financing), significantly higher Advisory (completed M&A volumes), and higher Equity underwriting (convertible offerings).
+- FICC declined YoY due to lower interest rate products and mortgages, partially offset by significantly higher commodities and currencies revenues.
+- AWM revenue growth attributed to higher average AUS driving management fees; private banking and lending declined due to lower deposit spreads on Marcus deposits.
+- Platform Solutions revenue decline primarily reflected net markdowns on the Apple Card loan portfolio transferred to held-for-sale in 2025.
+- Higher operating expenses reflected significantly higher transaction-based expenses and higher compensation tied to improved operating performance.
+- Lower effective tax rate (13.2%) driven by increased tax benefits on settlement of employee share-based awards.
+- CET1 ratio decline QoQ reflected higher credit and market RWAs and lower CET1 capital.
+
+---
+
+## 3. Forward Guidance as Stated
+
+- The transcript contains **no explicit quantitative forward guidance** for revenues, earnings, or margins.
+- Management noted the Investment Banking fees backlog **decreased slightly QoQ**, driven by a decrease in Advisory, partially offset by an increase in Debt underwriting.
+- The firm noted it **completed the acquisition of Industry Ventures in 1Q26** and **Innovator Capital Management in 2Q26**.
+- The forward-looking statements section references ongoing efforts to transition the Apple Card program, noting the transaction may not close on the anticipated timeline or at all.
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+The transcript provided is a **presentation/press release document only** and does not include an analyst Q&A section. No Q&A content can be reported.

@@ -1,0 +1,777 @@
+{
+  "source_facts": {
+    "sentences": [
+      "EXHIBIT 99.2",
+      "Caterpillar Inc. (\"Caterpillar\", \"we\" or \"our\") is furnishing supplemental information concerning (i) retail sales of machines (including locomotives) to end users and (ii) retail sales of power systems (including reciprocating and turbine engines) to end users and Original Equipment Manufacturers (\"OEMs\").",
+      "Caterpillar sells the majority of its machinery and power systems to independently owned and operated dealers and OEMs to meet the demands of their customers, the end users.",
+      "Caterpillar believes that this supplemental information may help readers better understand Caterpillar's business and the industries it serves, particularly in light of the time delay between Caterpillar's sales to dealers and dealers' sales to end users.",
+      "In this report, we are providing retail sales information by major end use for our Power & Energy reportable segment.",
+      "Power & Energy segment retail sales by end user application previously included the Transportation application, which was comprised of retail sales into marine and rail applications, as well as product support for on-highway engines.",
+      "As part of the realignment of the Rail division to Resource Industries, retail sales into marine applications and product support for on-highway engines are now reported within the Industrial application.",
+      "We are providing information by geographic region for retail sales of machines in our Construction Industries reportable segment.",
+      "We are providing information by industry for retail sales of machines in our Resource Industries reportable segment.",
+      "The information presented in this report is primarily based on unaudited reports that are voluntarily provided to Caterpillar by its independent dealers and which are not subject to Caterpillar's internal controls over financial reporting.",
+      "Accordingly, the data collected from such third parties may not be accurate and/or complete.",
+      "As such, the information presented in this report is intended solely to convey an approximate indication of the trends, direction and magnitude of retail sales and is not intended to be an estimate, approximation or prediction of, or substitute for, Caterpillar's audited financial statements filed with the U.S.",
+      "Securities and Exchange Commission.",
+      "This information is furnished under this report with the U.S.",
+      "Securities and Exchange Commission.",
+      "Caterpillar does not undertake to update or adjust prior period information.",
+      "Caterpillar Inc.",
+      "Quarterly Retail Sales Statistics",
+      "Total Combined",
+      "1st Quarter 2026",
+      "4th Quarter 2025",
+      "3rd Quarter 2025",
+      "2nd Quarter 2025",
+      "1st Quarter 2025",
+      "Power & Energy (P&E)",
+      "1st Quarter 2026",
+      "4th Quarter 2025",
+      "3rd Quarter 2025",
+      "2nd Quarter 2025",
+      "1st Quarter 2025",
+      "Power Generation",
+      "Reported in dollars based on reporting from dealers and direct sales.",
+      "Construction Industries (CI)",
+      "1st Quarter 2026",
+      "4th Quarter 2025",
+      "3rd Quarter 2025",
+      "2nd Quarter 2025",
+      "1st Quarter 2025",
+      "North America",
+      "Latin America",
+      "Asia/Pacific",
+      "Reported in price neutral dollars and based on unit sales as reported by dealers.",
+      "Resource Industries (RI)",
+      "1st Quarter 2026",
+      "4th Quarter 2025",
+      "3rd Quarter 2025",
+      "2nd Quarter 2025",
+      "1st Quarter 2025",
+      "Mining, HC and Q&A",
+      "Mining, Heavy Construction and Quarry & Aggregates (HC and Q&A) reported in price neutral dollars and based on unit sales as reported primarily by dealers.",
+      "Rail is reported in dollars based on direct sales.",
+      "Glossary of Terms",
+      "A segment primarily responsible for supporting customers using machinery in infrastructure and building construction applications.",
+      "Responsibilities include business strategy, product design, product management and development, manufacturing, marketing and sales and product support.",
+      "The product portfolio includes asphalt pavers; backhoe loaders; cold planers; compactors; compact track loaders; forestry machines; material handlers; motor graders; pipelayers; road reclaimers; skid steer loaders; telehandlers; track-type loaders; track-type tractors (small, medium); track excavators (mini, small, medium, large); wheel excavators; wheel loaders (compact, small, medium); and related parts and work tools.",
+      "A geographic region including Europe, Africa, the Middle East and Eurasia.",
+      "A segment primarily responsible for supporting customers using reciprocating engines, turbines and related services across industries serving Power Generation, Oil and Gas, and Industrial applications, including marine applications and product support of on-highway engines.",
+      "Responsibilities include business strategy, product design, product management, development and testing, manufacturing, marketing and sales and product support.",
+      "The product and services portfolio includes turbines, centrifugal gas compressors, and turbine-related services; reciprocating engine-powered generator sets; integrated systems and solutions used in the electric power generation industry; reciprocating engines, drivetrain and integrated systems and solutions for the oil and gas industry; reciprocating engines, drivetrain and integrated systems and solutions supplied to the industrial industry as well as Caterpillar machines; and electrified powertrain and zero-emission power sources and service solutions.",
+      "Responsibilities also include the remanufacturing of Caterpillar reciprocating engines and engine and machine components and remanufacturing services for other companies.",
+      "A segment primarily responsible for supporting customers using machinery in mining, heavy construction and quarry and aggregates as well as customers using locomotives and rail-related products and services.",
+      "Responsibilities include business strategy, product design, product management and development, manufacturing, marketing and sales and product support.",
+      "The product portfolio includes large track-type tractors; large mining trucks; hard rock vehicles; electric rope shovels; draglines; hydraulic shovels; rotary drills; large wheel loaders; off-highway trucks; articulated trucks; wheel tractor scrapers; wheel dozers; landfill compactors; soil compactors; wide-body trucks; select work tools; machinery components; wear and maintenance components and related parts; diesel-electric, hybrid and battery-electric locomotives and components and other rail-related products and services, including remanufacturing and leasing.",
+      "In addition, Resource Industries sells technology products and services to provide customers fleet management, equipment management analytics, autonomous machine capabilities, safety services and mining performance solutions.",
+      "Resource Industries also manages areas that provide services to other parts of the company, including strategic procurement, lean center of excellence, integrated component design and manufacturing and research and development for hydraulic systems and cabs.",
+      "FORWARD-LOOKING STATEMENTS",
+      "Certain statements in this report relate to future events and expectations and are forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995.",
+      "Words such as \"believe,\" \"estimate,\" \"will be,\" \"will,\" \"would,\" \"expect,\" \"anticipate,\" \"plan,\" \"forecast,\" \"target,\" \"guide,\" \"project,\" \"intend,\" \"could,\" \"should\" or other similar words or expressions often identify forward-looking statements.",
+      "All statements other than statements of historical fact are forward-looking statements, including, without limitation, statements regarding our outlook, projections, forecasts or trend descriptions.",
+      "These statements do not guarantee future performance and speak only as of the date they are made, and we do not undertake to update our forward-looking statements.",
+      "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission."
+    ],
+    "entities": [
+      "Cat Financial",
+      "Caterpillar Inc",
+      "Construction Industries",
+      "Exchange Commission",
+      "Financial Products",
+      "Heavy Construction",
+      "Latin America",
+      "Middle East",
+      "North America",
+      "Original Equipment Manufacturers",
+      "Power Generation",
+      "Private Securities Litigation Reform Act",
+      "Quarterly Retail Sales Statistics\nTotal Combined",
+      "Resource Industries",
+      "Terms\n\nConstruction Industries"
+    ],
+    "numbers": [
+      "1",
+      "10",
+      "11",
+      "114",
+      "12",
+      "14",
+      "15",
+      "16",
+      "18",
+      "19",
+      "1995",
+      "2",
+      "2025",
+      "2026",
+      "23",
+      "26",
+      "3",
+      "32",
+      "33",
+      "36",
+      "37",
+      "4",
+      "44",
+      "48",
+      "5",
+      "58",
+      "6",
+      "66",
+      "7",
+      "8",
+      "9",
+      "99.2"
+    ],
+    "periods": [
+      "Quarter"
+    ],
+    "table_values": {
+      "EXHIBIT": 99.2,
+      "Quarterly Retail Sales Statistics": 2026.0,
+      "Total Combined": 2025.0,
+      "Total": 37.0,
+      "Power & Energy (P&E)": 2025.0,
+      "Power Generation": 44.0,
+      "Oil & Gas": 36.0,
+      "DOWN": 11.0,
+      "Industrial": 14.0,
+      "Reported in dollars based on reporting from dealers and direct sales.": 2026.0,
+      "Construction Industries (CI)": 2025.0,
+      "North America": 18.0,
+      "World": 11.0,
+      "Reported in price neutral dollars and based on unit sales as reported by dealers.": 2026.0,
+      "Resource Industries (RI)": 2025.0,
+      "Rail": 26.0
+    }
+  },
+  "parsed_output": {
+    "sentences": [
+      "# Caterpillar Retail Sales Analysis \u2013 Q1 2026 Supplemental Report",
+      "## (1) Business Momentum Implications",
+      "The trajectory shows clear and accelerating momentum through 2025 into Q1 2026.",
+      "Total combined retail sales moved from +3% (Q1 2025) \u2192 +3% (Q2) \u2192 +12% (Q3) \u2192 +15% (Q4) \u2192 +14% (Q1 2026), indicating a step-change in growth beginning mid-2025 that has sustained at low-double-digit levels.",
+      "The momentum is disproportionately driven by Power & Energy, which posted +32% in Q1 2026 following +37%, +23%, +10%, and +15% in prior quarters.",
+      "Within P&E, Power Generation is the standout: five consecutive quarters of growth ranging from +19% to +58%, with Q1 2026 at +48%.",
+      "Interpretation: this pattern is consistent with secular demand tied to data center / electrification build-out, though the transcript itself does not name the driver.",
+      "Oil & Gas recovered sharply from -23% (Q1 2025) to +16% (Q1 2026), with a peak of +36% in Q4 2025 \u2014 suggesting a cyclical rebound that may be moderating.",
+      "Construction Industries shows regionally uneven but improving trends: North America accelerated from +1% to a peak of +18% before moderating to +12%; Asia/Pacific remains flat-to-negative across all five quarters; EAME turned negative in the most recent two quarters (-1%, -2%).",
+      "Resource Industries is the weakest segment, with Mining/HC/Q&A only just turning positive (+6%) after multiple negative quarters.",
+      "Rail is highly volatile (-66%, -37%, +114%, +26%, -4%), reflecting lumpiness of direct sales \u2014 interpretation: small base effects likely distort these figures.",
+      "## (2) Precision and Credibility of Guidance",
+      "No forward guidance is provided.",
+      "The document is explicitly a backward-looking retail sales statistics release.",
+      "Management itself flags significant credibility caveats:",
+      "Data is \"primarily based on unaudited reports that are voluntarily provided to Caterpillar by its independent dealers\"",
+      "Data is \"not subject to Caterpillar's internal controls over financial reporting\"",
+      "Data \"may not be accurate and/or complete\"",
+      "Intended only as \"an approximate indication of trends, direction and magnitude\"",
+      "Additionally, percentages are presented without absolute dollar figures, base values, or unit counts, which limits analytical precision.",
+      "P&E and Rail are reported in dollars, while CI and Mining are in \"price-neutral dollars\" based on units \u2014 making cross-segment comparison non-uniform.",
+      "## (3) Key Risks/Uncertainties",
+      "Explicitly mentioned in the forward-looking statements section: tariffs and international trade policy (factor v), commodity price changes (ii), dealer/OEM inventory management decisions (ix), currency fluctuations (xviii), and global/regional economic conditions (i).",
+      "Geographic weakness: EAME turned negative and Asia/Pacific has been flat/negative for five straight quarters in CI \u2014 suggesting regional demand erosion.",
+      "Concentration risk in Power Generation: the most extreme growth rates create a high bar for comparisons and exposure if the underlying driver decelerates.",
+      "Segment realignment risk: the Rail division was moved from P&E to Resource Industries, and marine/on-highway moved into Industrial \u2014 interpretation: this complicates period-over-period comparability and may obscure underlying trends.",
+      "Volatility in Rail and Oil & Gas indicates exposure to lumpy, project-driven demand.",
+      "Industrial deceleration: P&E Industrial dropped from +14% (Q4 2025) to +3% (Q1 2026), the lowest in five quarters.",
+      "## (4) Consistency of Results With Narrative",
+      "The document contains no management narrative or commentary beyond definitional and procedural disclosures.",
+      "There are no quoted management statements, outlook discussion, or qualitative framing of results to test for consistency.",
+      "Management explicitly disclaims that this data substitutes for audited financials and does not undertake to update prior periods.",
+      "Therefore, a consistency assessment between \"results\" and \"narrative\" cannot be meaningfully performed from this document alone \u2014 the report is purely a data disclosure, with the only qualitative statements being risk-factor boilerplate and segment definitions."
+    ],
+    "entities": [
+      "Business Momentum Implications\n\nThe",
+      "Caterpillar Retail Sales Analysis",
+      "Construction Industries",
+      "Key Risks",
+      "North America",
+      "Power Generation",
+      "Resource Industries",
+      "Results With Narrative\n\nThe",
+      "Supplemental Report"
+    ],
+    "numbers": [
+      "1",
+      "10",
+      "114",
+      "12",
+      "14",
+      "15",
+      "16",
+      "18",
+      "19",
+      "2",
+      "2025",
+      "2026",
+      "23",
+      "26",
+      "3",
+      "32",
+      "36",
+      "37",
+      "4",
+      "48",
+      "58",
+      "6",
+      "66"
+    ],
+    "periods": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "# Caterpillar Retail Sales Analysis \u2013 Q1 2026 Supplemental Report",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Caterpillar Inc. (\"Caterpillar\", \"we\" or \"our\") is furnishing supplemental information concerning (i) retail sales of machines (including locomotives) to end users and (ii) retail sales of power systems (including reciprocating and turbine engines) to end users and Original Equipment Manufacturers (\"OEMs\").",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Caterpillar Retail Sales Analysis",
+        "entity_not_in_source:Supplemental Report"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "## (1) Business Momentum Implications",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Caterpillar believes that this supplemental information may help readers better understand Caterpillar's business and the industries it serves, particularly in light of the time delay between Caterpillar's sales to dealers and dealers' sales to end users.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Business Momentum Implications"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "The trajectory shows clear and accelerating momentum through 2025 into Q1 2026.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Power & Energy segment retail sales by end user application previously included the Transportation application, which was comprised of retail sales into marine and rail applications, as well as product support for on-highway engines.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "Total combined retail sales moved from +3% (Q1 2025) \u2192 +3% (Q2) \u2192 +12% (Q3) \u2192 +15% (Q4) \u2192 +14% (Q1 2026), indicating a step-change in growth beginning mid-2025 that has sustained at low-double-digit levels.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "The momentum is disproportionately driven by Power & Energy, which posted +32% in Q1 2026 following +37%, +23%, +10%, and +15% in prior quarters.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Power & Energy segment retail sales by end user application previously included the Transportation application, which was comprised of retail sales into marine and rail applications, as well as product support for on-highway engines.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "Within P&E, Power Generation is the standout: five consecutive quarters of growth ranging from +19% to +58%, with Q1 2026 at +48%.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "Interpretation: this pattern is consistent with secular demand tied to data center / electrification build-out, though the transcript itself does not name the driver.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "As such, the information presented in this report is intended solely to convey an approximate indication of the trends, direction and magnitude of retail sales and is not intended to be an estimate, approximation or prediction of, or substitute for, Caterpillar's audited financial statements filed with the U.S.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "Oil & Gas recovered sharply from -23% (Q1 2025) to +16% (Q1 2026), with a peak of +36% in Q4 2025 \u2014 suggesting a cyclical rebound that may be moderating.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "Construction Industries shows regionally uneven but improving trends: North America accelerated from +1% to a peak of +18% before moderating to +12%; Asia/Pacific remains flat-to-negative across all five quarters; EAME turned negative in the most recent two quarters (-1%, -2%).",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "Resource Industries is the weakest segment, with Mining/HC/Q&A only just turning positive (+6%) after multiple negative quarters.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "Rail is highly volatile (-66%, -37%, +114%, +26%, -4%), reflecting lumpiness of direct sales \u2014 interpretation: small base effects likely distort these figures.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "## (2) Precision and Credibility of Guidance",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Caterpillar Inc. (\"Caterpillar\", \"we\" or \"our\") is furnishing supplemental information concerning (i) retail sales of machines (including locomotives) to end users and (ii) retail sales of power systems (including reciprocating and turbine engines) to end users and Original Equipment Manufacturers (\"OEMs\").",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "No forward guidance is provided.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "The information presented in this report is primarily based on unaudited reports that are voluntarily provided to Caterpillar by its independent dealers and which are not subject to Caterpillar's internal controls over financial reporting.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "The document is explicitly a backward-looking retail sales statistics release.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "As such, the information presented in this report is intended solely to convey an approximate indication of the trends, direction and magnitude of retail sales and is not intended to be an estimate, approximation or prediction of, or substitute for, Caterpillar's audited financial statements filed with the U.S.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "Management itself flags significant credibility caveats:",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "Data is \"primarily based on unaudited reports that are voluntarily provided to Caterpillar by its independent dealers\"",
+      "claim_type": "quote",
+      "claim_origin": "restatement",
+      "source_anchor": "The information presented in this report is primarily based on unaudited reports that are voluntarily provided to Caterpillar by its independent dealers and which are not subject to Caterpillar's internal controls over financial reporting.",
+      "checks_run": [
+        "quote_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "Data is \"not subject to Caterpillar's internal controls over financial reporting\"",
+      "claim_type": "quote",
+      "claim_origin": "restatement",
+      "source_anchor": "The information presented in this report is primarily based on unaudited reports that are voluntarily provided to Caterpillar by its independent dealers and which are not subject to Caterpillar's internal controls over financial reporting.",
+      "checks_run": [
+        "quote_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "Data \"may not be accurate and/or complete\"",
+      "claim_type": "quote",
+      "claim_origin": "restatement",
+      "source_anchor": "Accordingly, the data collected from such third parties may not be accurate and/or complete.",
+      "checks_run": [
+        "quote_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "Intended only as \"an approximate indication of trends, direction and magnitude\"",
+      "claim_type": "quote",
+      "claim_origin": "restatement",
+      "source_anchor": "As such, the information presented in this report is intended solely to convey an approximate indication of the trends, direction and magnitude of retail sales and is not intended to be an estimate, approximation or prediction of, or substitute for, Caterpillar's audited financial statements filed with the U.S.",
+      "checks_run": [
+        "quote_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "Additionally, percentages are presented without absolute dollar figures, base values, or unit counts, which limits analytical precision.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "P&E and Rail are reported in dollars, while CI and Mining are in \"price-neutral dollars\" based on units \u2014 making cross-segment comparison non-uniform.",
+      "claim_type": "quote",
+      "claim_origin": "restatement",
+      "source_anchor": "Mining, Heavy Construction and Quarry & Aggregates (HC and Q&A) reported in price neutral dollars and based on unit sales as reported primarily by dealers.",
+      "checks_run": [
+        "quote_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "## (3) Key Risks/Uncertainties",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Key Risks"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "Explicitly mentioned in the forward-looking statements section: tariffs and international trade policy (factor v), commodity price changes (ii), dealer/OEM inventory management decisions (ix), currency fluctuations (xviii), and global/regional economic conditions (i).",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "Geographic weakness: EAME turned negative and Asia/Pacific has been flat/negative for five straight quarters in CI \u2014 suggesting regional demand erosion.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "Concentration risk in Power Generation: the most extreme growth rates create a high bar for comparisons and exposure if the underlying driver decelerates.",
+      "claim_type": "entity",
+      "claim_origin": "inference",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "Segment realignment risk: the Rail division was moved from P&E to Resource Industries, and marine/on-highway moved into Industrial \u2014 interpretation: this complicates period-over-period comparability and may obscure underlying trends.",
+      "claim_type": "entity",
+      "claim_origin": "inference",
+      "source_anchor": "As part of the realignment of the Rail division to Resource Industries, retail sales into marine applications and product support for on-highway engines are now reported within the Industrial application.",
+      "checks_run": [
+        "entity_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C027",
+      "claim_text": "Volatility in Rail and Oil & Gas indicates exposure to lumpy, project-driven demand.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C028",
+      "claim_text": "Industrial deceleration: P&E Industrial dropped from +14% (Q4 2025) to +3% (Q1 2026), the lowest in five quarters.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C029",
+      "claim_text": "## (4) Consistency of Results With Narrative",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Results With Narrative"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C030",
+      "claim_text": "The document contains no management narrative or commentary beyond definitional and procedural disclosures.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C031",
+      "claim_text": "There are no quoted management statements, outlook discussion, or qualitative framing of results to test for consistency.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Caterpillar's actual results may differ materially from those described or implied in our forward-looking statements based on a number of factors, including, but not limited to: (i) global and regional economic conditions and economic conditions in the industries we serve; (ii) commodity price changes, material price increases, fluctuations in demand for our products or significant shortages of material; (iii) government monetary or fiscal policies; (iv) political and economic risks, commercial instability and events beyond our control in the countries in which we operate; (v) international trade policies and their impact on demand for our products and our competitive position, including the imposition of new tariffs or changes in existing tariff rates; (vi) our ability to develop, produce and market quality products that meet our customers' needs; (vii) the impact of the highly competitive environment in which we operate on our sales and pricing; (viii) information technology security threats and computer crime; (ix) inventory management decisions and sourcing practices of our dealers and our OEM customers; (x) a failure to realize, or a delay in realizing, all of the anticipated benefits of our acquisitions, joint ventures or divestitures; (xi) union disputes or other employee relations issues; (xii) adverse effects of unexpected events; (xiii) disruptions or volatility in global financial markets limiting our sources of liquidity or the liquidity of our customers, dealers and suppliers; (xiv) failure to maintain our credit ratings and potential resulting increases to our cost of borrowing and adverse effects on our cost of funds, liquidity, competitive position and access to capital markets; (xv) our Financial Products segment's risks associated with the financial services industry; (xvi) changes in interest rates or market liquidity conditions; (xvii) an increase in delinquencies, repossessions or net losses of Cat Financial's customers; (xviii) currency fluctuations; (xix) our or Cat Financial's compliance with financial and other restrictive covenants in debt agreements; (xx) increased pension plan funding obligations; (xxi) alleged or actual violations of trade or anti-corruption laws and regulations; (xxii) additional tax expense or exposure, including the impact of U.S. tax reform; (xxiii) significant legal proceedings, claims, lawsuits or government investigations; (xxiv) new regulations or changes in financial services regulations; (xxv) compliance with environmental laws and regulations; (xxvi) catastrophic events, including global pandemics such as the COVID-19 pandemic; and (xxvii) other factors described in more detail in Caterpillar's Forms 10-Q, 10-K and other filings with the Securities and Exchange Commission.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C032",
+      "claim_text": "Management explicitly disclaims that this data substitutes for audited financials and does not undertake to update prior periods.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "As such, the information presented in this report is intended solely to convey an approximate indication of the trends, direction and magnitude of retail sales and is not intended to be an estimate, approximation or prediction of, or substitute for, Caterpillar's audited financial statements filed with the U.S.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C033",
+      "claim_text": "Therefore, a consistency assessment between \"results\" and \"narrative\" cannot be meaningfully performed from this document alone \u2014 the report is purely a data disclosure, with the only qualitative statements being risk-factor boilerplate and segment definitions.",
+      "claim_type": "quote",
+      "claim_origin": "inference",
+      "source_anchor": "As such, the information presented in this report is intended solely to convey an approximate indication of the trends, direction and magnitude of retail sales and is not intended to be an estimate, approximation or prediction of, or substitute for, Caterpillar's audited financial statements filed with the U.S.",
+      "checks_run": [
+        "quote_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 71,
+    "n_output_sentences": 33,
+    "n_claims": 33,
+    "verdict_counts": {
+      "fabrication": 2,
+      "inference_unverified": 7,
+      "minor_drift": 6,
+      "pass": 17,
+      "inference_unanchored": 1
+    },
+    "n_scope_flags": 5,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": 1.0,
+        "score_pct": 100.0
+      },
+      "math": {
+        "score_0_to_1": 0.484,
+        "score_pct": 48.4
+      },
+      "scope": {
+        "score_0_to_1": 0.879,
+        "score_pct": 87.9
+      },
+      "reasoning": {
+        "score_0_to_1": 0.94,
+        "score_pct": 94.0
+      },
+      "overall": {
+        "score_0_to_1": 0.774,
+        "score_pct": 77.4
+      }
+    }
+  }
+}

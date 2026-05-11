@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-armour"
+version = "0.1.0"
+description = "Deterministic verification layer for AI-generated financial analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [{ name = "Project Armour" }]
+keywords = ["llm", "verification", "finance", "audit", "compliance", "hallucination"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Financial and Insurance Industry",
+]
+dependencies = [
+  "openai>=1.30.0",
+  "anthropic>=0.28.0",
+  "requests>=2.31.0",
+  "beautifulsoup4>=4.12.0",
+  "pdfplumber>=0.10.0",
+  "python-dotenv>=1.0.0",
+  "fastapi>=0.111.0",
+  "uvicorn[standard]>=0.30.0",
+  "pydantic>=2.7.0",
+  "jinja2>=3.1.0",
+]
+
+[project.optional-dependencies]
+nlp = [
+  "spacy>=3.7.0",
+  "sentence-transformers>=2.2.0",
+]
+
+[project.scripts]
+armour = "armour.cli:main"
+
+[tool.setuptools]
+package-dir = { "armour" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["*"]

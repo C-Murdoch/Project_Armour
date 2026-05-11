@@ -1,0 +1,31 @@
+Structured Summary – Broadcom Inc. FY26 Q1 Earnings Call Transcript (Grounded solely in provided text)
+
+1. Reported Financial Figures (exact numbers as stated)
+• Q1 FY26 net revenue: $19,311 million, up 29 percent year-over-year.  
+• GAAP net income: $7,349 million; GAAP diluted EPS: $1.50.  
+• Non-GAAP net income: $10,185 million; Non-GAAP diluted EPS: $2.05.  
+• Adjusted EBITDA: $13,128 million, representing 68 percent of revenue.  
+• Cash from operations: $8,260 million.  
+• Capital expenditures: $250 million.  
+• Free cash flow: $8,010 million, equal to 41 percent of revenue.  
+• Segment revenue: Semiconductor solutions $12,515 million (+52 percent YoY); Infrastructure software $6,796 million (+1 percent YoY).  
+• Q1 AI revenue: $8.4 billion, up 106 percent year-over-year.  
+• Cash and cash equivalents at quarter-end: $14,174 million (vs. $16,178 million prior quarter-end).  
+• Capital returned in Q1: $10.9 billion (cash dividends $3.1 billion; share repurchases $7.8 billion).  
+• Quarterly common stock dividend declared and paid: $0.65 per share, totaling $3,086 million.  
+• New share repurchase authorization: up to $10 billion through December 31, 2026.
+
+2. Management’s Stated Drivers and Commentary
+• CEO Hock Tan: “Broadcom achieved record first quarter revenue on continued strength in AI semiconductor solutions. Q1 AI revenue of $8.4 billion grew 106% year-over-year, above our forecast, driven by robust demand for custom AI accelerators and AI networking.”  
+• Tan added: “Our AI revenue growth is accelerating, and we expect AI semiconductor revenue to be $10.7 billion in Q2.”  
+• CFO Kirsten Spears: “Consolidated revenue grew 29% year-over-year to a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue.”  
+• Spears on capital return: “Consistent with our commitment to return excess cash to shareholders, we returned $10.9 billion in the first quarter through $3.1 billion of cash dividends and $7.8 billion of stock repurchases.”
+
+3. Forward Guidance (exact language/figures)
+• “Second quarter fiscal year 2026 revenue guidance of approximately $22.0 billion, an increase of 47 percent from the prior year period.”  
+• “Second quarter fiscal year 2026 Adjusted EBITDA guidance of approximately 68 percent of projected revenue.”  
+• CEO expectation: “We expect AI semiconductor revenue to be $10.7 billion in Q2.”  
+• Guidance caveat: “The guidance provided above is only an estimate … Actual results will vary from the guidance and the variations may be material.”
+
+4. Analyst Q&A Themes
+The supplied transcript contains the prepared press release only; no analyst question-and-answer segment was included. Consequently, no analyst Q&A themes are available to summarize.

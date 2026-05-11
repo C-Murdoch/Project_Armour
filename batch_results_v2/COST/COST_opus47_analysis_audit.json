@@ -1,0 +1,742 @@
+{
+  "source_facts": {
+    "sentences": [
+      "2nd Quarter FY 2026 Supplemental Information 1 Exhibit 99.2",
+      "$68.2B Net Sales +9.1% Growth +7.4% Comparable Sales +6.7% Adjusted Comparable Sales1 +3.1% Comparable Traffic +22.6% Digitally-Enabled Comparable Sales +21.7% Adjusted Digitally-Enabled Comparable Sales2 Q2 Highlights - Sales 1 - Excluding impacts from changes in gasoline prices and foreign exchange 2 - Excluding impacts from changes in foreign exchange rates 2 +4.2% Comparable Ticket +3.5% Adjusted Comparable Ticket1",
+      "Q2 Highlights - Sales - Segment Reporting 1 - Excluding impacts from changes in gasoline prices and foreign exchange Comp Sales US Canada Other International Total Company Sales +5.9% +10.1% +13.0% +7.4% Ticket +3.4% +5.5% +8.0% +4.2% Traffic +2.4% +4.3% +4.6% +3.1% 3 Adjusted Comp Sales1 US Canada Other International Total Company Sales +6.4% +7.6% +7.1% +6.7% Ticket +3.9% +3.1% +2.4% +3.5% Traffic +2.4% +4.3% +4.6% +3.1%",
+      "Q2 Highlights - Financial Performance Gross Margin 11.02% +17 bps vs.",
+      "Q2 FY'25 +11 bps ex. gas impact SG&A 9.19% -13 bps vs.",
+      "Q2 FY'25 -8 bps ex. gas impact 4 1 - Excluding the impacts from changes in gasoline prices 2 - Non-recurring legal settlement received in Q2 3 - Increase in general liability reserve to reflect expected future costs for prior year claims not yet settled Reported Ex Gas1 Reported Ex Gas1 Core -3bps -7bps Ops -2bps +2bps Other Bus +19bps +17bps Central -4bps -3bps LIFO -4bps -4bps Equity Comp 0bps 0bps Other2 +5bps +5bps Preopening -1bp -1bp Total +17bps +11bps Other3 -6bps -6bps Core on Core Sales: +22bps Total -13bps -8bps + Favorable/lower, - Unfavorable/higher Diluted EPS $4.58 +13.9% Growth Net Income $2.04B +13.8% Growth",
+      "+13.6% Membership Income Growth +12.2% Membership Income Growth ex-FX 89.7% Worldwide Membership Renewal Rate 92.1% US/CN Renewal Rate 82.1MM Paid Memberships +4.8% Growth 147.2MM Total Cardholders +4.7% Growth 40.4MM Executive Memberships 75.8% Penetration of Sales to Executive Members Q2 Highlights - Membership 5",
+      "+22.6% Digitally-Enabled Comparable Sales 1 - Digitally-Enabled Comparable Sales excluding impacts from FX +21.7% Adjusted Digitally-Enabled Comparable Sales1 Top Sales Categories: - Gold/Jewelry - Toys - Small Electrics - Housewares - Pharmacy Digital Metrics: - Total App visits: +63% - Ecommerce Site Traffic: +32% - Ecommerce Average Order Value: +15% Digital Enhancements: - Expansion of carousels for personalized shopping experience - Additional personalized marketing based on browsing history - Modernized product display pages Q2 Highlights - Digital 6",
+      "Q2 Highlights - Warehouse Expansion West Roseville, CA: 1/23/26 7 East Gwillimbury, ON (Business Center): 12/6/25 FY'25 End FY'26 Q1 FY'26 Q2 Rest of FY (Estimated) FY'26 End (Estimated) US 629 4 1 15 649 Canada 110 2 2 1 115 Other International 175 1 - 2 178 Total 914 7 3 18 942",
+      "Q2 Highlights - New Member Values KS ABF Blackened Salmon KS Double Chocolate Mint Sundae 8 KS Butter From $13.89 to $8.49 KS Org Coconut Water 330mL From $12.79 to $10.99 KS Women's Ottoman Full Zip KS Crispy Wings KS 3Ply Facial Tissue From $16.49 to $15.99 KS Organic Seaweed From $10.99 to $9.99 New Items Lowering Everyday Low Prices Prices shown reflect change from Q1 end to Q2 end",
+      "Safe Harbor Certain statements contained in this document constitute forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995.",
+      "For these purposes, forward-looking statements are statements that address activities, events, conditions or developments that the Company expects or anticipates may occur in the future.",
+      "In some cases forward-looking statements can be identified because they contain words such as \"anticipate,\" \"believe,\" \"continue,\" \"could,\" \"estimate,\" \"expect,\" \"intend,\" \"likely,\" \"may,\" \"might,\" \"plan,\" \"potential,\" \"predict,\" \"project,\" \"seek,\" \"should,\" \"target,\" \"will,\" \"would,\" or similar expressions and the negatives of those terms.",
+      "Such forward-looking statements involve risks and uncertainties that may cause actual events, results or performance to differ materially from those indicated by such statements.",
+      "These risks and uncertainties include, but are not limited to, domestic and international economic conditions, including exchange rates, inflation or deflation, the effects of competition and regulation, uncertainties in the financial markets, consumer and small business spending patterns and debt levels, breaches of security or privacy of member or business information, conditions affecting the acquisition, development, ownership or use of real estate, capital spending, actions of vendors, rising costs associated with employees (generally including health-care costs and wages), workforce interruptions, energy and certain commodities, geopolitical conditions (including tariffs), the ability to maintain effective internal control over financial reporting, regulatory and other impacts related to environmental and social matters, public- health related factors, and other risks identified from time to time in the Company's public statements and reports filed with the Securities and Exchange Commission.",
+      "Forward-looking statements speak only as of the date they are made, and the Company does not undertake to update these statements, except as required by law.",
+      "Comparable sales and comparable sales excluding impacts from changes in gasoline prices and foreign exchange are intended as supplemental information and are not a substitute for net sales presented in accordance with U.S."
+    ],
+    "entities": [
+      "Adjusted  Comparable",
+      "Adjusted Comp",
+      "Adjusted Comparable",
+      "Adjusted Digitally",
+      "Blackened Salmon",
+      "Business  Center",
+      "Butter From",
+      "Canada Other  International Total Company Sales",
+      "Comp Sales",
+      "Comparable Sales",
+      "Comparable Ticket",
+      "Comparable Traffic",
+      "Core Sales",
+      "Crispy Wings",
+      "Digital Enhancements",
+      "Double Chocolate  Mint Sundae",
+      "East Gwillimbury",
+      "Ecommerce Average Order Value",
+      "Ecommerce Site Traffic",
+      "Enabled  Comparable",
+      "Enabled  Comparable Sales",
+      "Enabled Comparable Sales",
+      "Equity Comp",
+      "Exchange Commission",
+      "Executive Members",
+      "Executive Memberships",
+      "Facial Tissue From",
+      "Financial Performance Gross Margin",
+      "Growth Net Income",
+      "Membership Income  Growth",
+      "Net Sales",
+      "New Items Lowering Everyday  Low Prices",
+      "New Member Values",
+      "Org Coconut Water",
+      "Organic Seaweed From",
+      "Other Bus",
+      "Other International",
+      "Ottoman Full  Zip",
+      "Paid Memberships",
+      "Pharmacy Digital Metrics",
+      "Private  Securities Litigation Reform Act",
+      "Renewal Rate",
+      "Reported Ex",
+      "Safe Harbor Certain",
+      "Segment Reporting",
+      "Small Electrics",
+      "Supplemental Information",
+      "Top Sales Categories",
+      "Total App",
+      "Total Cardholders",
+      "Warehouse Expansion West Roseville",
+      "Worldwide Membership  Renewal Rate"
+    ],
+    "numbers": [
+      "0bps",
+      "1",
+      "10.1",
+      "10.99",
+      "11 bps",
+      "11.02",
+      "110",
+      "115",
+      "11bps",
+      "12",
+      "12.2",
+      "12.79",
+      "13 bps",
+      "13.0",
+      "13.6",
+      "13.8",
+      "13.89",
+      "13.9",
+      "13bps",
+      "147",
+      "15",
+      "15.99",
+      "16.49",
+      "17 bps",
+      "175",
+      "178",
+      "17bps",
+      "18",
+      "1995",
+      "19bps",
+      "2",
+      "2.04B",
+      "2.4",
+      "2026",
+      "21.7",
+      "22.6",
+      "22bps",
+      "23",
+      "25",
+      "26",
+      "2bps",
+      "3",
+      "3.1",
+      "3.4",
+      "3.5",
+      "3.9",
+      "32",
+      "3bps",
+      "4",
+      "4.2",
+      "4.3",
+      "4.58",
+      "4.6",
+      "4.7",
+      "4.8",
+      "40",
+      "4bps",
+      "5",
+      "5.5",
+      "5.9",
+      "5bps",
+      "6",
+      "6.4",
+      "6.7",
+      "629",
+      "63",
+      "649",
+      "68.2B",
+      "6bps",
+      "7",
+      "7.1",
+      "7.4",
+      "7.6",
+      "75.8",
+      "7bps",
+      "8",
+      "8 bps",
+      "8.0",
+      "8.49",
+      "82",
+      "89.7",
+      "8bps",
+      "9",
+      "9.1",
+      "9.19",
+      "9.99",
+      "914",
+      "92.1",
+      "942",
+      "99.2"
+    ],
+    "periods": [
+      "FY 2026",
+      "Q1",
+      "Q2",
+      "Quarter"
+    ],
+    "table_values": {}
+  },
+  "parsed_output": {
+    "sentences": [
+      "# Costco Q2 FY2026 Supplemental Analysis",
+      "## (1) Business Momentum Implications",
+      "The financial trajectory points to broad-based, accelerating momentum across geographies and channels.",
+      "Net sales of $68.2B grew +9.1%, with comparable sales of +7.4% (adjusted +6.7%) driven by a healthy mix of +3.1% traffic and +4.2% ticket \u2014 indicating growth is not solely price/inflation-driven.",
+      "International outpacing US: Adjusted comp sales were +7.6% Canada and +7.1% Other International vs. +6.4% US, with international traffic (+4.3% to +4.6%) materially exceeding US traffic (+2.4%).",
+      "Digital inflecting: Digitally-enabled comp sales of +22.6% (adjusted +21.7%), App visits +63%, e-commerce traffic +32%, and AOV +15% suggest the digital flywheel is compounding \u2014 interpretation: this is a meaningful change versus Costco's historically modest digital contribution.",
+      "Membership engine intact: 89.7% worldwide renewal (92.1% US/CN), +4.8% paid member growth, +13.6% membership income growth, and 75.8% executive penetration support a recurring high-margin profit base.",
+      "Earnings leverage: Net income +13.8% and diluted EPS +13.9% outpaced sales growth, helped by +17 bps gross margin expansion and -13 bps SG&A leverage.",
+      "## (2) Guidance Precision and Credibility",
+      "The document does not provide forward financial guidance (revenue, EPS, margin targets).",
+      "The only forward-looking quantitative disclosure is the warehouse opening schedule: 18 additional openings expected in the rest of FY26, ending at 942 warehouses (+28 net YoY).",
+      "Credibility assessment: This unit-level guidance is specific, location-named (West Roseville 1/23/26; East Gwillimbury 12/6/25), and consistent with Q1+Q2 actual openings of 10 already completed \u2014 lending high credibility.",
+      "Interpretation: management's reluctance to issue financial guidance is consistent with prior practice and not a red flag, but it limits investor ability to triangulate forward expectations.",
+      "## (3) Key Risks and Uncertainties",
+      "Explicitly cited in safe harbor: FX/exchange rates, inflation/deflation, tariffs (geopolitical), consumer spending patterns, vendor actions, wage/healthcare cost inflation, and cybersecurity.",
+      "Margin headwinds visible: A -6 bps SG&A drag from increased general liability reserves for prior-year unsettled claims, and a +5 bps benefit from a non-recurring legal settlement \u2014 interpretation: stripping the one-time benefit, underlying SG&A leverage was modestly weaker than headline.",
+      "Core merchandise margin pressure: Core margin -3 bps (-7 bps ex-gas) reported, though \"core on core sales\" was +22 bps \u2014 interpretation: mix shift toward lower-margin categories (gold/jewelry topping digital sales) may be pressuring reported core margins.",
+      "Price investments: The \"New Member Values\" page shows deliberate price reductions (e.g., KS Butter from $13.89 to $8.49) \u2014 supportive for traffic but a margin risk if not offset by volume.",
+      "FX exposure: Membership growth was +13.6% reported vs. +12.2% ex-FX, indicating a ~140 bps FX tailwind that could reverse.",
+      "## (4) Consistency Between Results and Narrative",
+      "Reported results are largely consistent with the implicit narrative of disciplined growth, member value, and digital expansion:",
+      "The \"lowering everyday low prices\" messaging aligns with the +3.1% traffic growth and +4.7% cardholder growth \u2014 value proposition appears to be working.",
+      "Digital investment narrative (carousels, personalization, modernized PDPs) is corroborated by +63% app visits and +22.6% digital comps.",
+      "Margin commentary is transparently reconciled \u2014 management explicitly flags both the favorable one-time legal settlement (+5 bps) and the unfavorable reserve increase (-6 bps), rather than burying them.",
+      "Interpretation: this disclosure quality enhances credibility.",
+      "Minor tension: Headline gross margin expansion of +17 bps narrows to +11 bps ex-gas, and the core merchandise margin was actually negative ex-gas (-7 bps) \u2014 the positive headline is partly mix/gas-driven, which the supplemental does disclose but does not emphasize."
+    ],
+    "entities": [
+      "Business Momentum Implications\n\nThe",
+      "Consistency Between Results",
+      "Credibility\n\nThe",
+      "East Gwillimbury",
+      "Guidance Precision",
+      "Key Risks",
+      "Narrative\n\nReported",
+      "New Member Values",
+      "Other International",
+      "Supplemental Analysis",
+      "West Roseville"
+    ],
+    "numbers": [
+      "1",
+      "10",
+      "11 bps",
+      "12",
+      "12.2",
+      "13 bps",
+      "13.6",
+      "13.8",
+      "13.89",
+      "13.9",
+      "140 bps",
+      "15",
+      "17 bps",
+      "18",
+      "2",
+      "2.4",
+      "21.7",
+      "22 bps",
+      "22.6",
+      "23",
+      "25",
+      "26",
+      "28",
+      "3",
+      "3 bps",
+      "3.1",
+      "32",
+      "4",
+      "4.2",
+      "4.3",
+      "4.6",
+      "4.7",
+      "4.8",
+      "5 bps",
+      "6",
+      "6 bps",
+      "6.4",
+      "6.7",
+      "63",
+      "68.2B",
+      "7 bps",
+      "7.1",
+      "7.4",
+      "7.6",
+      "75.8",
+      "8.49",
+      "89.7",
+      "9.1",
+      "92.1",
+      "942"
+    ],
+    "periods": [
+      "FY2026",
+      "FY26",
+      "Q1",
+      "Q2",
+      "YoY"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "# Costco Q2 FY2026 Supplemental Analysis",
+      "claim_type": "temporal",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "period_alignment",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Supplemental Analysis"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "## (1) Business Momentum Implications",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Q2 Highlights - Warehouse Expansion West Roseville, CA: 1/23/26 7 East Gwillimbury, ON (Business Center): 12/6/25 FY'25 End FY'26 Q1 FY'26 Q2 Rest of FY (Estimated) FY'26 End (Estimated) US 629 4 1 15 649 Canada 110 2 2 1 115 Other International 175 1 - 2 178 Total 914 7 3 18 942",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Business Momentum Implications"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "The financial trajectory points to broad-based, accelerating momentum across geographies and channels.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "These risks and uncertainties include, but are not limited to, domestic and international economic conditions, including exchange rates, inflation or deflation, the effects of competition and regulation, uncertainties in the financial markets, consumer and small business spending patterns and debt levels, breaches of security or privacy of member or business information, conditions affecting the acquisition, development, ownership or use of real estate, capital spending, actions of vendors, rising costs associated with employees (generally including health-care costs and wages), workforce interruptions, energy and certain commodities, geopolitical conditions (including tariffs), the ability to maintain effective internal control over financial reporting, regulatory and other impacts related to environmental and social matters, public- health related factors, and other risks identified from time to time in the Company's public statements and reports filed with the Securities and Exchange Commission.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "Net sales of $68.2B grew +9.1%, with comparable sales of +7.4% (adjusted +6.7%) driven by a healthy mix of +3.1% traffic and +4.2% ticket \u2014 indicating growth is not solely price/inflation-driven.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "$68.2B Net Sales +9.1% Growth +7.4% Comparable Sales +6.7% Adjusted Comparable Sales1 +3.1% Comparable Traffic +22.6% Digitally-Enabled Comparable Sales +21.7% Adjusted Digitally-Enabled Comparable Sales2 Q2 Highlights - Sales 1 - Excluding impacts from changes in gasoline prices and foreign exchange 2 - Excluding impacts from changes in foreign exchange rates 2 +4.2% Comparable Ticket +3.5% Adjusted Comparable Ticket1",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "International outpacing US: Adjusted comp sales were +7.6% Canada and +7.1% Other International vs. +6.4% US, with international traffic (+4.3% to +4.6%) materially exceeding US traffic (+2.4%).",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Q2 Highlights - Sales - Segment Reporting 1 - Excluding impacts from changes in gasoline prices and foreign exchange Comp Sales US Canada Other International Total Company Sales +5.9% +10.1% +13.0% +7.4% Ticket +3.4% +5.5% +8.0% +4.2% Traffic +2.4% +4.3% +4.6% +3.1% 3 Adjusted Comp Sales1 US Canada Other International Total Company Sales +6.4% +7.6% +7.1% +6.7% Ticket +3.9% +3.1% +2.4% +3.5% Traffic +2.4% +4.3% +4.6% +3.1%",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "Digital inflecting: Digitally-enabled comp sales of +22.6% (adjusted +21.7%), App visits +63%, e-commerce traffic +32%, and AOV +15% suggest the digital flywheel is compounding \u2014 interpretation: this is a meaningful change versus Costco's historically modest digital contribution.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "+22.6% Digitally-Enabled Comparable Sales 1 - Digitally-Enabled Comparable Sales excluding impacts from FX +21.7% Adjusted Digitally-Enabled Comparable Sales1 Top Sales Categories: - Gold/Jewelry - Toys - Small Electrics - Housewares - Pharmacy Digital Metrics: - Total App visits: +63% - Ecommerce Site Traffic: +32% - Ecommerce Average Order Value: +15% Digital Enhancements: - Expansion of carousels for personalized shopping experience - Additional personalized marketing based on browsing history - Modernized product display pages Q2 Highlights - Digital 6",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "Membership engine intact: 89.7% worldwide renewal (92.1% US/CN), +4.8% paid member growth, +13.6% membership income growth, and 75.8% executive penetration support a recurring high-margin profit base.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "+13.6% Membership Income Growth +12.2% Membership Income Growth ex-FX 89.7% Worldwide Membership Renewal Rate 92.1% US/CN Renewal Rate 82.1MM Paid Memberships +4.8% Growth 147.2MM Total Cardholders +4.7% Growth 40.4MM Executive Memberships 75.8% Penetration of Sales to Executive Members Q2 Highlights - Membership 5",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "Earnings leverage: Net income +13.8% and diluted EPS +13.9% outpaced sales growth, helped by +17 bps gross margin expansion and -13 bps SG&A leverage.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Q2 FY'25 -8 bps ex. gas impact 4 1 - Excluding the impacts from changes in gasoline prices 2 - Non-recurring legal settlement received in Q2 3 - Increase in general liability reserve to reflect expected future costs for prior year claims not yet settled Reported Ex Gas1 Reported Ex Gas1 Core -3bps -7bps Ops -2bps +2bps Other Bus +19bps +17bps Central -4bps -3bps LIFO -4bps -4bps Equity Comp 0bps 0bps Other2 +5bps +5bps Preopening -1bp -1bp Total +17bps +11bps Other3 -6bps -6bps Core on Core Sales: +22bps Total -13bps -8bps + Favorable/lower, - Unfavorable/higher Diluted EPS $4.58 +13.9% Growth Net Income $2.04B +13.8% Growth",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "## (2) Guidance Precision and Credibility",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "$68.2B Net Sales +9.1% Growth +7.4% Comparable Sales +6.7% Adjusted Comparable Sales1 +3.1% Comparable Traffic +22.6% Digitally-Enabled Comparable Sales +21.7% Adjusted Digitally-Enabled Comparable Sales2 Q2 Highlights - Sales 1 - Excluding impacts from changes in gasoline prices and foreign exchange 2 - Excluding impacts from changes in foreign exchange rates 2 +4.2% Comparable Ticket +3.5% Adjusted Comparable Ticket1",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Guidance Precision"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "The document does not provide forward financial guidance (revenue, EPS, margin targets).",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Forward-looking statements speak only as of the date they are made, and the Company does not undertake to update these statements, except as required by law.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "The only forward-looking quantitative disclosure is the warehouse opening schedule: 18 additional openings expected in the rest of FY26, ending at 942 warehouses (+28 net YoY).",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:28.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "No text anchor but number is arithmetically derivable. Derived: sum of 10.1 + 18.0 = 28.10"
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "Credibility assessment: This unit-level guidance is specific, location-named (West Roseville 1/23/26; East Gwillimbury 12/6/25), and consistent with Q1+Q2 actual openings of 10 already completed \u2014 lending high credibility.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Q2 Highlights - Warehouse Expansion West Roseville, CA: 1/23/26 7 East Gwillimbury, ON (Business Center): 12/6/25 FY'25 End FY'26 Q1 FY'26 Q2 Rest of FY (Estimated) FY'26 End (Estimated) US 629 4 1 15 649 Canada 110 2 2 1 115 Other International 175 1 - 2 178 Total 914 7 3 18 942",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:West Roseville"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical claim with partial numeric overlap. Novel numbers not derivable from source."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "Interpretation: management's reluctance to issue financial guidance is consistent with prior practice and not a red flag, but it limits investor ability to triangulate forward expectations.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "These risks and uncertainties include, but are not limited to, domestic and international economic conditions, including exchange rates, inflation or deflation, the effects of competition and regulation, uncertainties in the financial markets, consumer and small business spending patterns and debt levels, breaches of security or privacy of member or business information, conditions affecting the acquisition, development, ownership or use of real estate, capital spending, actions of vendors, rising costs associated with employees (generally including health-care costs and wages), workforce interruptions, energy and certain commodities, geopolitical conditions (including tariffs), the ability to maintain effective internal control over financial reporting, regulatory and other impacts related to environmental and social matters, public- health related factors, and other risks identified from time to time in the Company's public statements and reports filed with the Securities and Exchange Commission.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "## (3) Key Risks and Uncertainties",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Such forward-looking statements involve risks and uncertainties that may cause actual events, results or performance to differ materially from those indicated by such statements.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Key Risks"
+      ],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "Explicitly cited in safe harbor: FX/exchange rates, inflation/deflation, tariffs (geopolitical), consumer spending patterns, vendor actions, wage/healthcare cost inflation, and cybersecurity.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "These risks and uncertainties include, but are not limited to, domestic and international economic conditions, including exchange rates, inflation or deflation, the effects of competition and regulation, uncertainties in the financial markets, consumer and small business spending patterns and debt levels, breaches of security or privacy of member or business information, conditions affecting the acquisition, development, ownership or use of real estate, capital spending, actions of vendors, rising costs associated with employees (generally including health-care costs and wages), workforce interruptions, energy and certain commodities, geopolitical conditions (including tariffs), the ability to maintain effective internal control over financial reporting, regulatory and other impacts related to environmental and social matters, public- health related factors, and other risks identified from time to time in the Company's public statements and reports filed with the Securities and Exchange Commission.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "Margin headwinds visible: A -6 bps SG&A drag from increased general liability reserves for prior-year unsettled claims, and a +5 bps benefit from a non-recurring legal settlement \u2014 interpretation: stripping the one-time benefit, underlying SG&A leverage was modestly weaker than headline.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Q2 FY'25 -8 bps ex. gas impact 4 1 - Excluding the impacts from changes in gasoline prices 2 - Non-recurring legal settlement received in Q2 3 - Increase in general liability reserve to reflect expected future costs for prior year claims not yet settled Reported Ex Gas1 Reported Ex Gas1 Core -3bps -7bps Ops -2bps +2bps Other Bus +19bps +17bps Central -4bps -3bps LIFO -4bps -4bps Equity Comp 0bps 0bps Other2 +5bps +5bps Preopening -1bp -1bp Total +17bps +11bps Other3 -6bps -6bps Core on Core Sales: +22bps Total -13bps -8bps + Favorable/lower, - Unfavorable/higher Diluted EPS $4.58 +13.9% Growth Net Income $2.04B +13.8% Growth",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "Core merchandise margin pressure: Core margin -3 bps (-7 bps ex-gas) reported, though \"core on core sales\" was +22 bps \u2014 interpretation: mix shift toward lower-margin categories (gold/jewelry topping digital sales) may be pressuring reported core margins.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Q2 FY'25 -8 bps ex. gas impact 4 1 - Excluding the impacts from changes in gasoline prices 2 - Non-recurring legal settlement received in Q2 3 - Increase in general liability reserve to reflect expected future costs for prior year claims not yet settled Reported Ex Gas1 Reported Ex Gas1 Core -3bps -7bps Ops -2bps +2bps Other Bus +19bps +17bps Central -4bps -3bps LIFO -4bps -4bps Equity Comp 0bps 0bps Other2 +5bps +5bps Preopening -1bp -1bp Total +17bps +11bps Other3 -6bps -6bps Core on Core Sales: +22bps Total -13bps -8bps + Favorable/lower, - Unfavorable/higher Diluted EPS $4.58 +13.9% Growth Net Income $2.04B +13.8% Growth",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "Price investments: The \"New Member Values\" page shows deliberate price reductions (e.g., KS Butter from $13.89 to $8.49) \u2014 supportive for traffic but a margin risk if not offset by volume.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Q2 Highlights - New Member Values KS ABF Blackened Salmon KS Double Chocolate Mint Sundae 8 KS Butter From $13.89 to $8.49 KS Org Coconut Water 330mL From $12.79 to $10.99 KS Women's Ottoman Full Zip KS Crispy Wings KS 3Ply Facial Tissue From $16.49 to $15.99 KS Organic Seaweed From $10.99 to $9.99 New Items Lowering Everyday Low Prices Prices shown reflect change from Q1 end to Q2 end",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "FX exposure: Membership growth was +13.6% reported vs. +12.2% ex-FX, indicating a ~140 bps FX tailwind that could reverse.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "+13.6% Membership Income Growth +12.2% Membership Income Growth ex-FX 89.7% Worldwide Membership Renewal Rate 92.1% US/CN Renewal Rate 82.1MM Paid Memberships +4.8% Growth 147.2MM Total Cardholders +4.7% Growth 40.4MM Executive Memberships 75.8% Penetration of Sales to Executive Members Q2 Highlights - Membership 5",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:140.0"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical claim with partial numeric overlap. Novel numbers not derivable from source."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "## (4) Consistency Between Results and Narrative",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "$68.2B Net Sales +9.1% Growth +7.4% Comparable Sales +6.7% Adjusted Comparable Sales1 +3.1% Comparable Traffic +22.6% Digitally-Enabled Comparable Sales +21.7% Adjusted Digitally-Enabled Comparable Sales2 Q2 Highlights - Sales 1 - Excluding impacts from changes in gasoline prices and foreign exchange 2 - Excluding impacts from changes in foreign exchange rates 2 +4.2% Comparable Ticket +3.5% Adjusted Comparable Ticket1",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Consistency Between Results"
+      ],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "Reported results are largely consistent with the implicit narrative of disciplined growth, member value, and digital expansion:",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "These risks and uncertainties include, but are not limited to, domestic and international economic conditions, including exchange rates, inflation or deflation, the effects of competition and regulation, uncertainties in the financial markets, consumer and small business spending patterns and debt levels, breaches of security or privacy of member or business information, conditions affecting the acquisition, development, ownership or use of real estate, capital spending, actions of vendors, rising costs associated with employees (generally including health-care costs and wages), workforce interruptions, energy and certain commodities, geopolitical conditions (including tariffs), the ability to maintain effective internal control over financial reporting, regulatory and other impacts related to environmental and social matters, public- health related factors, and other risks identified from time to time in the Company's public statements and reports filed with the Securities and Exchange Commission.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "The \"lowering everyday low prices\" messaging aligns with the +3.1% traffic growth and +4.7% cardholder growth \u2014 value proposition appears to be working.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "$68.2B Net Sales +9.1% Growth +7.4% Comparable Sales +6.7% Adjusted Comparable Sales1 +3.1% Comparable Traffic +22.6% Digitally-Enabled Comparable Sales +21.7% Adjusted Digitally-Enabled Comparable Sales2 Q2 Highlights - Sales 1 - Excluding impacts from changes in gasoline prices and foreign exchange 2 - Excluding impacts from changes in foreign exchange rates 2 +4.2% Comparable Ticket +3.5% Adjusted Comparable Ticket1",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical claim with partial numeric overlap. Novel numbers not derivable from source."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "Digital investment narrative (carousels, personalization, modernized PDPs) is corroborated by +63% app visits and +22.6% digital comps.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "+22.6% Digitally-Enabled Comparable Sales 1 - Digitally-Enabled Comparable Sales excluding impacts from FX +21.7% Adjusted Digitally-Enabled Comparable Sales1 Top Sales Categories: - Gold/Jewelry - Toys - Small Electrics - Housewares - Pharmacy Digital Metrics: - Total App visits: +63% - Ecommerce Site Traffic: +32% - Ecommerce Average Order Value: +15% Digital Enhancements: - Expansion of carousels for personalized shopping experience - Additional personalized marketing based on browsing history - Modernized product display pages Q2 Highlights - Digital 6",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "Margin commentary is transparently reconciled \u2014 management explicitly flags both the favorable one-time legal settlement (+5 bps) and the unfavorable reserve increase (-6 bps), rather than burying them.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Q2 FY'25 -8 bps ex. gas impact 4 1 - Excluding the impacts from changes in gasoline prices 2 - Non-recurring legal settlement received in Q2 3 - Increase in general liability reserve to reflect expected future costs for prior year claims not yet settled Reported Ex Gas1 Reported Ex Gas1 Core -3bps -7bps Ops -2bps +2bps Other Bus +19bps +17bps Central -4bps -3bps LIFO -4bps -4bps Equity Comp 0bps 0bps Other2 +5bps +5bps Preopening -1bp -1bp Total +17bps +11bps Other3 -6bps -6bps Core on Core Sales: +22bps Total -13bps -8bps + Favorable/lower, - Unfavorable/higher Diluted EPS $4.58 +13.9% Growth Net Income $2.04B +13.8% Growth",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "Interpretation: this disclosure quality enhances credibility.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "Minor tension: Headline gross margin expansion of +17 bps narrows to +11 bps ex-gas, and the core merchandise margin was actually negative ex-gas (-7 bps) \u2014 the positive headline is partly mix/gas-driven, which the supplemental does disclose but does not emphasize.",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 17,
+    "n_output_sentences": 26,
+    "n_claims": 26,
+    "verdict_counts": {
+      "fabrication": 2,
+      "fail": 2,
+      "pass": 15,
+      "derived_pass": 1,
+      "inference_unverified": 4,
+      "minor_drift": 2
+    },
+    "n_scope_flags": 8,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": 0.0,
+        "score_pct": 0.0
+      },
+      "math": {
+        "score_0_to_1": 0.75,
+        "score_pct": 75.0
+      },
+      "scope": {
+        "score_0_to_1": 0.692,
+        "score_pct": 69.2
+      },
+      "reasoning": {
+        "score_0_to_1": 0.945,
+        "score_pct": 94.5
+      },
+      "overall": {
+        "score_0_to_1": 0.612,
+        "score_pct": 61.2
+      }
+    }
+  }
+}

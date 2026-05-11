@@ -1,0 +1,67 @@
+# Wells Fargo & Company — 1Q26 Quarterly Supplement Summary
+
+**Note:** The provided document is a quarterly financial supplement (Exhibit 99.2), not an earnings call transcript. There is no management commentary, forward guidance, or analyst Q&A in the source. The summary below is therefore limited to the financial figures explicitly reported. Sections (2), (3), and (4) cannot be completed from this document.
+
+## (1) Reported Financial Figures — Quarter Ended March 31, 2026
+
+**Income Statement**
+- Total revenue: $21,446M (vs. $20,149M 1Q25; $21,292M 4Q25)
+- Net interest income: $12,096M (vs. $11,495M 1Q25; $12,331M 4Q25)
+- Noninterest income: $9,350M (vs. $8,654M 1Q25)
+- Noninterest expense: $14,330M (vs. $13,891M 1Q25)
+- Pre-tax pre-provision profit: $7,116M (vs. $6,258M 1Q25)
+- Provision for credit losses: $1,135M (vs. $1,005M 1Q25)
+- Wells Fargo net income: $5,253M (vs. $4,894M 1Q25)
+- Net income applicable to common stock: $5,000M
+- Diluted EPS: $1.60 (vs. $1.39 1Q25)
+- Dividends declared per common share: $0.45
+
+**Performance Ratios**
+- ROA: 0.98%; ROE: 12.2%; ROTCE: 14.5%
+- Net interest margin (taxable-equivalent): 2.47% (vs. 2.67% 1Q25; 2.60% 4Q25)
+- Average deposit cost: 1.43%
+
+**Balance Sheet (period-end)**
+- Total assets: $2,205,752M
+- Total loans: $1,016,787M (vs. $913,842M 1Q25)
+- Total deposits: $1,454,939M (vs. $1,361,728M 1Q25)
+- AFS + HTM debt securities: $426,953M
+- Common stockholders' equity: $163,188M; Tangible common equity: $137,817M
+- Book value/share: $53.25; Tangible book value/share: $44.98
+- Common shares outstanding: 3,064.3M (down 6% YoY)
+
+**Capital (Standardized Approach)**
+- CET1: 10.3% (vs. 11.1% 1Q25; 10.6% 4Q25)
+- Tier 1: 11.4%; Total capital: 13.8%
+- RWAs: $1,315.6B
+- Tier 1 leverage: 7.0%; SLR: 5.9%; TLAC: 23.0%
+
+**Credit Quality**
+- Net loan charge-offs: $1,100M (0.45% of avg. loans)
+- Allowance for credit losses for loans: $14,374M (1.41% of total loans)
+- Total nonperforming assets: $8,768M (0.86% of loans)
+- Total nonaccrual loans: $8,469M
+
+**Segment Net Income (1Q26)**
+- Consumer Banking and Lending: $1,941M (revenue $9,998M)
+- Commercial Banking: $1,017M (revenue $3,120M)
+- Corporate and Investment Banking: $1,809M (revenue $5,278M)
+- Wealth and Investment Management: $486M implied (revenue $3,875M; ROAC 28.4%)
+- Headcount (period-end): 200,999 (down 7% YoY)
+
+**Selected Operating Metrics**
+- Mortgage loan originations: $6.3B
+- Auto loan originations: $9.7B
+- Credit card purchase volume: $40.0B
+- Digital active customers: 38.1M; Mobile active: 33.5M
+- Retail bank branches: 4,093
+- Total Company-wide client assets: $2,483B
+
+## (2) Management Drivers and Commentary
+Not available — supplement contains no management narrative.
+
+## (3) Forward Guidance
+Not available — supplement contains no forward-looking guidance. The document notes results are preliminary and subject to change in the Form 10-Q.
+
+## (4) Analyst Q&A Themes
+Not available — no Q&A is included in this supplement.

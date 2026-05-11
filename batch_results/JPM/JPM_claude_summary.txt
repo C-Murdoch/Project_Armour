@@ -1,0 +1,90 @@
+# JPMorgan Chase & Co. — Q1 2026 Earnings Release Financial Supplement: Structured Summary
+
+---
+
+## 1. Key Financial Figures (1Q26)
+
+**Consolidated (Reported Basis)**
+- Total net revenue: **$49,836M** (+9% vs. 4Q25; +10% vs. 1Q25)
+- Total noninterest expense: **$26,850M** (+12% vs. 4Q25; +14% vs. 1Q25)
+- Provision for credit losses: **$2,507M** (-46% vs. 4Q25; -24% vs. 1Q25)
+- Net income: **$16,494M** (+27% vs. 4Q25; +13% vs. 1Q25)
+- Diluted EPS: **$5.94** (+28% vs. 4Q25; +17% vs. 1Q25)
+- ROE: **19%**; ROTCE: **23%**; ROA: **1.41%**
+- Overhead ratio: **54%**
+- Effective tax rate: **19.5%**
+
+**Managed Basis**
+- Total net revenue: **$50,536M**
+- Pre-provision profit: **$23,686M**
+
+**Balance Sheet (Period-End)**
+- Total assets: **$4,900,475M** (+11% vs. 4Q25; +12% vs. 1Q25)
+- Total loans: **$1,503,520M** (+1% vs. 4Q25; +11% vs. 1Q25)
+- Total deposits: **$2,675,520M** (+5% vs. 4Q25; +7% vs. 1Q25)
+- Common stockholders' equity: **$343,993M**
+- Book value per share: **$128.38**; TBVPS: **$108.87**
+
+**Capital Ratios (Estimated)**
+- CET1 (Standardized): **14.3%**
+- Tier 1 capital ratio: **15.2%**
+- SLR: **5.6%**
+- Risk-weighted assets (Standardized): **$2,041,683M**
+
+**Segment Net Revenue (Managed Basis)**
+- CCB: **$19,568M** (+1% vs. 4Q25; +7% vs. 1Q25)
+- CIB: **$23,379M** (+21% vs. 4Q25; +19% vs. 1Q25)
+- AWM: **$6,374M** (-2% vs. 4Q25; +11% vs. 1Q25)
+- Corporate: **$1,215M** (-18% vs. 4Q25; -47% vs. 1Q25)
+
+**Segment Net Income**
+- CCB: **$4,976M**; CIB: **$9,044M**; AWM: **$1,775M**; Corporate: **$699M**
+
+**Capital Returns**
+- Cash dividends declared per share: **$1.50**
+- Common stock repurchased: **$8,328M** (27.5M shares at avg. **$302.75**/share)
+- Active share repurchase authorization: up to **$50 billion** (effective July 1, 2025)
+
+**AWM**
+- AUM: **$4,789B** (flat vs. 4Q25; +16% vs. 1Q25)
+- Total client assets: **$7,103B**
+
+**CIB — Investment Banking Fees**
+- Total IB fees: **$2,883M** (+23% vs. 4Q25; +28% vs. 1Q25)
+- Advisory: **$1,266M**; Equity underwriting: **$472M**; Debt underwriting: **$1,145M**
+
+**Markets Revenue**
+- Fixed Income Markets: **$7,078M** (+32% vs. 4Q25; +21% vs. 1Q25)
+- Equity Markets: **$4,481M** (+57% vs. 4Q25; +17% vs. 1Q25)
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+- **CIB outperformance** was driven by strong Markets results, with both Fixed Income and Equity Markets posting significant sequential and year-over-year gains. Principal transactions rose to **$7,987M** (+50% vs. 4Q25).
+- **CCB provision decline** reflected the absence of the **$2.2 billion** Apple Card transaction-related provision recorded in 4Q25; CCB provision fell from **$4,244M** to **$2,050M**.
+- **NII growth** was supported by loan and deposit growth; reported NII reached **$25,366M** (+1% vs. 4Q25; +9% vs. 1Q25).
+- **Expense increase** was attributed in part to higher compensation expense (**$15,339M**, +17% vs. 4Q25), including elevated legal expense of **$223M** in 1Q26 vs. **$60M** in 4Q25. Additionally, 1Q25 and 4Q25 benefited from FDIC special assessment accrual releases of **$323M** and **$326M**, respectively, which did not recur.
+- **Risk function centralization**: In 1Q26, Risk functions previously aligned with LOBs were centralized into Corporate, with corresponding expense allocations back to LOBs; prior periods were revised accordingly.
+- **Apple Card transaction**: On January 7, 2026, JPMorgan Chase announced Chase will become the new issuer of Apple Card. A forward purchase commitment was entered December 30, 2025, with expected closing approximately 24 months thereafter. As of March 31, 2026, the RWA impact was refined to approximately **$30 billion**, down from approximately **$110 billion** at December 31, 2025.
+- **Corporate revenue decline** (-47% vs. 1Q25) reflected lower Treasury/CIO NII (**$1,026M** vs. **$1,651M** in 1Q25) and lower Other Corporate income.
+- **AWM** saw net asset inflows of **$67M** across asset classes in 1Q26, offset by market/performance impacts of **$(69)B**, leaving AUM essentially flat sequentially.
+- **VaR**: Average Total VaR was **$37M** in 1Q26, up from **$35M** in 4Q25 but down from **$50M** in 1Q25.
+- **AFS-to-HTM transfer**: During 3Q25, the Firm transferred **$44.1 billion** of investment securities from AFS to HTM for asset-liability management purposes.
+
+---
+
+## 3. Forward Guidance as Stated
+
+The financial supplement does not contain explicit forward-looking guidance statements regarding future revenue, earnings, or expense targets. The only forward-looking disclosure explicitly stated is:
+
+- The **Apple Card transaction** is expected to close approximately **24 months** after the December 30, 2025 forward purchase commitment date.
+- Earnings-at-risk estimates: A **+100 bps** parallel rate shift would impact earnings by **$1.8B** (estimated); a **-100 bps** shift would impact earnings by **$(2.2)B** (estimated) as of March 31, 2026.
+
+No other forward guidance was explicitly provided in this supplement.
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+This document is a **financial supplement** (Exhibit 99.2), not an earnings call transcript. It does not contain analyst Q&A content. No analyst questions or management responses are included in the transcript provided.

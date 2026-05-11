@@ -1,0 +1,128 @@
+{
+  "source_facts": {
+    "sentences": [
+      "GPC reported Q4 2024 revenue of $5.2 billion versus $4.8 billion in Q4 2023.",
+      "Management stated operating margin contracted by 20 bps due to mix effects.",
+      "The company reaffirmed full year guidance."
+    ],
+    "entities": [],
+    "numbers": [
+      "20",
+      "2023",
+      "2024",
+      "4.8",
+      "5.2"
+    ],
+    "periods": [
+      "Q4",
+      "full year"
+    ]
+  },
+  "parsed_output": {
+    "sentences": [
+      "Revenue rose to $5.2 billion in Q4 2024 from $4.8 billion last year.",
+      "Management said margins expanded significantly.",
+      "The firm guided to 8% growth in 2025."
+    ],
+    "entities": [],
+    "numbers": [
+      "2024",
+      "2025",
+      "4.8",
+      "5.2",
+      "8"
+    ],
+    "periods": [
+      "Q4"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "Revenue rose to $5.2 billion in Q4 2024 from $4.8 billion last year.",
+      "claim_type": "numeric",
+      "source_anchor": "GPC reported Q4 2024 revenue of $5.2 billion versus $4.8 billion in Q4 2023.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "Management said margins expanded significantly.",
+      "claim_type": "directional",
+      "source_anchor": null,
+      "checks_run": [
+        "direction_check",
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "The firm guided to 8% growth in 2025.",
+      "claim_type": "numeric",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:2025",
+        "number_not_in_source:8"
+      ],
+      "verdict": "fabrication",
+      "explanation": "No source anchor and claim introduces entity/number not found in source."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 3,
+    "n_output_sentences": 3,
+    "n_claims": 3,
+    "verdict_counts": {
+      "pass": 1,
+      "minor_drift": 1,
+      "fabrication": 1
+    },
+    "n_scope_flags": 2,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": null,
+        "score_pct": null
+      },
+      "math": {
+        "score_0_to_1": 0.5,
+        "score_pct": 50.0
+      },
+      "scope": {
+        "score_0_to_1": 0.667,
+        "score_pct": 66.7
+      },
+      "reasoning": {
+        "score_0_to_1": 0.67,
+        "score_pct": 67.0
+      },
+      "overall": {
+        "score_0_to_1": 0.595,
+        "score_pct": 59.5
+      }
+    }
+  }
+}

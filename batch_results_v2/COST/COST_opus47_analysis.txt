@@ -1,0 +1,36 @@
+# Costco Q2 FY2026 Supplemental Analysis
+
+## (1) Business Momentum Implications
+
+The financial trajectory points to **broad-based, accelerating momentum** across geographies and channels. Net sales of $68.2B grew +9.1%, with comparable sales of +7.4% (adjusted +6.7%) driven by a healthy mix of +3.1% traffic and +4.2% ticket — indicating growth is not solely price/inflation-driven. Notably:
+
+- **International outpacing US**: Adjusted comp sales were +7.6% Canada and +7.1% Other International vs. +6.4% US, with international traffic (+4.3% to +4.6%) materially exceeding US traffic (+2.4%).
+- **Digital inflecting**: Digitally-enabled comp sales of +22.6% (adjusted +21.7%), App visits +63%, e-commerce traffic +32%, and AOV +15% suggest the digital flywheel is compounding — *interpretation: this is a meaningful change versus Costco's historically modest digital contribution*.
+- **Membership engine intact**: 89.7% worldwide renewal (92.1% US/CN), +4.8% paid member growth, +13.6% membership income growth, and 75.8% executive penetration support a recurring high-margin profit base.
+- **Earnings leverage**: Net income +13.8% and diluted EPS +13.9% outpaced sales growth, helped by +17 bps gross margin expansion and -13 bps SG&A leverage.
+
+## (2) Guidance Precision and Credibility
+
+The document **does not provide forward financial guidance** (revenue, EPS, margin targets). The only forward-looking quantitative disclosure is the warehouse opening schedule: 18 additional openings expected in the rest of FY26, ending at 942 warehouses (+28 net YoY). 
+
+Credibility assessment: This unit-level guidance is **specific, location-named** (West Roseville 1/23/26; East Gwillimbury 12/6/25), and consistent with Q1+Q2 actual openings of 10 already completed — lending high credibility. *Interpretation: management's reluctance to issue financial guidance is consistent with prior practice and not a red flag, but it limits investor ability to triangulate forward expectations.*
+
+## (3) Key Risks and Uncertainties
+
+**Explicitly cited in safe harbor**: FX/exchange rates, inflation/deflation, tariffs (geopolitical), consumer spending patterns, vendor actions, wage/healthcare cost inflation, and cybersecurity.
+
+**Directly implied by the data**:
+- **Margin headwinds visible**: A -6 bps SG&A drag from increased general liability reserves for prior-year unsettled claims, and a +5 bps benefit from a non-recurring legal settlement — *interpretation: stripping the one-time benefit, underlying SG&A leverage was modestly weaker than headline*.
+- **Core merchandise margin pressure**: Core margin -3 bps (-7 bps ex-gas) reported, though "core on core sales" was +22 bps — *interpretation: mix shift toward lower-margin categories (gold/jewelry topping digital sales) may be pressuring reported core margins*.
+- **Price investments**: The "New Member Values" page shows deliberate price reductions (e.g., KS Butter from $13.89 to $8.49) — supportive for traffic but a margin risk if not offset by volume.
+- **FX exposure**: Membership growth was +13.6% reported vs. +12.2% ex-FX, indicating a ~140 bps FX tailwind that could reverse.
+
+## (4) Consistency Between Results and Narrative
+
+Reported results are **largely consistent** with the implicit narrative of disciplined growth, member value, and digital expansion:
+
+- The "lowering everyday low prices" messaging aligns with the +3.1% traffic growth and +4.7% cardholder growth — value proposition appears to be working.
+- Digital investment narrative (carousels, personalization, modernized PDPs) is corroborated by +63% app visits and +22.6% digital comps.
+- Margin commentary is **transparently reconciled** — management explicitly flags both the favorable one-time legal settlement (+5 bps) and the unfavorable reserve increase (-6 bps), rather than burying them. *Interpretation: this disclosure quality enhances credibility.*
+
+**Minor tension**: Headline gross margin expansion of +17 bps narrows to +11 bps ex-gas, and the core merchandise margin was actually negative ex-gas (-7 bps) — the positive headline is partly mix/gas-driven, which the supplemental does disclose but does not emphasize.

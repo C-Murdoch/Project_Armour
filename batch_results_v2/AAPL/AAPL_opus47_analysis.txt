@@ -1,0 +1,51 @@
+# Apple Q2 FY2026 Analysis
+
+## (1) Business Momentum Implications
+
+The financial trajectory signals strong, broad-based acceleration. Q2 revenue grew 17% YoY ($111.2B vs. $95.4B), with EPS up 22% ($2.01 vs. $1.65)—indicating operating leverage. Critically, growth is balanced across segments:
+
+- **iPhone**: $57.0B vs. $46.8B (+21.7%)
+- **Services**: $31.0B vs. $26.6B (+16.3%)
+- **iPad**: +8.0%; **Mac**: +5.7%; **Wearables**: +5.0%
+- **Greater China**: $20.5B vs. $16.0B (+28.1%)—notable given prior-period geopolitical concerns
+- **Rest of Asia Pacific**: +25.4%
+
+Gross margin expanded to 49.3% (vs. 47.0%), driven largely by Services gross margin of 76.7%. Operating cash flow for the half jumped to $82.6B from $53.9B (+53%). *Interpretation: the iPhone 17 cycle appears to be a meaningful upgrade catalyst, while the Services mix shift continues structurally enhancing profitability.*
+
+## (2) Guidance Precision and Credibility
+
+Apple provided **no quantitative forward guidance** in this release—consistent with its longstanding practice. Forward-looking statements are limited to capital return: a 4% dividend increase to $0.27/share and a new $100B buyback authorization. These are commitments rather than performance projections.
+
+Credibility of the capital return plan is supported by hard data: $82.6B in H1 operating cash flow, $45.6B cash plus $101.0B marketable securities ($146.6B total liquid assets), and a track record (H1 buybacks of $37.0B, dividends of $7.7B already executed). *Interpretation: the $100B authorization is credibly fundable from ongoing cash generation alone.*
+
+## (3) Key Risks and Uncertainties
+
+**Explicitly stated** in the forward-looking statements section:
+- Global/regional economic conditions, government policies, **trade and international disputes**, geopolitical tensions
+- Product design, manufacturing, and transition risks
+- Reliance on third parties for components, manufacturing, services
+- IT system failures, data breaches
+- Legal proceedings, government investigations, regulatory changes
+
+**Directly implied by the data:**
+- **Inventory build**: Inventories rose to $6.75B from $5.72B (+18%) since September—could indicate either demand preparation or softening sell-through (*interpretation*).
+- **Intangibles nearly doubled**: $21.3B vs. $11.1B at fiscal year-end—suggests a material acquisition or licensing deal not discussed in the release (*interpretation: lack of disclosure is itself a transparency consideration*).
+- **R&D surge**: Q2 R&D of $11.4B vs. $8.6B (+33.6%) materially outpaced revenue growth—pressure on future margins if returns lag (likely AI/silicon-related, *interpretation*).
+- **Share count declining**: Diluted shares 14.73B vs. 15.06B—buybacks are a meaningful EPS tailwind (~2 points of the 22% EPS growth).
+- **China concentration**: 18.4% of revenue, growing 28%—both a strength and a geopolitical exposure.
+- **Tax rate rose**: 17.5% vs. 15.4% YoY for Q2.
+
+## (4) Consistency of Results vs. Narrative
+
+Management's narrative is **largely corroborated** by the reported numbers:
+
+| Claim | Verification |
+|---|---|
+| "Best March quarter ever" for revenue | ✓ $111.2B, +17% YoY |
+| "Double-digit growth across every geographic segment" | ✓ Americas +11.9%, Europe +14.7%, China +28.1%, Japan +15.1%, RoAP +25.4% |
+| iPhone "March quarter revenue record" | ✓ $57.0B, +21.7% (cannot verify "record" without historical data, but consistent) |
+| Services "all-time record" | ✓ $31.0B exceeds prior comparable |
+| "Over $28 billion in operating cash flow" | ✓ Q2 OCF = $82.6B H1 − $54.3B Q1 implied ≈ $28.3B |
+| EPS record | ✓ $2.01 diluted |
+
+**Tensions worth noting** (*interpretation*): Cook references "MacBook Neo... captivating customers," yet Mac grew only 5.7%—the qualitative enthusiasm exceeds the quantitative impact this quarter, possibly reflecting timing of launch. Otherwise, the narrative is well-anchored to disclosed figures.

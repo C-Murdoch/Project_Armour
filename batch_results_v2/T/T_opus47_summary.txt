@@ -1,0 +1,23 @@
+I cannot produce the requested summary. The document you provided is not an earnings call transcript — it is an SEC Form 8-K cover filing from AT&T Inc. dated April 22, 2026.
+
+Specifically, this filing contains:
+
+- **Filing type**: Current Report on Form 8-K
+- **Filer**: AT&T Inc. (CIK 0000732717), Dallas, Texas
+- **Date of report**: April 22, 2026
+- **Item 2.02**: A notice that AT&T announced first quarter 2026 results of operations on April 22, 2026
+- **Item 9.01 Exhibits referenced** (but not included in what you provided):
+  - Exhibit 99.1: Press release dated April 22, 2026 reporting Q1 2026 financial results
+  - Exhibit 99.2: Selected financial statements and operating data
+  - Exhibit 99.3: Discussion and reconciliation of non-GAAP measures
+- **Securities listings**: The filing enumerates AT&T's registered securities, including common shares (T), Series A and Series C depositary preferred shares, and a long list of global notes ranging from 0.250% notes due 2026 through 5.350% notes due 2066
+- **Signatory**: Sabrina Sanders, SVP — Chief Accounting Officer and Controller
+
+Because the actual press release, financial statements, and any earnings call transcript or commentary are **not contained in the text you provided**, I have no source material from which to extract:
+
+1. Exact financial figures for Q1 2026
+2. Management's stated drivers or commentary
+3. Forward guidance
+4. Analyst Q&A themes
+
+Per your instruction not to infer or add outside context, I cannot fabricate or estimate any of these items. If you can provide the text of Exhibit 99.1 (the press release), Exhibit 99.3 (non-GAAP reconciliation), and/or the earnings call transcript itself, I can produce the structured 400–500 word summary you requested.

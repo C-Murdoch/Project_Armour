@@ -1,0 +1,36 @@
+## Structured Summary: Exxon Mobil Corporation Form 8-K Filing
+
+**Important Notice:** The document provided is an SEC Form 8-K cover filing dated **May 1, 2026**, not an earnings call transcript. It is a procedural regulatory filing that references first quarter 2026 results but does not contain the actual earnings call content. The following summary reflects only what is explicitly stated in this document.
+
+---
+
+### (1) Financial Figures Reported
+No financial figures are present in this filing. The document references Exhibit 99.1 (News Release announcing Q1 2026 results) and Exhibit 99.2 (1Q26 Investor Relations Data Summary) as the sources of financial data, but neither exhibit's content is included in the provided text.
+
+---
+
+### (2) Management's Stated Drivers and Commentary
+No management commentary, operational drivers, or business discussion is contained in this filing. The document is signed by **Len M. Fox**, Vice President, Controller and Tax (Principal Accounting Officer), solely in his capacity as the authorized signatory for the regulatory submission.
+
+---
+
+### (3) Forward Guidance as Stated
+No forward guidance of any kind is provided in this document.
+
+---
+
+### (4) Key Analyst Q&A Themes
+No earnings call transcript, analyst questions, or management responses are included in this filing.
+
+---
+
+### Document Context (As Explicitly Stated)
+- **Registrant:** Exxon Mobil Corporation, incorporated in New Jersey, headquartered at 22777 Springwoods Village Parkway, Spring, Texas 77389-1425
+- **Report Date:** May 1, 2026
+- **Filing Type:** Form 8-K under Items 2.02 (Results of Operations) and 7.01 (Regulation FD Disclosure)
+- **Securities Listed:** Common Stock (XOM), 0.524% Notes due 2028 (XOM28), 0.835% Notes due 2032 (XOM32), and 1.408% Notes due 2039 (XOM39A), all on the New York Stock Exchange
+- **Emerging Growth Company:** No
+
+---
+
+**Conclusion:** A complete structured earnings summary cannot be produced from this document. The actual financial results, management commentary, and analyst discussion would be contained in **Exhibit 99.1** and **Exhibit 99.2**, which were not included in the provided transcript.

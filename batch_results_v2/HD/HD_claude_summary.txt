@@ -1,0 +1,58 @@
+# The Home Depot – Q4 & Fiscal 2025 Earnings Summary
+
+---
+
+## 1. Financial Figures Reported
+
+**Q4 Fiscal 2025 (13 weeks ended February 1, 2026):**
+- Net sales: **$38.2 billion**, down $1.5 billion / **-3.8%** vs. Q4 FY2024 (which included a 14th week worth ~$2.5 billion)
+- Comparable sales: **+0.4%**; U.S. comparable sales: **+0.3%**
+- Net earnings: **$2.6 billion**; diluted EPS: **$2.58** vs. $3.02 prior year
+- Adjusted diluted EPS: **$2.72** vs. $3.13 prior year
+- Comparable average ticket: **+2.4%**; comparable customer transactions: **-1.6%**
+
+**Fiscal Year 2025 (52 weeks):**
+- Net sales: **$164.7 billion**, up $5.2 billion / **+3.2%**
+- Comparable sales: **+0.3%**; U.S. comparable sales: **+0.5%**
+- Net earnings: **$14.2 billion**; diluted EPS: **$14.23** vs. $14.91 in FY2024
+- Adjusted diluted EPS: **$14.69** vs. $15.24 in FY2024
+- GAAP operating margin: **12.7%**; adjusted operating margin: **13.1%**
+- Operating cash flow: **$16.3 billion**; capital expenditures: **$3.7 billion**
+
+**Dividend:** Quarterly dividend increased **1.3%** to **$2.33 per share** (~$9.32 annualized), payable March 26, 2026 — the **156th consecutive quarterly** cash dividend.
+
+---
+
+## 2. Management's Stated Drivers & Commentary
+
+CEO Ted Decker stated that teams did an "incredible job engaging with customers and growing market share." Q4 results were described as "largely in-line with expectations," reflecting two headwinds explicitly cited:
+- **Lack of storm activity** in Q3 (reducing storm-related demand)
+- **Ongoing consumer uncertainty and pressure in housing**
+
+Management noted that "adjusting for storms, underlying demand was relatively stable throughout the year." The prior year's 14th week added approximately **$2.5 billion in sales** and **$0.30 in diluted EPS**, which management highlighted as the primary driver of reported year-over-year declines.
+
+---
+
+## 3. Forward Guidance – Fiscal 2026
+
+| Metric | Guidance |
+|---|---|
+| Total sales growth | ~2.5% to 4.5% |
+| Comparable sales growth | ~flat to 2.0% |
+| New store openings | ~15 |
+| Gross margin | ~33.1% |
+| GAAP operating margin | ~12.4% to 12.6% |
+| Adjusted operating margin | ~12.8% to 13.0% |
+| Effective tax rate | ~24.3% |
+| Net interest expense | ~$2.3 billion |
+| GAAP diluted EPS growth | ~flat to 4.0% from $14.23 |
+| Adjusted diluted EPS growth | ~flat to 4.0% from $14.69 |
+| Capital expenditures | ~2.5% of total sales |
+
+Adjusted operating margin guidance excludes an expected **~40 basis point** impact from acquired intangible asset amortization; adjusted EPS guidance excludes an expected after-tax impact of approximately **$0.50** from acquired intangible asset amortization.
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+The transcript provided does not include the conference call Q&A portion. Management noted the call was scheduled for **9 a.m. ET on February 24, 2026**, available via webcast at ir.homedepot.com. No analyst questions or responses are contained in the furnished exhibit.

@@ -1,0 +1,37 @@
+# Merck & Co. 1Q 2026 Analysis
+
+## (1) Business Momentum Implications
+
+The headline 1Q 2026 figures show **revenue growth of ~4.9%** ($16,286M vs. $15,529M in 1Q 2025), suggesting modest top-line momentum. However, the GAAP results are dominated by a massive **R&D charge of $12,592M** in 1Q 2026 versus $3,621M in 1Q 2025 — an increase of nearly $9 billion that drove a GAAP **net loss of $4,240M** vs. net income of $5,079M a year earlier. *Interpretation:* This pattern is consistent with a large in-process R&D charge tied to a business development transaction, not an indicator of organic operating deterioration.
+
+Underlying product momentum appears mixed but generally positive:
+- **Keytruda**: $7,906M vs. $7,205M (+9.7%), with international growth notably strong ($3,307M vs. $2,897M, +14.2%)
+- **Pharmaceutical sales**: $14,349M vs. $13,638M (+5.2%)
+- **Animal Health**: $1,791M vs. $1,588M (+12.8%)
+- **Gardasil/Gardasil 9**: $1,069M vs. $1,327M (-19.4%), with **China Gardasil collapsing to $0M from $193M**
+- **Total Vaccines**: $2,314M vs. $2,607M (-11.2%)
+- **China pharma sales**: dropped to 2.5% of mix from 4.9% prior year
+
+The trajectory implies Keytruda and Animal Health are offsetting material weakness in vaccines (especially Gardasil in China) and broader China softness.
+
+## (2) Guidance Precision and Credibility
+
+**No forward guidance is provided in this transcript.** The document is a results/reconciliation table only. Therefore, no assessment of guidance precision or credibility can be made from the provided material. *Interpretation:* The absence of guidance commentary here does not mean none was issued — only that none is verifiable from this excerpt.
+
+## (3) Key Risks and Uncertainties
+
+Risks **explicitly visible in the data**:
+- **China exposure**: Gardasil sales in China went from $193M to $0M — a complete cessation of recorded sales. China's share of pharma fell from 4.9% to 2.5%. This is a concrete, sizable revenue gap.
+- **Vaccine franchise weakness**: Total vaccines down ~$293M YoY, with Gardasil down $258M.
+- **Large R&D charges**: The $12.6B R&D line implies a major IPR&D/acquisition charge; *interpretation:* this introduces integration and pipeline-execution risk for whatever was acquired/licensed.
+- **Tax rate volatility**: GAAP tax rate was -20.1% in 1Q 2026 vs. 13.9% in 1Q 2025, reflecting the loss-driven distortion.
+- **EPS dilution mechanics**: The footnote notes anti-dilutive treatment due to the net loss — a technical, not fundamental, risk flag.
+- **FX/equity exposure**: Income from equity investments swung favorably (-$168M vs. -$90M), but unrealized marks introduce volatility.
+
+## (4) Consistency of Results with Management Narrative
+
+The transcript contains **no management narrative or commentary** — only financial tables and footnotes. Consistency cannot be directly evaluated.
+
+What can be said: the **non-GAAP framework Merck uses** (excluding acquisition/divestiture-related costs and restructuring) would, if applied to 1Q 2026, likely strip out the bulk of the $12.6B R&D charge and present a materially different earnings picture. Based on 1Q 2025 reconciliation precedent (Table 2b), GAAP-to-non-GAAP adjustments added $0.21 to EPS. *Interpretation:* The 1Q 2026 adjustment is almost certainly far larger, and management's narrative will likely emphasize non-GAAP results showing continued underlying profitability, which would be **directionally consistent** with the underlying revenue and product-level data showing growth ex-China/Gardasil.
+
+**Bottom line:** The data shows a healthy underlying franchise (Keytruda, Animal Health) masked at the GAAP level by a one-time R&D charge, with genuine concerns concentrated in China and the vaccine portfolio.

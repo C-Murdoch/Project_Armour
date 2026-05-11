@@ -1,0 +1,33 @@
+## Caterpillar Inc. — Structured Summary
+
+### 1) Exact financial figures reported  
+The transcript reports quarterly retail sales statistics for **1Q26, 4Q25, 3Q25, 2Q25 and 1Q25**.
+
+- **Total Combined retail sales:** **UP 14%, UP 15%, UP 12%, UP 3%, UP 3%**, respectively.
+- **Power & Energy:**  
+  - Power Generation: **UP 48%, UP 44%, UP 33%, UP 19%, UP 58%**.  
+  - Oil & Gas: **UP 16%, UP 36%, UP 19%, UP 4%, DOWN 23%**.  
+  - Industrial: **UP 3%, UP 14%, UP 9%, UP 6%, UP 10%**.  
+  - Total: **UP 32%, UP 37%, UP 23%, UP 10%, UP 15%**.  
+  These figures are “reported in dollars based on reporting from dealers and direct sales.”
+- **Construction Industries:**  
+  - North America: **UP 12%, UP 18%, UP 11%, UP 3%, UP 1%**.  
+  - Latin America: **UP 4%, UP 6%, UP 2%, DOWN 7%, UP 16%**.  
+  - EAME: **DOWN 2%, DOWN 1%, UP 7%, UP 5%, UP 4%**.  
+  - Asia/Pacific: **UNCHANGED, DOWN 2%, DOWN 9%, DOWN 2%, DOWN 3%**.  
+  - World: **UP 7%, UP 11%, UP 7%, UP 2%, UP 3%**.  
+  These are “reported in price neutral dollars and based on unit sales as reported by dealers.”
+- **Resource Industries:**  
+  - Mining, HC and Q&A: **UP 6%, DOWN 7%, UP 6%, DOWN 3%, DOWN 10%**.  
+  - Rail: **DOWN 4%, UP 26%, UP 114%, DOWN 66%, DOWN 37%**.  
+  - Total: **UP 6%, DOWN 5%, UP 8%, DOWN 5%, DOWN 11%**.  
+  Mining, Heavy Construction and Quarry & Aggregates are reported in price-neutral dollars based primarily on dealer-reported unit sales; Rail is reported in dollars based on direct sales.
+
+### 2) Management’s stated drivers and commentary  
+Caterpillar stated the information is supplemental and intended to help readers understand its business given the “time delay” between Caterpillar’s sales to dealers and dealer sales to end users. It noted that, following the realignment of the Rail division to Resource Industries, marine applications and product support for on-highway engines are now reported within the Power & Energy Industrial application. The company cautioned that data are primarily based on unaudited voluntary dealer reports and are intended only to indicate approximate trends, direction and magnitude.
+
+### 3) Forward guidance as stated  
+No specific forward sales, earnings, margin, revenue or cash flow guidance is provided. The transcript includes forward-looking statement language and says such statements do not guarantee future performance.
+
+### 4) Key analyst Q&A themes  
+No analyst Q&A section or analyst questions are included in the provided transcript.

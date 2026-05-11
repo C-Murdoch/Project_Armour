@@ -1,0 +1,34 @@
+# NVIDIA Q4 FY2026 Analysis
+
+## (1) Financial Trajectory and Business Momentum
+
+The reported numbers indicate accelerating, not decelerating, momentum at very large scale. Q4 revenue of $68.1B grew 20% sequentially and 73% YoY, while Data Center revenue of $62.3B (91.5% of total) grew 22% Q/Q and 75% Y/Y. Sequential acceleration in Data Center after already-massive prior-year comps is notable. Q1 FY27 guidance of $78.0B implies another ~14.5% sequential step-up, suggesting management sees no near-term demand plateau.
+
+GAAP operating income grew faster than revenue (84% Y/Y in Q4 vs 73% revenue growth), and Q4 GAAP gross margin expanded to 75.0% from 73.4% in Q3 and 73.0% Y/Y — indicating pricing power and/or favorable mix (likely Blackwell ramp; *interpretation*). Free cash flow of $34.9B in Q4 ($96.6B FY26) confirms the P&L translates to cash.
+
+Caution flags within the trajectory: (a) Inventories rose to $21.4B from $10.1B Y/Y — a 112% increase versus 65% revenue growth, which could signal either supply build-ahead for Blackwell/Rubin or risk of obsolescence (*interpretation*); (b) Accounts receivable grew 67% to $38.5B, roughly tracking revenue; (c) Full-year FY26 GAAP gross margin of 71.1% was *down* 3.9 pts vs FY25's 75.0%, reflecting H20-related charges of $4.5B in Q1 FY26 (per footnote), masking an otherwise strengthening margin profile.
+
+## (2) Precision and Credibility of Guidance
+
+Q1 FY27 guidance is unusually specific: revenue $78.0B ±2% (i.e., $76.4B–$79.6B), GAAP gross margin 74.9% ±50bps, opex of ~$7.7B GAAP. The narrow ±2% revenue band on a $78B figure signals high visibility — consistent with order book/supply-allocation dynamics in AI infrastructure (*interpretation*).
+
+Credibility-supporting facts: management explicitly excludes any China Data Center compute revenue from guidance, removing a known uncertainty rather than embedding optimistic assumptions. The disclosed methodology change (including SBC in non-GAAP starting Q1 FY27) is transparent, with quantified impact ($1.9B SBC, 0.1% margin impact).
+
+Credibility caveats: full-year FY27 only tax-rate guidance (17–19%) is provided, not revenue — typical but limits long-range visibility.
+
+## (3) Key Risks and Uncertainties
+
+- **China exposure**: Explicit zero-China-Data-Center-compute assumption in guidance flags ongoing geopolitical/export-control risk; H20 charges of $4.5B in Q1 FY26 demonstrate this risk is already material.
+- **Customer concentration**: Forward-looking statements reference "third-party arrangements"; the highlighted Meta, AWS, Anthropic, CoreWeave deals imply concentration in hyperscaler/AI-lab customers (*interpretation*).
+- **Manufacturing dependency**: Forward-looking risk factors cite reliance on third parties for manufacture, assembly, packaging, testing.
+- **Inventory risk**: $21.4B inventory amid a stated platform transition (Blackwell → Blackwell Ultra → Rubin) creates write-down exposure if transitions accelerate.
+- **Large non-marketable investments**: $22.3B (up from $3.4B), including a $13B Groq investment in Q4 — material capital tied up in private securities; $5.6B in Q4 "Other income" came from gains on non-marketable/publicly-held equity securities, a non-recurring boost to GAAP net income.
+- **Capital returns vs. capex**: $40.1B repurchases in FY26 alongside $6.0B capex; allocation discipline as AI infrastructure intensifies will be tested.
+
+## (4) Consistency of Results with Narrative
+
+Largely consistent. Huang's claims of "exponential" demand and "skyrocketing" enterprise agent adoption are corroborated by 75% Y/Y Data Center growth and 22% sequential acceleration. The "Grace Blackwell is king of inference" narrative aligns with the Pro Viz segment up 159% Y/Y on "exceptional Blackwell demand" and Gaming up 47% Y/Y.
+
+Minor inconsistency: the qualitative tone is uniformly bullish, but full-year GAAP gross margin compression (-3.9 pts) is not addressed in the headline narrative — investors must dig into footnotes to find the H20 charge explanation. Additionally, Q4 GAAP net income ($43.0B) was inflated by $5.5B in equity security gains; non-GAAP net income of $39.6B is a cleaner read and arguably more representative of operating performance.
+
+Overall, reported metrics support — and in margin/cash flow terms exceed — the management narrative, with disclosure quality adequate but requiring footnote-level reading to fully reconcile.

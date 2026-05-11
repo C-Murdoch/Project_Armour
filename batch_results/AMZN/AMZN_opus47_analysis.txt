@@ -1,0 +1,49 @@
+# Amazon Q1 2026 Analysis
+
+## (1) Business Momentum Implications
+
+The trajectory points to broad-based acceleration, particularly in higher-margin segments:
+
+- **AWS growth re-accelerated to 28% Y/Y** (vs. 17% in Q1 2025), described by Jassy as the "fastest growth in 15 quarters." The sequential ramp—17%→17%→20%→24%→28%—shows clear momentum.
+- **Consolidated net sales growth ex-FX accelerated to 15%** (vs. 10% in Q1 2025).
+- **WW paid unit growth hit 15%** (vs. 8% in Q1 2025), the strongest in years per management.
+- **Advertising grew 22% ex-FX** to $17.2B, sustaining a >20% growth pace for five consecutive quarters.
+- **Operating margin expanded to 13.1%** (from 11.8%), with AWS margin at 37.7%.
+
+*Interpretation:* The simultaneous acceleration across AWS, units, and advertising suggests AI-driven demand is translating into both cloud consumption and retail engagement—not just narrative. The OpenAI/Anthropic/Meta commitments imply a multi-year AWS revenue tailwind already locked in.
+
+**Counter-signal:** TTM free cash flow collapsed from $25.9B to $1.2B (-95%), driven by capex ($147.3B TTM, +67% Y/Y). Long-term debt grew from $65.6B to $119.1B in one quarter (+$53.4B in proceeds). The business is funding a massive AI infrastructure build through debt rather than cash flow.
+
+## (2) Guidance Precision and Credibility
+
+Q2 2026 guidance:
+- **Revenue: $194.0–199.0B** (16–19% growth) — a $5B range, ~2.5% wide, consistent with Amazon's historical practice.
+- **Operating income: $20.0–24.0B** — a $4B range (20% wide), notably broader than revenue range, reflecting capex-driven D&A volatility and Prime Day timing.
+
+**Credibility indicators:** Q1 actual operating income ($23.9B) came in well above the implied prior trajectory, and Q1 revenue growth (17%) suggests the 16–19% Q2 guide is achievable rather than aspirational. The explicit Prime Day assumption and FX call-out (~10 bps unfavorable) reflect specificity.
+
+*Interpretation:* The wide OI range (±10% from midpoint) likely embeds genuine uncertainty about AI infrastructure depreciation timing and AWS capacity utilization economics, not sandbagging.
+
+## (3) Key Risks and Uncertainties
+
+**Explicitly cited:** FX, energy prices, tariffs/trade policy, memory chip supply, recessionary demand, interest rates, regulatory/litigation risk.
+
+**Directly implied by data:**
+- **Capex/FCF risk:** $151B TTM capex against $148.5B operating cash flow leaves essentially no organic cushion. Continued AI investment depends on debt markets remaining accommodative.
+- **Customer concentration in AI:** Anthropic (5 GW), OpenAI (2 GW), Meta commitments concentrate AWS growth on a few hyperscale AI customers whose own economics are unproven.
+- **Anthropic mark-to-market exposure:** $16.8B pre-tax gain on Anthropic investment drove 55% of the Y/Y net income increase ($30.3B vs. $17.1B). This is non-recurring and reverses if Anthropic valuation declines. Stripping it out, net income would be ~$17.4B—roughly flat Y/Y.
+- **International margin volatility:** International OI margin swung from 4.1% (Q2 2025) to 2.1% (Q4 2025) to 3.6% (Q1 2026), suggesting limited operational predictability.
+- **AWS margin compression risk:** TTM AWS margin declined from 37.5% to 35.2% despite revenue acceleration, implying capex/depreciation are running ahead of revenue ramp.
+
+## (4) Consistency of Results vs. Narrative
+
+**Largely consistent:**
+- Jassy's claims about AWS (28%, 15-quarter high), unit growth (15%), and advertising ($70B+ TTM = $13.9+15.7+17.7+21.3+17.2 ≈ $70B inferred) reconcile to reported figures.
+- The "biggest inflections of our lifetime" framing aligns with the unprecedented capex surge and customer commitments disclosed.
+
+**Tensions worth flagging:**
+- Headline net income growth of 77% is heavily flattered by the Anthropic gain; management discloses this transparently in the bullet points but the press release lead emphasizes EPS without that caveat.
+- Free cash flow's 95% decline is disclosed but not addressed in Jassy's commentary, which focuses exclusively on growth metrics.
+- AWS TTM margin compression (37.5%→35.2%) is not highlighted, though Q1 standalone margin of 37.7% is favorable.
+
+*Interpretation:* The narrative is selectively framed—accurate but emphasizing acceleration while underweighting the cash-flow and margin investment costs. Investors must independently weigh the AI capex bet against disclosed customer commitments.

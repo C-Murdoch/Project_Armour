@@ -1,0 +1,27 @@
+(1)  Business momentum implied by the financial trajectory  
+–  Top-line: First-quarter reported net revenue rose 12 % to $12.5 bn while organic revenue (ex-FX and M&A) advanced 10 %. Unit-case volume increased 3 %, so most of the revenue expansion came from volume and an 8 % lift in concentrate shipments. (Calendar effects added six extra selling days, explicitly putting concentrate sales “5 points ahead of unit case volume.”) Even after adjusting for the calendar, organic revenue growth still materially exceeds the company’s full-year target of 4–5 %.  
+–  Pricing: Price/mix was only +2 %, indicating the business is presently expanding more through volume/mix than price hikes.  
+–  Profitability: Operating income climbed 19 % and comparable currency-neutral operating income was +12 %. Operating margin widened to 35.0 % from 32.9 % (up 210 bp), driven by scale leverage and lower operating expenses, though partly offset by higher input costs and stepped-up marketing expenditure.  
+–  Bottom line: GAAP EPS grew 18 % to $0.91; comparable EPS rose an identical 18 % to $0.86, aided by a 6-point (GAAP) / 3-point (comparable) currency tail-wind.  
+–  Segment breadth: EMEA, Latin America and North America all delivered double-digit operating-income growth; Bottling Investments jumped 62 %. Asia Pacific was a weak spot (operating income –14 %, price/mix –6 %).  
+Interpretation: Momentum is clearly positive, but roughly half of the incremental concentrate growth and several percentage points of EPS growth came from non-recurring factors (extra days and FX). Stripping those out, underlying growth is still solid but closer to the high single digits.
+
+(2)  Precision and credibility of guidance  
+Facts: Management reaffirmed 2026 organic revenue growth of 4–5 % and now forecasts comparable EPS growth of 8–9 % (including a 3 % FX benefit and a 1 % M&A head-wind). They explicitly cannot reconcile the guidance to GAAP “without unreasonable efforts” and warn that CCBA’s sale, FX and “items impacting comparability” could materially change reported numbers.  
+Assessment:  
+• The guidance assumes current FX rates and a second-half close of the CCBA sale—two conditions outside management’s control.  
+• Q1 organic revenue already delivered +10 %, implying the back half must decelerate sharply to meet the 4–5 % full-year band; management does note that fourth-quarter results will have six fewer selling days, supporting the lower run-rate.  
+• The tax-rate outlook (19.9 %) excludes a large IRS litigation exposure that the company concedes could alter results.  
+Given these caveats, the guidance is framed conservatively but lacks high precision; credibility is adequate yet contingent on external factors explicitly flagged.
+
+(3)  Key risks and uncertainties (explicit or implied)  
+— Calendar distortion: Six extra days in Q1 and six fewer in Q4 create volatility.  
+— Currency: Q1 enjoyed a 6-point EPS tail-wind; guidance relies on “current rates,” so a dollar reversal would hurt results.  
+— Commodity/input inflation: Higher input costs already pressured comparable operating income in several segments.  
+— Asia Pacific softness: Operating income –14 % and price/mix –6 % highlight risk from affordability initiatives and adverse mix in a large region.  
+— CCBA divestiture: Guidance embeds a second-half close; regulatory delay or valuation changes would shift revenues and EPS.  
+— IRS litigation: The underlying tax-rate forecast excludes potential adverse judgments.  
+— Forward-looking statement section adds macro, geopolitical conflict, supply-chain disruption, labor unrest and sustainability regulation as further uncertainties.
+
+(4)  Consistency of reported results with management’s narrative  
+Management opened with “We’ve had a strong start to the year…executing locally…navigating a dynamic environment.” The data are largely consistent: double-digit revenue/EPS growth, 210 bp margin expansion, share gains in NARTD, and examples of locally tailored marketing (Chinese New Year AI campaign, Ramadan activations, Brazil Carnival) correspond with volume outperformance in China, the U.S., India and Brazil. The narrative also acknowledges “dynamic environment,” which aligns with segmental divergence (Asia Pacific profit decline, modest price/mix). Therefore, reported numbers substantiate the headline message, with the exception—implicitly recognized—of the Asia Pacific setback. Overall, management’s story is supported by the underlying figures presented in the release.

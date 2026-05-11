@@ -1,0 +1,46 @@
+# Broadcom Inc. Q1 Fiscal Year 2026 Earnings Summary
+
+Note: The provided document is a press release (Exhibit 99.1), not an earnings call transcript. There is no analyst Q&A content available. The summary below is grounded entirely in the press release contents.
+
+## (1) Reported Financial Figures
+
+**Q1 FY2026 (quarter ended February 1, 2026):**
+- Net revenue: $19,311 million, +29% YoY (vs. $14,916M in Q1 FY25)
+- GAAP net income: $7,349 million (+34% YoY); Non-GAAP net income: $10,185 million (+30% YoY)
+- GAAP diluted EPS: $1.50 (+32% YoY); Non-GAAP diluted EPS: $2.05 (+28% YoY)
+- Adjusted EBITDA: $13,128 million (+30% YoY), 68% of revenue
+- Cash from operations: $8,260 million (+35% YoY)
+- Capital expenditures: $250 million
+- Free cash flow: $8,010 million (+33% YoY), 41% of revenue
+- Cash and cash equivalents (end of quarter): $14,174 million (vs. $16,178M prior fiscal quarter end)
+
+**Segment revenue (Q1 FY26):**
+- Semiconductor solutions: $12,515 million (+52% YoY)
+- Infrastructure software: $6,796 million (+1% YoY)
+
+**AI revenue (Q1 FY26):** $8.4 billion, +106% YoY
+
+**Capital returns (Q1 FY26):** $10.9 billion total — $3.1 billion cash dividends + $7.8 billion stock repurchases. Dividend paid Dec 31, 2025 of $0.65/share totaled $3,086 million.
+
+## (2) Management's Stated Drivers and Commentary
+
+**Hock Tan (President and CEO):** Attributed record Q1 revenue to "continued strength in AI semiconductor solutions." Stated Q1 AI revenue of $8.4 billion grew 106% YoY, "above our forecast, driven by robust demand for custom AI accelerators and AI networking." Said "AI revenue growth is accelerating."
+
+**Kirsten Spears (CFO):** Noted consolidated revenue grew 29% YoY to a record $19.3 billion and Adjusted EBITDA increased 30% YoY to a record $13.1 billion (68% of revenue). Reiterated commitment "to return excess cash to shareholders."
+
+## (3) Forward Guidance (as stated)
+
+**Q2 FY2026 (ending May 3, 2026):**
+- Revenue guidance: approximately $22.0 billion, +47% YoY
+- Adjusted EBITDA guidance: approximately 68% of projected revenue
+- AI semiconductor revenue expected: $10.7 billion in Q2
+
+**Capital return actions announced:**
+- Quarterly cash dividend of $0.65 per share, payable March 31, 2026 (record date March 23, 2026)
+- New $10 billion share repurchase authorization through December 31, 2026
+
+Management noted it is "not readily able to provide a reconciliation of projected Adjusted EBITDA to projected net income without unreasonable effort."
+
+## (4) Analyst Q&A Themes
+
+Not applicable. The provided document is a press release and does not contain analyst Q&A. No conference call transcript content was provided for review, though the release notes a conference call was scheduled for 2:00 p.m. Pacific Time on March 4, 2026.

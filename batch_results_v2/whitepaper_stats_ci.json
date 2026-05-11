@@ -1,0 +1,194 @@
+{
+  "n_boot": 5000,
+  "seed": 20260506,
+  "full_panel": [
+    {
+      "model_key": "gpt55",
+      "model_label": "GPT-5.5 Pro",
+      "n_pairs": 29,
+      "total_claims": 742,
+      "accuracy_pct": 74.3,
+      "accuracy_ci95": [
+        69.4,
+        78.6
+      ],
+      "fab_rate_pct": 5.1,
+      "fab_ci95": [
+        3.5,
+        6.9
+      ],
+      "fail_rate_pct": 8.2,
+      "fail_ci95": [
+        5.9,
+        10.8
+      ]
+    },
+    {
+      "model_key": "o3",
+      "model_label": "OpenAI o3",
+      "n_pairs": 55,
+      "total_claims": 2038,
+      "accuracy_pct": 71.5,
+      "accuracy_ci95": [
+        68.1,
+        74.7
+      ],
+      "fab_rate_pct": 5.3,
+      "fab_ci95": [
+        3.9,
+        6.9
+      ],
+      "fail_rate_pct": 11.0,
+      "fail_ci95": [
+        8.8,
+        13.4
+      ]
+    },
+    {
+      "model_key": "opus47",
+      "model_label": "Claude Opus 4.7",
+      "n_pairs": 59,
+      "total_claims": 2220,
+      "accuracy_pct": 60.0,
+      "accuracy_ci95": [
+        57.0,
+        62.9
+      ],
+      "fab_rate_pct": 10.6,
+      "fab_ci95": [
+        8.7,
+        12.7
+      ],
+      "fail_rate_pct": 15.5,
+      "fail_ci95": [
+        12.8,
+        18.3
+      ]
+    },
+    {
+      "model_key": "claude",
+      "model_label": "Claude Sonnet 4.6",
+      "n_pairs": 60,
+      "total_claims": 2372,
+      "accuracy_pct": 59.6,
+      "accuracy_ci95": [
+        56.9,
+        62.3
+      ],
+      "fab_rate_pct": 8.5,
+      "fab_ci95": [
+        6.7,
+        10.4
+      ],
+      "fail_rate_pct": 20.5,
+      "fail_ci95": [
+        18.1,
+        23.0
+      ]
+    }
+  ],
+  "matched_subset": {
+    "tickers": [
+      "AAPL",
+      "ABBV",
+      "AMD",
+      "AMZN",
+      "AVGO",
+      "BA",
+      "BAC",
+      "BLK",
+      "CAT",
+      "COST",
+      "CVX",
+      "GOOGL",
+      "GS"
+    ],
+    "n_cells": 104,
+    "per_model": [
+      {
+        "model_key": "gpt55",
+        "model_label": "GPT-5.5 Pro",
+        "n_pairs": 26,
+        "total_claims": 662,
+        "accuracy_pct": 76.1,
+        "accuracy_ci95": [
+          72.5,
+          79.9
+        ],
+        "fab_rate_pct": 5.0,
+        "fab_ci95": [
+          3.3,
+          6.9
+        ],
+        "fail_rate_pct": 7.3,
+        "fail_ci95": [
+          5.2,
+          9.3
+        ]
+      },
+      {
+        "model_key": "o3",
+        "model_label": "OpenAI o3",
+        "n_pairs": 26,
+        "total_claims": 1006,
+        "accuracy_pct": 75.5,
+        "accuracy_ci95": [
+          70.8,
+          79.7
+        ],
+        "fab_rate_pct": 4.9,
+        "fab_ci95": [
+          2.8,
+          7.3
+        ],
+        "fail_rate_pct": 10.6,
+        "fail_ci95": [
+          7.6,
+          14.1
+        ]
+      },
+      {
+        "model_key": "opus47",
+        "model_label": "Claude Opus 4.7",
+        "n_pairs": 26,
+        "total_claims": 950,
+        "accuracy_pct": 63.8,
+        "accuracy_ci95": [
+          59.9,
+          67.5
+        ],
+        "fab_rate_pct": 8.4,
+        "fab_ci95": [
+          6.2,
+          10.9
+        ],
+        "fail_rate_pct": 16.1,
+        "fail_ci95": [
+          12.6,
+          19.6
+        ]
+      },
+      {
+        "model_key": "claude",
+        "model_label": "Claude Sonnet 4.6",
+        "n_pairs": 26,
+        "total_claims": 969,
+        "accuracy_pct": 62.3,
+        "accuracy_ci95": [
+          57.7,
+          66.3
+        ],
+        "fab_rate_pct": 7.4,
+        "fab_ci95": [
+          4.8,
+          10.5
+        ],
+        "fail_rate_pct": 21.3,
+        "fail_ci95": [
+          17.4,
+          25.3
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+# Goldman Sachs 1Q26 Earnings Summary
+
+## 1. Financial Figures Reported
+
+**Firmwide Results (1Q26):**
+- Net Revenues: $17.23 billion (+14% YoY, +28% QoQ)
+- Net Earnings: $5.63 billion (+19% YoY)
+- Diluted EPS: $17.55 (+24% YoY)
+- Annualized ROE: 19.8%; Annualized ROTE: 21.3%
+- Book Value Per Share: $361.19 (+1.0% YTD)
+- Provision for credit losses: $315 million
+- Operating expenses: $10.43 billion (+14% YoY); Efficiency ratio: 60.5%
+- Effective tax rate: 13.2% (vs. 21.4% full-year 2025)
+
+**Segment Net Revenues:**
+- Global Banking & Markets: $12.74 billion (+19% YoY); Investment banking fees $2.84B (+48%), FICC $4.01B (-10%), Equities $5.33B (+27%, record), Other $561M (+181%)
+- Asset & Wealth Management: $4.08 billion (+10% YoY); Management/other fees $3.08B; Pre-tax margin 23%
+- Platform Solutions: $411 million (-33% YoY)
+
+**Key Metrics:**
+- Record AUS: $3.65 trillion (+$44B QoQ); long-term net inflows $62B (33rd consecutive quarter)
+- Loans: $253 billion; net charge-off rate 0.0%
+- Net interest income: $3.56 billion (+23% YoY)
+- Standardized CET1: 12.5% (down from 14.3%); SLR: 4.6%
+- Capital returned: $6.38B ($5.00B buybacks / 5.4M shares; $1.38B dividends)
+- Deposits: $561 billion; Total assets: $2.06 trillion
+- Alternatives fundraising: $26B in 1Q26 ($464B since 2019)
+
+## 2. Management's Stated Drivers
+
+CEO David Solomon stated Goldman delivered "very strong performance for our shareholders this quarter, even as market conditions became more volatile," noting clients depend on them for "high quality execution and insights amid the broader uncertainty." He emphasized "the geopolitical landscape remains very complex – so disciplined risk management must remain core to how we operate."
+
+Drivers cited:
+- GBM growth driven by significantly higher Advisory and Equity underwriting; record Equities financing (driven by prime financing); higher cash products in intermediation
+- FICC weakness in interest rate products and mortgages, partially offset by commodities and currencies
+- AWM gains from higher average AUS and incentive fee performance; offset by lower deposit spreads on Marcus deposits
+- Platform Solutions decline reflected net markdowns on Apple Card loan portfolio (held for sale)
+- Higher operating expenses from transaction-based expenses and improved-performance compensation
+- Completed acquisitions of Industry Ventures (1Q26) and Innovator Capital Management (2Q26)
+- #1 in announced/completed M&A and equity offerings; #2 in leveraged lending and high-yield debt
+
+## 3. Forward Guidance
+
+No explicit numerical forward guidance was provided in the transcript. Forward-looking references were limited to: Investment banking fees backlog decreased slightly QoQ (Advisory down, Debt underwriting up), and pending transition of the Apple Card program.
+
+## 4. Analyst Q&A Themes
+
+The provided transcript contains no analyst Q&A section; only the earnings results presentation and cautionary notes were included.

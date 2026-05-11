@@ -1,0 +1,50 @@
+# Apple Inc. Fiscal Q2 2026 Earnings Summary
+
+**Note:** The provided document is a press release (Exhibit 99.1, Form 8-K) for the quarter ended March 28, 2026. It is not an earnings call transcript, so analyst Q&A is not available. The summary below is grounded entirely in the press release content.
+
+## 1. Reported Financial Figures
+
+**Q2 FY2026 (Three Months Ended March 28, 2026):**
+- Total revenue: $111.2 billion (up 17% YoY vs. $95.359B)
+- Products revenue: $80.208B (vs. $68.714B)
+- Services revenue: $30.976B (vs. $26.645B) — all-time high
+- Gross margin: $54.781B (vs. $44.867B)
+- Operating income: $35.885B (vs. $29.589B)
+- Net income: $29.578B (vs. $24.780B)
+- Diluted EPS: $2.01, up 22% YoY (vs. $1.65)
+- R&D expense: $11.419B (vs. $8.550B)
+- Operating cash flow: over $28 billion (quarter); $82.627B for six months
+
+**Revenue by Category (Q2):**
+- iPhone: $56.994B (vs. $46.841B) — March quarter record
+- Mac: $8.399B; iPad: $6.914B; Wearables/Home/Accessories: $7.901B; Services: $30.976B
+
+**Revenue by Segment (Q2):**
+- Americas: $45.093B; Europe: $28.055B; Greater China: $20.497B; Japan: $8.401B; Rest of Asia Pacific: $9.138B
+
+**Balance Sheet (as of March 28, 2026):**
+- Cash and cash equivalents: $45.572B
+- Total assets: $371.082B; Total liabilities: $264.591B; Shareholders' equity: $106.491B
+
+## 2. Management's Stated Drivers and Commentary
+
+**Tim Cook (CEO):**
+- "Best March quarter ever" with double-digit growth across every geographic segment
+- iPhone March quarter revenue record driven by "extraordinary demand for the iPhone 17 lineup"
+- Services achieved another all-time record
+- Highlighted product introductions: iPhone 17e, M4-powered iPad Air, and launch of MacBook Neo
+
+**Kevan Parekh (CFO):**
+- Over $28 billion in operating cash flow generated during the quarter
+- New March quarter records for both operating cash flow and EPS
+- New all-time high for installed base of active devices across all major product categories and geographic segments
+
+## 3. Forward Guidance
+
+No quantitative forward revenue or earnings guidance is provided in the press release. Capital return actions announced:
+- Cash dividend of $0.27 per share, an increase of 4%, payable May 14, 2026 (record date May 11, 2026)
+- Board authorized an additional share repurchase program of up to $100 billion
+
+## 4. Analyst Q&A Themes
+
+Not available. The document is a press release. Apple noted a live-streamed Q2 2026 conference call scheduled for 2:00 p.m. PT on April 30, 2026, but no Q&A transcript was provided in the source material.

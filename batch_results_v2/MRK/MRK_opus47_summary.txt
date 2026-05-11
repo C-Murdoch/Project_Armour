@@ -1,0 +1,46 @@
+# Merck & Co., Inc. — Structured Summary
+
+**Note:** The source provided is an exhibit containing financial tables (income statement, GAAP/non-GAAP reconciliation, franchise/product sales, geographic sales, other income/expense). No earnings call dialogue, management commentary, forward guidance, or analyst Q&A is included in the transcript. Accordingly, sections (2), (3), and (4) cannot be populated from the source. Below is a summary strictly limited to figures explicitly reported.
+
+## (1) Reported Financial Figures
+
+**Consolidated Results — 1Q 2026 vs. 1Q 2025 (GAAP, $ millions):**
+- Sales: $16,286 vs. $15,529
+- Cost of sales: $4,195 vs. $3,419
+- Selling, general and administrative: $2,700 vs. $2,552
+- Research and development: $12,592 vs. $3,621
+- Other (income) expense, net: $0 vs. $(35)
+- (Loss) Income Before Taxes: $(3,534) vs. $5,903
+- Net (Loss) Income: $(4,243) vs. $5,085
+- Net (Loss) Income Attributable to Merck: $(4,240) vs. $5,079
+- (Loss) EPS Assuming Dilution: $(1.72) vs. $2.01
+- Tax Rate: -20.1% vs. 13.9%
+- Average diluted shares: 2,472M vs. 2,531M
+
+**Full-Year 2025 GAAP:** Sales $65,011M; Net Income attributable to Merck $18,254M; EPS $7.28; Tax rate 13.3%.
+
+**1Q 2025 Non-GAAP Reconciliation:** Non-GAAP Income Before Taxes $6,548M; Non-GAAP Net Income $5,617M; Non-GAAP EPS $2.22; Non-GAAP tax rate 14.2%. Adjustments included acquisition/divestiture-related costs ($647M pretax), restructuring costs ($105M pretax), and equity securities income ($107M).
+
+**Pharmaceutical Sales — 1Q 2026 vs. 1Q 2025 ($ millions):**
+- Total Pharmaceutical: $14,349 vs. $13,638
+- Keytruda (Global): $7,906 vs. $7,205 (U.S. $4,599 vs. $4,308; Int'l $3,307 vs. $2,897)
+- Gardasil/Gardasil 9 (Global): $1,069 vs. $1,327; China: $0 vs. $193
+- Total Vaccines (Global): $2,314 vs. $2,607
+- Koselugo alliance revenue (Global): $161 vs. $44
+
+**Animal Health:** $1,791M vs. $1,588M (Int'l $1,272 vs. $1,086); Livestock $1,064M reported for 1Q 2026.
+
+**Geographic Pharmaceutical Mix — 1Q 2026:** U.S. $8,512M (59.3%); Europe $2,725M (19.0%); other regions reported as percentages only.
+
+**Other (Income) Expense, Net — 1Q 2026 vs. 1Q 2025 ($ millions):** Interest income $(35) vs. $(109); Equity securities income $(168) vs. $(90); Pension credit $(134) vs. $(148); Other, net $(42) vs. $(91); Total $0 vs. $(35).
+
+**Milestone payments (Other Revenues):** $132M (1Q 2026) vs. $95M (1Q 2025).
+
+## (2) Management Drivers and Commentary
+Not provided in the transcript.
+
+## (3) Forward Guidance
+Not provided in the transcript.
+
+## (4) Analyst Q&A Themes
+Not provided in the transcript.

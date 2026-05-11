@@ -1,0 +1,48 @@
+# Boeing First Quarter 2026 Results Summary
+
+**Note:** The provided document is an earnings press release, not an earnings call transcript. There is no analyst Q&A content available. Below is a summary based strictly on the press release.
+
+## (1) Reported Financial Figures — Q1 2026 (vs. Q1 2025)
+
+**Consolidated:**
+- Revenue: $22.2 billion (up 14% from $19.5 billion)
+- GAAP earnings from operations: $448 million (down 3% from $461 million)
+- Operating margin: 2.0% (vs. 2.4%)
+- Core operating earnings (non-GAAP): $293 million (up 47% from $199 million)
+- Core operating margin: 1.3% (vs. 1.0%)
+- Net loss: ($7) million (vs. ($31) million)
+- GAAP diluted loss per share: ($0.11); Core loss per share: ($0.20)
+- Operating cash flow: ($179) million; Free cash flow: ($1,454) million
+- CapEx: $1,275 million
+- Cash and marketable securities: $20.9 billion (vs. $29.4 billion at 4Q25)
+- Consolidated debt: $47.2 billion (vs. $54.1 billion)
+- Total backlog: record $695 billion
+- Undrawn credit facilities: $10.0 billion
+
+**Commercial Airplanes:** Revenue $9.2 billion (+13%); loss from operations ($563) million; operating margin (6.1)%; 143 deliveries; 140 net orders; backlog $576 billion / 6,100+ airplanes.
+
+**Defense, Space & Security:** Revenue $7.6 billion (+21%); earnings $233 million (+50%); margin 3.1%; backlog $86 billion (27% non-U.S.).
+
+**Global Services:** Revenue $5.4 billion (+6%); earnings $971 million (+3%); margin 18.1%; backlog $33 billion.
+
+## (2) Management's Stated Drivers and Commentary
+
+Results "primarily reflect higher commercial delivery volume, improved operational performance, and favorable order timing." Higher CapEx reflected investments in Charleston and Saint Louis sites. Cash decline reflected debt repayments and free cash flow usage. BCA results driven by higher deliveries; BDS reflected higher volume and stabilizing operational performance; BGS margin reflected impact of Digital Aviation Solutions divestiture.
+
+CEO Kelly Ortberg cited "strong start to the year," "growing record-breaking backlog," continued focus on safety and quality, and supporting missions like Artemis II.
+
+Notable orders: 25 737-10 + 25 737-8 (Aviation Capital Group); 30 787-10 (Delta); 20 737-8 (Air India). BDS signed seven-year PAC-3 Seeker framework agreement; Rheinmetall partnership for MQ-28 Ghost Bat (Germany). BGS secured largest-ever Landing Gear Exchange Program with Singapore Airlines Group.
+
+## (3) Forward Guidance as Stated
+
+- 737 program producing at 42/month
+- 787 program stabilizing production at 8/month
+- 737-7 and 737-10 certification expected in 2026; first delivery anticipated 2027
+- 777-9: Type Inspection Authorization 4a phase begun; first delivery anticipated 2027
+- 787-9 and 787-10 received FAA certification for increased maximum takeoff weight
+
+No specific revenue, EPS, or cash flow guidance figures were provided.
+
+## (4) Analyst Q&A Themes
+
+Not applicable — the source document is a press release and contains no analyst Q&A.

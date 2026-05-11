@@ -1,0 +1,23 @@
+**NVIDIA Q4 Fiscal 2026 Earnings Call Summary**
+
+**Financial Figures:**
+NVIDIA reported record revenue for Q4 FY26 at $68.1 billion, marking a 20% increase from Q3 and a 73% rise year-over-year. The full fiscal year 2026 revenue reached $215.9 billion, up 65% from the previous year. The Data Center segment contributed significantly with $62.3 billion in Q4, up 22% from Q3 and 75% year-over-year. GAAP and non-GAAP gross margins for the quarter were 75.0% and 75.2%, respectively. GAAP and non-GAAP earnings per diluted share for Q4 were $1.76 and $1.62, respectively. For the fiscal year, these figures were $4.90 and $4.77.
+
+**Management Commentary:**
+CEO Jensen Huang highlighted the exponential growth in computing demand, driven by the AI inflection point. He emphasized the leadership of Grace Blackwell with NVLink in inference technology, offering significantly lower costs per token. Huang noted the rapid enterprise adoption of AI agents and the substantial investments by customers in AI compute infrastructure, which he described as the "factories powering the AI industrial revolution."
+
+**Forward Guidance:**
+For Q1 FY27, NVIDIA expects revenue of $78.0 billion, plus or minus 2%, excluding any Data Center compute revenue from China. GAAP and non-GAAP gross margins are projected at 74.9% and 75.0%, respectively, with a 0.1% impact from stock-based compensation expense. Operating expenses are anticipated to be approximately $7.7 billion (GAAP) and $7.5 billion (non-GAAP), including $1.9 billion in stock-based compensation. The expected tax rate for FY27 is between 17.0% and 19.0%.
+
+**Key Analyst Q&A Themes:**
+1. **AI and Data Center Growth:** Analysts focused on the drivers behind the substantial growth in the Data Center segment, particularly the impact of AI and accelerated computing. Management attributed this to major platform shifts and strategic partnerships with cloud providers and tech giants like Meta.
+
+2. **Product Innovations and Partnerships:** Questions were raised about the new NVIDIA Rubin platform and its potential market impact. Management discussed its 10x reduction in inference token cost and partnerships with AWS, Google Cloud, and others.
+
+3. **China Market Exclusion:** Analysts inquired about the exclusion of China from the Q1 FY27 outlook. Management clarified that this was a precautionary measure due to geopolitical uncertainties affecting Data Center compute revenue.
+
+4. **Stock-Based Compensation Inclusion:** There was interest in the decision to include stock-based compensation in non-GAAP measures starting FY27. Management explained this as a move to align with industry practices and provide a clearer picture of financial performance.
+
+5. **Gaming and Professional Visualization Segments:** Analysts questioned the decline in Gaming revenue from Q3 and the significant growth in Professional Visualization. Management cited seasonal inventory adjustments for Gaming and strong demand for Blackwell in Professional Visualization.
+
+Overall, NVIDIA's earnings call highlighted robust financial performance driven by AI and Data Center advancements, strategic partnerships, and a forward-looking approach to financial reporting and market challenges.

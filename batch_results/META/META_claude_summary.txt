@@ -1,0 +1,58 @@
+# Structured Summary: Meta Platforms, Inc. Debt Offering — Underwriting Agreement (April 30, 2026)
+
+---
+
+## Important Preliminary Note
+
+**This document is not an earnings call transcript.** It is a legal underwriting agreement (Exhibit 1.1) governing Meta Platforms, Inc.'s issuance of senior notes. It contains no earnings call content, no management earnings commentary, no forward operational guidance, and no analyst Q&A. The summary below reflects only what is explicitly stated in this document.
+
+---
+
+## (1) Exact Financial Figures Reported
+
+**Total Offering Size: $25,000,000,000** across six tranches:
+
+| Tranche | Principal Amount | Coupon | Maturity | Purchase Price |
+|---|---|---|---|---|
+| 2031 Notes | $3,000,000,000 | 4.550% | May 15, 2031 | 99.865% |
+| 2033 Notes | $2,000,000,000 | 4.875% | May 15, 2033 | 99.813% |
+| 2036 Notes | $6,000,000,000 | 5.250% | May 15, 2036 | 99.520% |
+| 2046 Notes | $4,000,000,000 | 6.200% | May 15, 2046 | 99.686% |
+| 2056 Notes | $6,000,000,000 | 6.300% | May 15, 2056 | 99.463% |
+| 2066 Notes | $4,000,000,000 | 6.450% | May 15, 2066 | 99.454% |
+
+- **Closing Date:** May 4, 2026, at 10:00 a.m.
+- **Interest Payment Dates:** May 15 and November 15, commencing November 15, 2026
+- **Interest accrual:** From May 4, 2026 on all tranches
+- **Governing Indenture:** Base Indenture dated August 9, 2022, supplemented by the fifth supplemental indenture dated May 4, 2026
+- **Trustee:** U.S. Bank Trust Company, National Association
+
+**Lead Underwriter Allocations (Citigroup Global Markets Inc. and Morgan Stanley & Co. LLC — equal shares each):**
+- 2031 Notes: $1,050,000,000 each
+- 2033 Notes: $700,000,000 each
+- 2036 Notes: $2,100,000,000 each
+- 2046 Notes: $1,400,000,000 each
+- 2056 Notes: $2,100,000,000 each
+- 2066 Notes: $1,400,000,000 each
+
+---
+
+## (2) Management's Stated Drivers and Commentary
+
+No management earnings commentary or business drivers are stated in this document. The agreement contains only legal representations and warranties, including that: no material adverse change has occurred in the Company's financial condition; the Company is not an investment company; Ernst & Young LLP serves as independent auditor; the Company is Sarbanes-Oxley compliant; and proceeds will be applied as described in the Time of Sale Prospectus under "Use of Proceeds." No specific use of proceeds is described within this document itself.
+
+---
+
+## (3) Forward Guidance
+
+No operational or financial forward guidance is provided. The document states the Company covenants to apply net proceeds "in the manner described under the caption 'Use of Proceeds' in the Time of Sale Prospectus and the Prospectus," but that document is not included here.
+
+---
+
+## (4) Key Analyst Q&A Themes
+
+**None.** This is a legal underwriting agreement, not an earnings call transcript. No analyst questions or management responses are present.
+
+---
+
+*This summary is grounded exclusively in the provided document. No external context has been added.*

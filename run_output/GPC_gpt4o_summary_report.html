@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Armour Audit — GPC_gpt4o_summary</title>
+<style>
+:root {
+  --fg: #1a1a1a; --muted: #6b6b6b; --line: #e1e1e1; --bg: #fafafa;
+}
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--fg); background: #fff; margin: 0; padding: 0;
+  font-size: 14px; line-height: 1.5;
+}
+.wrap { max-width: 1100px; margin: 0 auto; padding: 32px 24px 96px; }
+header { border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 24px; }
+h1 { font-size: 22px; margin: 0 0 4px 0; font-weight: 600; }
+.sub { color: var(--muted); font-size: 13px; }
+.scorebar {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px;
+  margin: 20px 0 28px;
+}
+.score {
+  background: var(--bg); border: 1px solid var(--line); border-radius: 6px;
+  padding: 12px 14px;
+}
+.score .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.score .val { font-size: 22px; font-weight: 600; margin-top: 2px; }
+.score.overall { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
+.score.overall .label { color: #aaa; }
+
+.dist { margin: 12px 0 28px; }
+.dist .row { display: flex; align-items: center; gap: 10px; padding: 4px 0; font-size: 13px; }
+.dist .swatch { width: 14px; height: 14px; border-radius: 3px; border: 1px solid rgba(0,0,0,.1); }
+.dist .name { width: 200px; }
+.dist .count { width: 60px; text-align: right; color: var(--muted); }
+.dist .bar { flex: 1; height: 10px; background: #f0f0f0; border-radius: 5px; overflow: hidden; }
+.dist .bar > div { height: 100%; }
+
+h2 { font-size: 15px; font-weight: 600; margin: 32px 0 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+
+.claim {
+  border: 1px solid var(--line); border-left-width: 4px;
+  border-radius: 4px; padding: 12px 14px; margin-bottom: 10px;
+  background: #fff;
+}
+.claim .head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.claim .id { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); font-size: 12px; }
+.claim .verdict {
+  font-size: 11px; padding: 2px 8px; border-radius: 10px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.04em;
+}
+.claim .meta { font-size: 11px; color: var(--muted); }
+.claim .text { margin: 8px 0 6px; }
+.claim .anchor {
+  font-size: 12px; color: #444; background: var(--bg); padding: 8px 10px;
+  border-radius: 4px; border-left: 3px solid #d0d0d0; margin-top: 6px;
+}
+.claim .anchor .label { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; }
+.claim .flags { margin-top: 6px; }
+.claim .flag {
+  display: inline-block; font-size: 11px; padding: 1px 6px; margin-right: 4px;
+  background: #fbe6e6; color: #a02020; border-radius: 3px;
+}
+.claim .expl { font-size: 12px; color: var(--muted); margin-top: 4px; font-style: italic; }
+
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; }
+</style>
+</head>
+<body><div class="wrap">
+
+<header>
+  <h1>Armour Audit Report</h1>
+  <div class="sub">Source: <code>transcripts\GPC_2024Q4_earnings.txt</code> &nbsp;|&nbsp; Output: <code>run_output\GPC_gpt4o_summary.txt</code></div>
+</header>
+
+<div class="scorebar">
+  <div class="score overall"><div class="label">Overall</div><div class="val">84.3%</div></div>
+  <div class="score"><div class="label">Document Reading</div><div class="val">80.0%</div></div>
+  <div class="score"><div class="label">Math</div><div class="val">70.2%</div></div>
+  <div class="score"><div class="label">Scope</div><div class="val">95.8%</div></div>
+  <div class="score"><div class="label">Reasoning</div><div class="val">100.0%</div></div>
+</div>
+
+<h2>Verdict distribution (24 claims)</h2>
+<div class="dist">
+<div class="row"><div class="swatch" style="background:#e6f7ec;border-color:#0a7a36"></div><div class="name">Pass</div><div class="count">14</div><div class="bar"><div style="width:58.3%;background:#0a7a36"></div></div><div class="count">58.3%</div></div>
+<div class="row"><div class="swatch" style="background:#f1eafa;border-color:#7a4ea0"></div><div class="name">Inference (no anchor)</div><div class="count">1</div><div class="bar"><div style="width:4.2%;background:#7a4ea0"></div></div><div class="count">4.2%</div></div>
+<div class="row"><div class="swatch" style="background:#f1eafa;border-color:#7a4ea0"></div><div class="name">Inference (unverified)</div><div class="count">2</div><div class="bar"><div style="width:8.3%;background:#7a4ea0"></div></div><div class="count">8.3%</div></div>
+<div class="row"><div class="swatch" style="background:#fbe6e6;border-color:#a02020"></div><div class="name">Fail</div><div class="count">6</div><div class="bar"><div style="width:25.0%;background:#a02020"></div></div><div class="count">25.0%</div></div>
+<div class="row"><div class="swatch" style="background:#f7caca;border-color:#5a0000"></div><div class="name">Fabrication</div><div class="count">1</div><div class="bar"><div style="width:4.2%;background:#5a0000"></div></div><div class="count">4.2%</div></div>
+</div>
+
+<h2>Claims</h2>
+<div class="claim" style="border-left-color:#a02020"><div class="head"><span class="id">C001</span><span class="verdict" style="background:#fbe6e6;color:#a02020">Fail</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Genuine Parts Company Fourth Quarter and Full Year 2024 Earnings Call Summary</div><div class="anchor"><div class="label">Source anchor</div>Good morning, and welcome to the Genuine Parts Company fourth quarter and full year 2024 earnings conference call.</div><div class="flags"><span class="flag">entity_not_in_source:Earnings Call Summary</span><span class="flag">entity_not_in_source:Genuine Parts Company Fourth Quarter</span></div><div class="expl">Numeric anchor found but scope fingerprint has unsupported token(s).</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C002</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Total sales for 2024 were reported at $23.5 billion, marking a growth of approximately 1.7% compared to 2023.</div><div class="anchor"><div class="label">Source anchor</div>Their efforts delivered total sales of $23.5 billion in 2024, which represents growth of approximately 1.7% compared to 2023.</div><div class="expl">All numeric tokens in claim are present in anchored source sentence.</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C003</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Global Automotive segment sales reached $14.8 billion, a 4% increase year-over-year.</div><div class="anchor"><div class="label">Source anchor</div>Full year automotive sales were $14.8 billion, an increase of approximately 4% year-over-year.</div><div class="expl">All numeric tokens in claim are present in anchored source sentence.</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C004</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Global Industrial segment sales were $8.7 billion, a decrease of approximately 1.4% from the previous year.</div><div class="anchor"><div class="label">Source anchor</div>In our Global Industrial segment, full year sales were $8.7 billion, a decrease of approximately 1.4% versus the prior year.</div><div class="expl">All numeric tokens in claim are present in anchored source sentence.</div></div>
+<div class="claim" style="border-left-color:#a02020"><div class="head"><span class="id">C005</span><span class="verdict" style="background:#fbe6e6;color:#a02020">Fail</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Adjusted gross margin expanded by 70 basis points for the full year, while adjusted EBITDA margin contracted by 80 basis points to 8.5%.</div><div class="anchor"><div class="label">Source anchor</div>From a total company perspective, adjusted gross margin expanded 70 basis points for the full year, reflecting positive mix and pricing discipline.</div><div class="expl">Claim has partial numeric overlap with source but includes unsupported numeric token(s).</div></div>
+<div class="claim" style="border-left-color:#a02020"><div class="head"><span class="id">C006</span><span class="verdict" style="background:#fbe6e6;color:#a02020">Fail</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Operating cash flow for the year was $1.3 billion, with over $700 million distributed to shareholders through dividends and share repurchases.</div><div class="anchor"><div class="label">Source anchor</div>We distributed over $700 million to shareholders through dividends and share repurchases, and increased our dividend for the 69th consecutive year with a 3% increase.</div><div class="expl">Claim has partial numeric overlap with source but includes unsupported numeric token(s).</div></div>
+<div class="claim" style="border-left-color:#a02020"><div class="head"><span class="id">C007</span><span class="verdict" style="background:#fbe6e6;color:#a02020">Fail</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Fourth quarter sales grew by 3.3%, with an adjusted gross margin of 36.9%.</div><div class="anchor"><div class="label">Source anchor</div>Adjusted gross margin for Q4 was 36.9%, an improvement of 50 basis points versus the prior year quarter.</div><div class="expl">Claim has partial numeric overlap with source but includes unsupported numeric token(s).</div></div>
+<div class="claim" style="border-left-color:#a02020"><div class="head"><span class="id">C008</span><span class="verdict" style="background:#fbe6e6;color:#a02020">Fail</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Adjusted net income for Q4 was $224 million, or $1.61 per diluted share, slightly below analyst expectations of $1.64.</div><div class="anchor"><div class="label">Source anchor</div>Adjusted net income for Q4 was $224 million or $1.61 per diluted share.</div><div class="expl">Claim has partial numeric overlap with source but includes unsupported numeric token(s).</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C009</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Full year adjusted net income was approximately $1.1 billion, or $8.16 per diluted share.</div><div class="anchor"><div class="label">Source anchor</div>On a full year basis, adjusted net income was approximately $1.1 billion or $8.16 per diluted share.</div><div class="expl">All numeric tokens in claim are present in anchored source sentence.</div></div>
+<div class="claim" style="border-left-color:#7a4ea0"><div class="head"><span class="id">C010</span><span class="verdict" style="background:#f1eafa;color:#7a4ea0">Inference (unverified)</span><span class="meta">type: numeric &middot; origin: Inference</span></div><div class="text">CEO Will Stengel highlighted the company&#x27;s resilience in a challenging demand environment, with foundational improvements and a strong employee engagement rate of 81%.</div><div class="anchor"><div class="label">Source anchor</div>Despite a challenging demand environment throughout the year, our teams executed well, and I am encouraged by the foundational improvements we are making across the business.</div><div class="expl">Analytical numeric claim — numbers not found in anchor or derivable from source.</div></div>
+<div class="claim" style="border-left-color:#5a0000"><div class="head"><span class="id">C011</span><span class="verdict" style="background:#f7caca;color:#5a0000">Fabrication</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Growth in the automotive segment was primarily driven by acquisitions, with over 100 completed in 2024.</div><div class="anchor"><div class="label">Source anchor</div>Comparable sales for the full year were approximately flat, with growth driven primarily by acquisitions completed during the year.</div><div class="expl">Numeric tokens in claim are not found in the anchored source sentence and not derivable.</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C012</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: entity &middot; origin: Restatement</span></div><div class="text">The industrial segment faced headwinds from weak industrial demand, though Motion North America maintained strong margins.</div><div class="anchor"><div class="label">Source anchor</div>However, Motion North America maintained strong margins at approximately 13% despite volume pressures.</div><div class="expl">Anchor found in source with lexical overlap.</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C013</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">The company realized $45 million in cost savings from its restructuring program in 2024, with expectations of $100 to $125 million in additional savings for 2025.</div><div class="anchor"><div class="label">Source anchor</div>Bert, on the restructuring savings, you mentioned $45 million realized in 2024 and $100 to $125 million expected in 2025.</div><div class="expl">All numeric tokens in claim are present in anchored source sentence.</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C014</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">For 2025, Genuine Parts Company projects total sales growth of 2% to 4%.</div><div class="anchor"><div class="label">Source anchor</div>We project total company sales growth of 2% to 4% for the full year 2025.</div><div class="expl">All numeric tokens in claim are present in anchored source sentence.</div></div>
+<div class="claim" style="border-left-color:#a02020"><div class="head"><span class="id">C015</span><span class="verdict" style="background:#fbe6e6;color:#a02020">Fail</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Diluted earnings per share are expected to range from $6.95 to $7.45, with adjusted EPS between $7.75 and $8.25.</div><div class="anchor"><div class="label">Source anchor</div>Diluted earnings per share are expected to be in the range of $6.95 to $7.45.</div><div class="expl">Claim has partial numeric overlap with source but includes unsupported numeric token(s).</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C016</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">The company anticipates a decline in first-half earnings by 15% to 20%, followed by second-half growth of 15% to 20%.</div><div class="anchor"><div class="label">Source anchor</div>Regarding phasing, we expect first half earnings to decline approximately 15% to 20% versus the prior year first half, followed by second half growth of 15% to 20%.</div><div class="expl">All numeric tokens in claim are present in anchored source sentence.</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C017</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Free cash flow is projected to be between $800 million and $1 billion.</div><div class="anchor"><div class="label">Source anchor</div>Free cash flow is expected to be in the range of $800 million to $1 billion for 2025.</div><div class="expl">All numeric tokens in claim are present in anchored source sentence.</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C018</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: inferred &middot; origin: Inference</span></div><div class="text">Analysts inquired about U.S. automotive sales trends, with management noting stable but flat comparable sales and a stable do-it-for-me channel.</div><div class="anchor"><div class="label">Source anchor</div>In the automotive segment, U.S. sales grew approximately 3% in Q4 with comparable sales roughly flat.</div><div class="expl">Anchor found in source with lexical overlap.</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C019</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: numeric &middot; origin: Inference</span></div><div class="text">European automotive operations continue to face pressures, with low-single-digit declines in Q4 and no significant recovery expected in 2025.</div><div class="anchor"><div class="label">Source anchor</div>We are on track with our multi-year program and expect to deliver an additional $100 million to $125 million in savings in 2025, targeting approximately $200 million in annualized run-rate savings by 2026.</div><div class="expl">All numeric tokens in claim are present in anchored source sentence.</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C020</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">Restructuring savings were discussed, with 70% to 75% expected to flow to the bottom line.</div><div class="anchor"><div class="label">Source anchor</div>In terms of flow-through, we expect the majority of savings to flow to the bottom line, with approximately 70% to 75% dropping through.</div><div class="expl">All numeric tokens in claim are present in anchored source sentence.</div></div>
+<div class="claim" style="border-left-color:#7a4ea0"><div class="head"><span class="id">C021</span><span class="verdict" style="background:#f1eafa;color:#7a4ea0">Inference (unverified)</span><span class="meta">type: numeric &middot; origin: Inference</span></div><div class="text">The significant $0.28 per share pension income headwind for 2025 was addressed, attributed to a one-time reset due to updated actuarial assumptions.</div><div class="anchor"><div class="label">Source anchor</div>First, pension income is expected to decline by approximately $0.28 per share year-over-year.</div><div class="expl">Analytical claim with partial numeric overlap. Novel numbers not derivable from source.</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C022</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: inferred &middot; origin: Restatement</span></div><div class="text">In the industrial segment, stabilization was noted in certain process industries, while larger capital spending cycles remain challenged.</div><div class="anchor"><div class="label">Source anchor</div>Within our industrial segment, we&#x27;re seeing early signs of stabilization in certain process industries — food and beverage, aggregate and cement, and some areas of general manufacturing.</div><div class="expl">Anchor found in source with lexical overlap.</div></div>
+<div class="claim" style="border-left-color:#0a7a36"><div class="head"><span class="id">C023</span><span class="verdict" style="background:#e6f7ec;color:#0a7a36">Pass</span><span class="meta">type: numeric &middot; origin: Restatement</span></div><div class="text">The acquisition strategy for 2025 will focus more on integration rather than new acquisitions, following over 100 acquisitions in 2024.</div><div class="anchor"><div class="label">Source anchor</div>We completed over 100 acquisitions in 2024, and our focus in 2025 will be more on integrating those assets and ensuring we&#x27;re capturing the synergies.</div><div class="expl">All numeric tokens in claim are present in anchored source sentence.</div></div>
+<div class="claim" style="border-left-color:#7a4ea0"><div class="head"><span class="id">C024</span><span class="verdict" style="background:#f1eafa;color:#7a4ea0">Inference (no anchor)</span><span class="meta">type: entity &middot; origin: Inference</span></div><div class="text">This structured summary provides a comprehensive overview of Genuine Parts Company&#x27;s financial performance, management insights, future outlook, and key themes from the analyst Q&amp;A session during the earnings call.</div><div class="expl">Analytical inference without direct source anchor. Requires human review.</div></div>
+
+<footer>
+  Profile: <b>compliance</b> &middot; Generated 2026-05-06 13:28 UTC &middot;
+  Project Armour 0.1 &middot; deterministic verification, no LLM in audit loop.
+</footer>
+
+</div></body></html>

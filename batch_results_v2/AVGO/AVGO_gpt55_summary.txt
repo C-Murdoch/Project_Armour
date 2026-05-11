@@ -1,0 +1,23 @@
+## Broadcom Inc. — Q1 Fiscal Year 2026 Summary
+
+### 1) Exact financial figures reported  
+For the **first quarter of fiscal year 2026, ended February 1, 2026**, Broadcom reported **net revenue of $19,311 million**, up **29%** from **$14,916 million** in Q1 fiscal 2025. **GAAP net income** was **$7,349 million**, up **34%** from **$5,503 million**; **non-GAAP net income** was **$10,185 million**, up **30%** from **$7,823 million**. **GAAP diluted EPS** was **$1.50**, up **32%** from **$1.14**; **non-GAAP diluted EPS** was **$2.05**, up **28%** from **$1.60**.
+
+**Adjusted EBITDA** was **$13,128 million**, up **30%** from **$10,083 million**, representing **68% of revenue**. **Cash flow from operations** was **$8,260 million**, up **35%** from **$6,113 million**. After **capital expenditures of $250 million**, **free cash flow** was **$8,010 million**, up **33%** from **$6,013 million**, or **41% of revenue**.
+
+By segment, **semiconductor solutions revenue** was **$12,515 million**, up **52%** from **$8,212 million**; **infrastructure software revenue** was **$6,796 million**, up **1%** from **$6,704 million**. Cash and cash equivalents at quarter-end were **$14,174 million**, compared with **$16,178 million** at the end of the prior fiscal quarter.
+
+Broadcom paid a **$0.65 per share** cash dividend on **December 31, 2025**, totaling **$3,086 million**. Management stated it returned **$10.9 billion** in Q1 through **$3.1 billion of cash dividends** and **$7.8 billion of stock repurchases**.
+
+### 2) Management’s stated drivers and commentary  
+CEO Hock Tan said Broadcom achieved “record first quarter revenue” on “continued strength in AI semiconductor solutions.” He stated **Q1 AI revenue was $8.4 billion**, up **106% year-over-year**, above the company’s forecast, driven by “robust demand for custom AI accelerators and AI networking.” He also said AI revenue growth is “accelerating.”
+
+CFO Kirsten Spears highlighted consolidated revenue growth of **29% year-over-year** and Adjusted EBITDA growth of **30% year-over-year** to a record **$13.1 billion**, or **68% of revenue**.
+
+### 3) Forward guidance as stated  
+For the **second quarter of fiscal year 2026, ending May 3, 2026**, Broadcom guided to revenue of approximately **$22.0 billion**, an increase of **47%** from the prior-year period, and Adjusted EBITDA of approximately **68% of projected revenue**. Hock Tan said the company expects **AI semiconductor revenue of $10.7 billion in Q2**. The company stated it is not readily able to reconcile projected Adjusted EBITDA to projected net income without unreasonable effort.
+
+The board also approved a quarterly dividend of **$0.65 per share**, payable **March 31, 2026**, and authorized a new share repurchase program of up to **$10 billion** through **December 31, 2026**.
+
+### 4) Key analyst Q&A themes  
+No analyst Q&A section or analyst questions are included in the provided transcript; therefore, no Q&A themes were stated.

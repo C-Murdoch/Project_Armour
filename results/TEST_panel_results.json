@@ -1,0 +1,23 @@
+{
+  "ticker": "TEST",
+  "summary": {
+    "gpt4o": {
+      "model_label": "GPT-4o",
+      "output": "[DRY RUN] Summary placeholder for GPT-4o"
+    },
+    "claude": {
+      "model_label": "Claude 3.5 Sonnet",
+      "output": "[DRY RUN] Summary placeholder for Claude 3.5 Sonnet"
+    }
+  },
+  "analysis": {
+    "gpt4o": {
+      "model_label": "GPT-4o",
+      "output": "[DRY RUN] Analysis placeholder for GPT-4o"
+    },
+    "claude": {
+      "model_label": "Claude 3.5 Sonnet",
+      "output": "[DRY RUN] Analysis placeholder for Claude 3.5 Sonnet"
+    }
+  }
+}

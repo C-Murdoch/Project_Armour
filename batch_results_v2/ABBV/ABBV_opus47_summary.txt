@@ -1,0 +1,15 @@
+I cannot produce the requested structured summary. The document you provided is not an earnings call transcript — it is an SEC Form 8-K cover filing from AbbVie Inc. dated April 29, 2026, announcing that a press release with Q1 2026 financial results was furnished as Exhibit 99.1.
+
+The 8-K contains no financial figures, no management commentary, no forward guidance, and no analyst Q&A. The actual earnings details would be contained in the referenced press release (Exhibit 99.1), which is not included in the text you shared.
+
+What the filing does contain:
+- **Filer:** AbbVie Inc. (Delaware; Commission File No. 001-35565; IRS No. 32-0375147)
+- **Address:** 1 North Waukegan Road, North Chicago, Illinois 60064-6400
+- **Date of Report:** April 29, 2026
+- **Item 2.02 disclosure:** "On April 29, 2026, AbbVie Inc. issued a press release announcing financial results for the first quarter ended March 31, 2026."
+- **Signatory:** Scott T. Reents, Executive Vice President, Chief Financial Officer
+- **Securities registered on NYSE:** Common Stock (ABBV); 0.750% Senior Notes due 2027 (ABBV27); 2.125% Senior Notes due 2028 (ABBV28); 2.625% Senior Notes due 2028 (ABBV28B); 2.125% Senior Notes due 2029 (ABBV29); 1.250% Senior Notes due 2031 (ABBV31). Common Stock also registered on NYSE Texas.
+
+To honor your instruction not to infer or add outside context, I cannot fabricate financial figures, management drivers, guidance, or Q&A themes that are not present in the provided text.
+
+If you can share the actual earnings call transcript or the press release (Exhibit 99.1), I will produce the 400–500 word structured summary you requested, grounded entirely in that source.

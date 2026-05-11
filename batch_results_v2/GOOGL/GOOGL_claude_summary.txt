@@ -1,0 +1,60 @@
+# Alphabet Inc. — Q1 2026 Earnings Summary
+
+---
+
+## 1. Financial Figures Reported (Q1 2026 vs. Q1 2025)
+
+| Metric | Q1 2025 | Q1 2026 | Change |
+|---|---|---|---|
+| Total Revenues | $90.2B | $109.9B | +22% (+19% constant currency) |
+| Google Services Revenue | $77.3B | $89.6B | +16% |
+| — Google Search & other | $50.7B | $60.4B | +19% |
+| — YouTube ads | $8.9B | $9.9B | +11% |
+| — Google Network | $7.3B | $7.0B | — |
+| — Subscriptions, platforms & devices | $10.4B | $12.4B | +19% |
+| Google Cloud Revenue | $12.3B | $20.0B | +63% |
+| Other Bets Revenue | $450M | $411M | — |
+| Operating Income | $30.6B | $39.7B | +30% |
+| Operating Margin | 34% | 36.1% | +2pp |
+| Other Income (Expense), net | $11.2B | $37.7B | — |
+| — Gain on equity securities | $9.8B | $36.9B | — |
+| Net Income | $34.5B | $62.6B | +81% |
+| Diluted EPS | $2.81 | $5.11 | +82% |
+| Google Services Operating Income | $32.7B | $40.6B | — |
+| Google Cloud Operating Income | $2.2B | $6.6B | — |
+| Other Bets Operating Loss | ($1.2B) | ($2.1B) | — |
+| Alphabet-level Activities Loss | ($3.0B) | ($5.4B) | — |
+| Total TAC | $13.7B | $15.2B | — |
+| CapEx (PP&E purchases) | $17.2B | $35.7B | — |
+| Operating Cash Flow | $36.2B | $45.8B | — |
+| Free Cash Flow (Q1) | — | $10.1B | — |
+| TTM Free Cash Flow | — | $64.4B | — |
+| Senior Unsecured Notes Issued | — | $31.1B (net proceeds) | — |
+| Quarterly Dividend | $0.21 | $0.22 | +5% |
+| Employees | 185,719 | 194,668 | — |
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+- CEO Sundar Pichai described Q1 2026 as "a terrific start," citing Alphabet's "differentiated, full stack approach" to AI as driving results across all business segments.
+- **Search:** AI experiences driving usage; queries described as "at an all time high," contributing to 19% revenue growth.
+- **Google Cloud:** 63% revenue growth attributed to increases in Google Cloud Platform (GCP) enterprise AI Solutions, enterprise AI Infrastructure, and core GCP services. Cloud backlog described as "nearly doubling quarter on quarter to over $460 billion."
+- **Consumer AI / Subscriptions:** Described as "strongest quarter ever for consumer AI plans," driven by the Gemini App. Total paid subscriptions reached 350 million, with YouTube and Google One cited as key drivers.
+- **Gemini Enterprise:** 40% quarter-on-quarter growth in paid monthly active users.
+- **Gemini API:** Processing more than 16 billion tokens per minute via direct API use, up 60% from the prior quarter.
+- **Waymo:** Surpassed 500,000 fully autonomous rides per week.
+- **Other Income:** $37.7 billion net gain primarily driven by $36.9 billion in net unrealized gains on non-marketable equity securities. Management noted these fluctuations "could significantly contribute to the volatility of OI&E in future periods."
+- **Alphabet-level activities loss** of $5.4 billion primarily reflects shared AI research and development expenses.
+
+---
+
+## 3. Forward Guidance as Stated
+
+No explicit quantitative forward guidance was provided in the transcript. The press release contains a standard forward-looking statements disclaimer noting actual results may differ materially from predictions, referencing risks outlined in the Form 10-K for the year ended December 31, 2025.
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+No analyst Q&A content was included in the transcript provided. The document is limited to the press release (Exhibit 99.1) and does not contain a conference call transcript or Q&A section.

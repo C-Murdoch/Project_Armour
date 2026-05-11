@@ -1,0 +1,64 @@
+# Bank of America 1Q26 Earnings Call – Structured Summary
+
+---
+
+## 1. Exact Financial Figures Reported (1Q26)
+
+**Consolidated Results**
+- Net income: **$8.6B** (+17% YoY)
+- Diluted EPS: **$1.11** (+25% YoY)
+- Revenue, net of interest expense: **$30.3B** ($30.4B FTE; +7% YoY)
+- Net interest income (GAAP): **$15.7B** ($15.9B FTE; +9% YoY)
+- Noninterest income: **$14.5B** (+5% YoY)
+- Noninterest expense: **$18.5B** (+4% YoY)
+- Provision for credit losses: **$1.3B** (vs. $1.5B in 1Q25; $1.3B in 4Q25)
+- Net charge-offs: **$1.4B**; NCO ratio **0.48%**
+- Efficiency ratio: **61%**; Operating leverage: **2.9%**
+- ROA: **0.99%** (+10 bps YoY); ROE: **12.0%** (+158 bps YoY); ROTCE: **16.0%** (+203 bps YoY)
+
+**Balance Sheet**
+- Average deposits: **$2.02T** (+3% YoY)
+- Average loans and leases: **$1.19T** (+9% YoY)
+- CET1 ratio: **11.2%** (preliminary; vs. 11.4% in 4Q25)
+- CET1 capital: **$200B**
+- Global Liquidity Sources (average): **$960B**
+- Book value per share: **$38.66** (+7% YoY); Tangible book value per share: **$28.84** (+7% YoY)
+- Common dividends paid: **$2.0B**; Common stock repurchased: **$7.2B**
+
+**Segment Net Income**
+- Consumer Banking: **$3.1B** (+21% YoY; ROAC 27%)
+- GWIM: **$1.3B** (+32% YoY; ROAC 24%)
+- Global Banking: **$2.1B** (+8% YoY; ROAC 16%)
+- Global Markets: **$2.0B** (+3% YoY; ROAC 15%)
+
+**Global Markets**
+- Sales & trading revenue: **$6.4B** (+13% YoY); excl. net DVA: **$6.3B** (+12%)
+- Equities revenue (excl. net DVA): **$2.8B** (+30% YoY)
+- FICC revenue (excl. net DVA): **$3.5B** (+1% YoY)
+- Total Corporation IB fees (excl. self-led): **$1.8B** (+21% YoY)
+
+---
+
+## 2. Management's Stated Drivers and Commentary
+
+- **NII growth** driven by higher Global Markets activity, higher deposit and loan balances, and fixed-rate asset repricing, partially offset by lower interest rates. NII was relatively flat vs. 4Q25 due to two fewer interest accrual days and lower short-end rates, mostly offset by balance growth and repricing.
+- **Noninterest income growth** driven by higher asset management fees (+15% YoY), IB fees (+21% YoY), and sales and trading revenue (+13% YoY).
+- **Expense increase** of 4% YoY attributed to higher revenue-related incentive and transaction expenses and investments in people and technology. Sequential increase of 6% vs. 4Q25 driven by seasonally elevated payroll taxes and absence of a 4Q25 FDIC special assessment accrual reduction.
+- **Credit quality** described as stable; NCO ratio of 0.48% improved from 0.54% in 1Q25. Credit card charge-off rate of 3.64% improved from 4.05% in 1Q25. Net reserve release of $72MM in 1Q26.
+- **Consumer Banking** revenue growth driven primarily by higher NII; digital sales reached 71% of total consumer sales.
+- **GWIM** revenue growth driven by higher asset management fees reflecting higher market valuations and strong AUM flows; AUM flows of $20B in 1Q26, $78B since 1Q25.
+- **Global Markets** achieved highest sales and trading revenue in over a decade; 16 consecutive quarters of YoY sales and trading revenue growth; record Equities revenue.
+- **Consumer spending** (credit/debit): total spend up 6% YoY, transactions up 4% YoY in 1Q26.
+
+---
+
+## 3. Forward Guidance as Stated
+
+- **Interest rate sensitivity**: A 100 bps parallel shift below the March 31, 2026 forward interest rate yield curve is estimated to reduce NII relative to the baseline forecast by **$2.0B over the next 12 months** (as of March 31, 2026).
+- No additional explicit forward guidance on revenue, expenses, or earnings targets was stated in the transcript.
+
+---
+
+## 4. Key Analyst Q&A Themes
+
+The transcript provided does not include an analyst Q&A section. No analyst questions or management responses to analyst inquiries are contained in the materials provided.

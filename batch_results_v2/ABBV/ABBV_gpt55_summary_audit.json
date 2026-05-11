@@ -1,0 +1,659 @@
+{
+  "source_facts": {
+    "sentences": [
+      "us-gaap:CommonStockMember",
+      "abbv:Sec0.750SeniorNotesDue2027Member",
+      "abbv:Sec2.125SeniorNotesdue2028Member",
+      "abbv:Sec2625SeniorNotesDue2028Member",
+      "abbv:Sec2125SeniorNotesDue2029Member",
+      "abbv:Sec1.250SeniorNotesdue2031Member",
+      "UNITED STATES",
+      "SECURITIES AND EXCHANGE COMMISSION",
+      "Washington, D.C.",
+      "_____________",
+      "CURRENT REPORT",
+      "Pursuant to Section 13 or 15(d) of the",
+      "Securities Exchange Act of 1934",
+      "April 29, 2026",
+      "ABBVIE INC.",
+      "(Exact name of registrant as specified in its charter)",
+      "(State or other Jurisdiction",
+      "(Commission File Number)",
+      "(IRS Employer",
+      "of Incorporation)",
+      "Identification No.)",
+      "_____________",
+      "1 North Waukegan Road",
+      "North Chicago",
+      "(Address of principal executive offices)(Zip Code)",
+      "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:",
+      "Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))",
+      "Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "Securities registered pursuant to Section 12(b) of the Act:",
+      "Title of each class",
+      "Trading Symbol(s)",
+      "Name of each exchange on which registered",
+      "Common Stock, $0.01 Par Value",
+      "New York Stock Exchange",
+      "0.750% Senior Notes due 2027",
+      "New York Stock Exchange",
+      "2.125% Senior Notes due 2028",
+      "New York Stock Exchange",
+      "2.625% Senior Notes due 2028",
+      "New York Stock Exchange",
+      "2.125% Senior Notes due 2029",
+      "New York Stock Exchange",
+      "1.250% Senior Notes due 2031",
+      "New York Stock Exchange",
+      "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "Emerging growth company",
+      "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "Item 2.02 Results of Operations and Financial Condition",
+      "On April 29, 2026, AbbVie Inc. issued a press release announcing financial results for the first quarter ended March 31, 2026.",
+      "A copy of the press release is furnished as Exhibit 99.1 to this report and incorporated herein by reference.",
+      "Item 9.01 Financial Statements and Exhibits",
+      "(d) Exhibits",
+      "Exhibit No.",
+      "Press Release dated",
+      "(furnished pursuant to Item 2.02).",
+      "The cover page from this Current Report on Form 8-K formatted in Inline XBRL (included as Exhibit 101).",
+      "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.",
+      "ABBVIE INC.",
+      "April 29, 2026",
+      "/s/ Scott T.",
+      "Executive Vice President,",
+      "Chief Financial Officer"
+    ],
+    "entities": [
+      "Chief Financial Officer",
+      "Commission File Number",
+      "Common Stock",
+      "Current Report",
+      "Exchange Act",
+      "Exhibits\nExhibit No",
+      "Financial Condition\n\nOn April",
+      "Financial Statements",
+      "Identification No",
+      "New York Stock Exchange",
+      "New York Stock Exchange\n\nIndicate",
+      "North Waukegan Road\nNorth Chicago",
+      "Par Value",
+      "Press Release",
+      "Reents\n\n\nExecutive Vice President",
+      "Reents\n\n\nScott",
+      "Securities Act",
+      "Securities Exchange Act",
+      "Senior Notes",
+      "Trading Symbol",
+      "Zip Code"
+    ],
+    "numbers": [
+      "0.01",
+      "0.750",
+      "0001551152",
+      "001",
+      "0375147",
+      "04",
+      "1",
+      "1.250",
+      "101",
+      "12",
+      "12b",
+      "13",
+      "15",
+      "17",
+      "1933",
+      "1934",
+      "2",
+      "2.02",
+      "2.125",
+      "2.625",
+      "202",
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2031",
+      "20549",
+      "230.405",
+      "230.425",
+      "240",
+      "240.12b",
+      "29",
+      "31",
+      "32",
+      "35565",
+      "4",
+      "405",
+      "425",
+      "60064",
+      "6400",
+      "7900",
+      "8",
+      "9.01",
+      "932",
+      "99.1"
+    ],
+    "periods": [
+      "quarter"
+    ],
+    "table_values": {
+      "false": 2026.0,
+      "us-gaap:CommonStockMember": 2026.0,
+      "exch:XNYS": 2026.0,
+      "Washington, D.C.": 20549.0,
+      "_____________________________________________________": 8.0,
+      "Pursuant to Section": 13.0,
+      "Securities Exchange Act of": 1934.0,
+      "April": 29.0,
+      "Delaware": 1.0,
+      "Illinois": 60064.0,
+      "(": 932.0,
+      "Check the appropriate box below if the Form": 8.0,
+      "Written communications pursuant to Rule": 425.0,
+      "Securities registered pursuant to Section": 12.0,
+      "Common Stock, $": 0.01,
+      "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule": 405.0,
+      "Item": 9.01,
+      "On April": 29.0,
+      "Exhibit": 99.1,
+      "(furnished pursuant to Item": 2.02,
+      "The cover page from this Current Report on Form": 8.0,
+      "Pursuant to the requirements of the Securities Exchange Act of": 1934.0
+    }
+  },
+  "parsed_output": {
+    "sentences": [
+      "Scope note: The provided text is not an earnings call transcript and does not include Exhibit 99.1 or any analyst Q&A.",
+      "It is a Form 8-K notice stating that AbbVie issued a press release announcing first-quarter results.",
+      "The summary below is limited strictly to what is explicitly stated.",
+      "### 1) Exact financial figures reported, with periods",
+      "AbbVie Inc. reported that it issued a press release on April 29, 2026 announcing financial results for the first quarter ended March 31, 2026.",
+      "No revenue, net income, EPS, adjusted EPS, operating margin, cash flow, segment sales, product sales, or balance sheet figures are included in the provided text.",
+      "Securities registered pursuant to Section 12(b) are listed as:",
+      "Common Stock, $0.01 par value, trading symbol ABBV, listed on the New York Stock Exchange and NYSE Texas.",
+      "0.750% Senior Notes due 2027, trading symbol ABBV27, listed on the New York Stock Exchange.",
+      "2.125% Senior Notes due 2028, trading symbol ABBV28, listed on the New York Stock Exchange.",
+      "2.625% Senior Notes due 2028, trading symbol ABBV28B, listed on the New York Stock Exchange.",
+      "2.125% Senior Notes due 2029, trading symbol ABBV29, listed on the New York Stock Exchange.",
+      "1.250% Senior Notes due 2031, trading symbol ABBV31, listed on the New York Stock Exchange.",
+      "### 2) Management\u2019s stated drivers and commentary",
+      "The filing states only that AbbVie issued a press release announcing financial results for the first quarter ended March 31, 2026, and that the press release is furnished as Exhibit 99.1 and incorporated by reference.",
+      "The actual press release text is not included in the provided material.",
+      "No management commentary is provided regarding performance drivers, product trends, market dynamics, expenses, margins, pipeline progress, capital allocation, or other operating factors.",
+      "The filing is signed on behalf of AbbVie Inc. by Scott T.",
+      "Reents, identified as Executive Vice President, Chief Financial Officer, dated April 29, 2026.",
+      "### 3) Forward guidance as stated",
+      "No forward guidance is stated in the provided text.",
+      "The filing does not include revenue guidance, EPS guidance, margin expectations, cash flow outlook, tax rate assumptions, product outlook, or other forward-looking financial targets.",
+      "### 4) Key analyst Q&A themes",
+      "No analyst Q&A is included in the provided text.",
+      "There are no analyst questions, management answers, or discussion themes regarding financial performance, guidance, strategy, products, litigation, regulation, or capital allocation."
+    ],
+    "entities": [
+      "Chief Financial Officer",
+      "Common Stock",
+      "Executive Vice President",
+      "New York Stock Exchange",
+      "Senior Notes"
+    ],
+    "numbers": [
+      "0.01",
+      "0.750",
+      "1",
+      "1.250",
+      "12",
+      "2",
+      "2.125",
+      "2.625",
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2031",
+      "29",
+      "3",
+      "31",
+      "4",
+      "8",
+      "99.1"
+    ],
+    "periods": [
+      "quarter"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "Scope note: The provided text is not an earnings call transcript and does not include Exhibit 99.1 or any analyst Q&A.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "It is a Form 8-K notice stating that AbbVie issued a press release announcing first-quarter results.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "On April 29, 2026, AbbVie Inc. issued a press release announcing financial results for the first quarter ended March 31, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fabrication",
+      "explanation": "Numeric tokens in claim are not found in the anchored source sentence and not derivable."
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "The summary below is limited strictly to what is explicitly stated.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "### 1) Exact financial figures reported, with periods",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unverified",
+      "explanation": "Analytical numeric claim \u2014 numbers not found in anchor or derivable from source."
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "AbbVie Inc. reported that it issued a press release on April 29, 2026 announcing financial results for the first quarter ended March 31, 2026.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "On April 29, 2026, AbbVie Inc. issued a press release announcing financial results for the first quarter ended March 31, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "No revenue, net income, EPS, adjusted EPS, operating margin, cash flow, segment sales, product sales, or balance sheet figures are included in the provided text.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "Securities registered pursuant to Section 12(b) are listed as:",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "Securities registered pursuant to Section 12(b) of the Act:",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "Common Stock, $0.01 par value, trading symbol ABBV, listed on the New York Stock Exchange and NYSE Texas.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Common Stock, $0.01 Par Value",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "0.750% Senior Notes due 2027, trading symbol ABBV27, listed on the New York Stock Exchange.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "0.750% Senior Notes due 2027",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "2.125% Senior Notes due 2028, trading symbol ABBV28, listed on the New York Stock Exchange.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "2.125% Senior Notes due 2028",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "2.625% Senior Notes due 2028, trading symbol ABBV28B, listed on the New York Stock Exchange.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "2.625% Senior Notes due 2028",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "2.125% Senior Notes due 2029, trading symbol ABBV29, listed on the New York Stock Exchange.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "2.125% Senior Notes due 2029",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "1.250% Senior Notes due 2031, trading symbol ABBV31, listed on the New York Stock Exchange.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "1.250% Senior Notes due 2031",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "### 2) Management\u2019s stated drivers and commentary",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "Item 2.02 Results of Operations and Financial Condition",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "All numeric tokens in claim are present in anchored source sentence."
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "The filing states only that AbbVie issued a press release announcing financial results for the first quarter ended March 31, 2026, and that the press release is furnished as Exhibit 99.1 and incorporated by reference.",
+      "claim_type": "numeric",
+      "claim_origin": "restatement",
+      "source_anchor": "On April 29, 2026, AbbVie Inc. issued a press release announcing financial results for the first quarter ended March 31, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "fail",
+      "explanation": "Claim has partial numeric overlap with source but includes unsupported numeric token(s)."
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "The actual press release text is not included in the provided material.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "A copy of the press release is furnished as Exhibit 99.1 to this report and incorporated herein by reference.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "No management commentary is provided regarding performance drivers, product trends, market dynamics, expenses, margins, pipeline progress, capital allocation, or other operating factors.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "The filing is signed on behalf of AbbVie Inc. by Scott T.",
+      "claim_type": "inferred",
+      "claim_origin": "restatement",
+      "source_anchor": "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "Reents, identified as Executive Vice President, Chief Financial Officer, dated April 29, 2026.",
+      "claim_type": "numeric",
+      "claim_origin": "inference",
+      "source_anchor": "On April 29, 2026, AbbVie Inc. issued a press release announcing financial results for the first quarter ended March 31, 2026.",
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "entity_not_in_source:Executive Vice President"
+      ],
+      "verdict": "fail",
+      "explanation": "Numeric anchor found but scope fingerprint has unsupported token(s)."
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "### 3) Forward guidance as stated",
+      "claim_type": "numeric",
+      "claim_origin": "derived",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [
+        "number_not_in_source:3.0"
+      ],
+      "verdict": "derived_pass",
+      "explanation": "No text anchor but number is arithmetically derivable. Derived: sum of 1.0 + 2.0 = 3.00"
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "No forward guidance is stated in the provided text.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "The filing does not include revenue guidance, EPS guidance, margin expectations, cash flow outlook, tax rate assumptions, product outlook, or other forward-looking financial targets.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "inference_unanchored",
+      "explanation": "Analytical inference without direct source anchor. Requires human review."
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "### 4) Key analyst Q&A themes",
+      "claim_type": "numeric",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "numeric_consistency",
+        "source_presence",
+        "scope_fingerprint",
+        "arithmetic_recompute"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "No analyst Q&A is included in the provided text.",
+      "claim_type": "inferred",
+      "claim_origin": "inference",
+      "source_anchor": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (240.12b-2 of this chapter).",
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "pass",
+      "explanation": "Anchor found in source with lexical overlap."
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "There are no analyst questions, management answers, or discussion themes regarding financial performance, guidance, strategy, products, litigation, regulation, or capital allocation.",
+      "claim_type": "inferred",
+      "claim_origin": "fabrication",
+      "source_anchor": null,
+      "checks_run": [
+        "source_presence",
+        "scope_fingerprint"
+      ],
+      "scope_flags": [],
+      "verdict": "minor_drift",
+      "explanation": "No clear source anchor found by deterministic matcher."
+    }
+  ],
+  "meta": {
+    "n_source_sentences": 64,
+    "n_output_sentences": 25,
+    "n_claims": 25,
+    "verdict_counts": {
+      "inference_unverified": 2,
+      "fabrication": 1,
+      "pass": 14,
+      "minor_drift": 4,
+      "fail": 2,
+      "derived_pass": 1,
+      "inference_unanchored": 1
+    },
+    "n_scope_flags": 2,
+    "domain_scores": {
+      "profile": "compliance",
+      "weights": {
+        "document_reading": 0.2,
+        "math": 0.35,
+        "scope": 0.3,
+        "reasoning": 0.15
+      },
+      "document_reading": {
+        "score_0_to_1": null,
+        "score_pct": null
+      },
+      "math": {
+        "score_0_to_1": 0.766,
+        "score_pct": 76.6
+      },
+      "scope": {
+        "score_0_to_1": 0.92,
+        "score_pct": 92.0
+      },
+      "reasoning": {
+        "score_0_to_1": 0.846,
+        "score_pct": 84.6
+      },
+      "overall": {
+        "score_0_to_1": 0.839,
+        "score_pct": 83.9
+      }
+    }
+  }
+}

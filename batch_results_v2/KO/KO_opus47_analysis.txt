@@ -1,0 +1,33 @@
+# Coca-Cola Q1 2026 Analysis
+
+## (1) Business Momentum Implications
+
+Reported Q1 2026 results show broad-based strength: net revenues +12% to $12.5B, organic revenues +10%, operating income +19%, comparable EPS +18% to $0.86, and global unit case volume +3%. However, the headline revenue growth is materially inflated by a calendar effect — the press release explicitly states concentrate sales were "5 points ahead of unit case volume, primarily due to six additional days in the quarter." Stripping that out, underlying volume momentum is +3% with price/mix of +2%, suggesting true organic momentum closer to mid-single digits rather than the headline 10%. **Interpretation:** the 12% reported growth overstates run-rate momentum, and Q4 2026 will face a corresponding 6-day headwind explicitly flagged by management.
+
+Segment momentum is uneven. North America (+4% volume, +20% reported OI) and EMEA (+5% price/mix, +18% OI) are strong. Asia Pacific is the weak spot: volume grew 5% but price/mix fell 6% (driven by "unfavorable mix and affordability initiatives"), and comparable currency-neutral OI declined 17% — a meaningful deterioration. Latin America volume growth of just 1% is also relatively soft.
+
+Coca-Cola Zero Sugar +13% globally and value share gains in NARTD support the narrative of brand health.
+
+## (2) Guidance Precision and Credibility
+
+Full-year organic revenue guidance of 4–5% was **not updated** despite Q1 organic growth of 10%. This implies management expects materially decelerating organic growth over the remaining three quarters — consistent with the Q4 6-day calendar reversal but also potentially signaling caution. Comparable EPS growth guidance was raised to 8–9% (vs. $3.00 base), incorporating an updated ~3% currency tailwind and ~1% A&D headwind.
+
+Guidance precision is mixed: the company explicitly declines to reconcile forward non-GAAP to GAAP, citing inability to predict timing of A&D, comparability items, and FX. The CCBA divestiture timing ("second half of 2026, subject to regulatory approvals") is a meaningful variable underlying the ~4% revenue headwind assumption. The underlying tax rate of 19.9% explicitly excludes potential adverse outcomes from IRS litigation — a material undisclosed downside.
+
+**Interpretation:** Holding organic revenue guidance flat after a 10% Q1 print is either conservative or signals known deceleration; either way it limits upside surprise credibility.
+
+## (3) Key Risks and Uncertainties
+
+- **IRS tax litigation**: Explicitly flagged in both the tax rate guidance and forward-looking statements; outcome could materially change tax liability.
+- **CCBA divestiture execution**: Subject to regulatory approval; timing affects ~4% revenue headwind assumption.
+- **Asia Pacific deterioration**: -17% comparable currency-neutral OI, value share losses in India and Vietnam, reliance on "affordability initiatives" eroding price/mix.
+- **Calendar headwind in Q4**: 6 fewer days will mechanically reduce Q4 reported revenue.
+- **Input cost pressure**: Repeatedly cited as offsetting margin expansion across multiple segments.
+- **FX dependency**: 3-point currency tailwind to comparable EPS; reversal would compress reported growth.
+- **Held-for-sale assets**: $5.2B in assets and $2.4B in liabilities held for sale; $10M impairment already taken on Africa bottling.
+
+## (4) Consistency of Results with Narrative
+
+Largely consistent, with caveats. Management's "strong start" and "momentum" framing aligns with reported growth rates. The "consumer centric" and "balanced growth" narrative is partially supported: volume +3% and price/mix +2% does represent a more balanced mix than prior periods of price-led growth.
+
+However, two tensions exist. First, the narrative emphasizes underlying execution while a substantial portion of reported growth derives from the 6-day calendar benefit — this is disclosed but not emphasized. Second, the "balanced growth" claim is undermined by Asia Pacific's -6% price/mix driven by affordability initiatives, suggesting price-taking pressure rather than balance in that segment. **Interpretation:** management's narrative is technically accurate but selectively emphasizes favorable framing; the unchanged 4–5% organic guidance against a 10% Q1 print is the clearest signal that underlying momentum is more modest than headlines suggest.

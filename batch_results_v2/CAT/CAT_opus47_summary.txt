@@ -1,0 +1,38 @@
+# Caterpillar Inc. — Quarterly Retail Sales Statistics Summary
+
+**Note:** This document is a supplemental retail sales statistics report furnished by Caterpillar, not an earnings call transcript. It contains no management commentary, forward guidance, or analyst Q&A. The summary below is limited to what is explicitly stated.
+
+## (1) Reported Financial Figures (Retail Sales, Year-over-Year Changes)
+
+**Total Combined Retail Sales:**
+- 1Q26: UP 14% | 4Q25: UP 15% | 3Q25: UP 12% | 2Q25: UP 3% | 1Q25: UP 3%
+
+**Power & Energy (P&E) — reported in dollars:**
+- Power Generation: 1Q26 UP 48%; 4Q25 UP 44%; 3Q25 UP 33%; 2Q25 UP 19%; 1Q25 UP 58%
+- Oil & Gas: 1Q26 UP 16%; 4Q25 UP 36%; 3Q25 UP 19%; 2Q25 UP 4%; 1Q25 DOWN 23%
+- Industrial: 1Q26 UP 3%; 4Q25 UP 14%; 3Q25 UP 9%; 2Q25 UP 6%; 1Q25 UP 10%
+- P&E Total: 1Q26 UP 32%; 4Q25 UP 37%; 3Q25 UP 23%; 2Q25 UP 10%; 1Q25 UP 15%
+
+**Construction Industries (CI) — price-neutral dollars, unit sales:**
+- North America: 1Q26 UP 12%; 4Q25 UP 18%; 3Q25 UP 11%; 2Q25 UP 3%; 1Q25 UP 1%
+- Latin America: 1Q26 UP 4%; 4Q25 UP 6%; 3Q25 UP 2%; 2Q25 DOWN 7%; 1Q25 UP 16%
+- EAME: 1Q26 DOWN 2%; 4Q25 DOWN 1%; 3Q25 UP 7%; 2Q25 UP 5%; 1Q25 UP 4%
+- Asia/Pacific: 1Q26 UNCHANGED; 4Q25 DOWN 2%; 3Q25 DOWN 9%; 2Q25 DOWN 2%; 1Q25 DOWN 3%
+- World: 1Q26 UP 7%; 4Q25 UP 11%; 3Q25 UP 7%; 2Q25 UP 2%; 1Q25 UP 3%
+
+**Resource Industries (RI):**
+- Mining, HC and Q&A: 1Q26 UP 6%; 4Q25 DOWN 7%; 3Q25 UP 6%; 2Q25 DOWN 3%; 1Q25 DOWN 10%
+- Rail: 1Q26 DOWN 4%; 4Q25 UP 26%; 3Q25 UP 114%; 2Q25 DOWN 66%; 1Q25 DOWN 37%
+- RI Total: 1Q26 UP 6%; 4Q25 DOWN 5%; 3Q25 UP 8%; 2Q25 DOWN 5%; 1Q25 DOWN 11%
+
+## (2) Management Stated Drivers and Commentary
+
+The document states that Caterpillar is furnishing supplemental information on retail sales of machines and power systems to help readers "better understand Caterpillar's business and the industries it serves, particularly in light of the time delay between Caterpillar's sales to dealers and dealers' sales to end users." Management notes a realignment: as part of moving the Rail division to Resource Industries, marine applications and on-highway engine product support — previously in the P&E "Transportation" application — are now reported within the Industrial application. No further qualitative commentary on demand drivers is provided.
+
+## (3) Forward Guidance
+
+No forward guidance is provided. The document explicitly states the data "is not intended to be an estimate, approximation or prediction of, or substitute for, Caterpillar's audited financial statements." A standard forward-looking statements disclaimer is included, listing risk factors but no projections.
+
+## (4) Analyst Q&A Themes
+
+None — this is not an earnings call transcript and contains no analyst questions or management responses.
