@@ -11,10 +11,10 @@ The LinkedIn post and every cold email say things like *"the v0.4 evaluation and
 So we do this first, then post.
 
 You will end up with:
-- A public GitHub repo at `https://github.com/<your-username>/project-armour` containing the code, the whitepaper, the PDFs, and the distribution kit.
+- A public GitHub repo at `https://github.com/<your-username>/projectarmour` containing the code, the whitepaper, the PDFs, and the distribution kit.
 - A public landing page at one of:
-  - `https://<your-username>.github.io/project-armour/distribution/02_landing_page.html` (free, via GitHub Pages), or
-  - `https://project-armour.netlify.app` (free, via Netlify Drop, faster to set up).
+  - `https://<your-username>.github.io/projectarmour/distribution/02_landing_page.html` (free, via GitHub Pages), or
+  - `https://projectarmour.netlify.app` (free, via Netlify Drop, faster to set up).
 
 Either works. I recommend doing GitHub first (it is where the credibility lives), and adding Netlify later if you want a cleaner domain.
 
@@ -45,7 +45,7 @@ GitHub Desktop is a free app that handles the git plumbing through a normal inte
 2. Choose folder: `C:\Users\cam32\OneDrive\Documents\New Files\Project Armour`.
 3. It will say "This directory does not appear to be a Git repository." Click the **create a repository** link in that message.
 4. In the dialog:
-   - Name: `project-armour`
+   - Name: `projectarmour`
    - Local path: leave as-is.
    - Initialise with README: **uncheck** (we already have one).
    - Git ignore: **None** (we already have one).
@@ -64,26 +64,26 @@ GitHub Desktop is a free app that handles the git plumbing through a normal inte
 
 1. Top of the window: blue **Publish repository** button.
 2. In the dialog:
-   - Name: `project-armour`
+   - Name: `projectarmour`
    - Description: `Deterministic verification layer for AI-generated financial analysis. No generative AI in the audit loop.`
    - **Uncheck** "Keep this code private". You want it public.
 3. Click **Publish repository**.
 
-That is it. Within ~60 seconds your code is live at `https://github.com/<your-username>/project-armour`.
+That is it. Within ~60 seconds your code is live at `https://github.com/<your-username>/projectarmour`.
 
 ### Step 5: Enable GitHub Pages for the landing page
 
-1. Open your repo in a browser: `https://github.com/<your-username>/project-armour`.
+1. Open your repo in a browser: `https://github.com/<your-username>/projectarmour`.
 2. Settings tab (top-right of the repo).
 3. Left sidebar: **Pages**.
 4. Under "Build and deployment":
    - Source: **Deploy from a branch**.
    - Branch: **main** / **/(root)**.
 5. Click **Save**.
-6. Wait 1 to 3 minutes. Refresh. The page will show a green banner with the URL: `https://<your-username>.github.io/project-armour/`.
+6. Wait 1 to 3 minutes. Refresh. The page will show a green banner with the URL: `https://<your-username>.github.io/projectarmour/`.
 
 Your landing page is now live at:
-`https://<your-username>.github.io/project-armour/distribution/02_landing_page.html`
+`https://<your-username>.github.io/projectarmour/distribution/02_landing_page.html`
 
 ---
 
@@ -105,7 +105,7 @@ git status | findstr ".env"
 git commit -m "Initial public release: Project Armour v0.4 evaluation and audit pipeline"
 
 # Create the repo on GitHub via the gh CLI (install from https://cli.github.com if needed)
-gh repo create project-armour --public --source=. --remote=origin --description "Deterministic verification layer for AI-generated financial analysis."
+gh repo create projectarmour --public --source=. --remote=origin --description "Deterministic verification layer for AI-generated financial analysis."
 
 git push -u origin main
 ```
@@ -116,12 +116,12 @@ Then enable GitHub Pages from the web interface as in Option A Step 5.
 
 ## Step 6: Get a cleaner URL with Netlify (optional, 60 seconds)
 
-If you want a shorter URL like `project-armour.netlify.app` instead of the GitHub Pages one:
+If you want a shorter URL like `projectarmour.netlify.app` instead of the GitHub Pages one:
 
 1. Go to https://app.netlify.com/drop.
 2. Drag and drop the *single* file `distribution/02_landing_page.html` from File Explorer onto the page.
-3. Netlify creates a public URL instantly. You can rename the site under Site settings: change "Site name" to `project-armour`.
-4. Your landing page is now at `https://project-armour.netlify.app`.
+3. Netlify creates a public URL instantly. You can rename the site under Site settings: change "Site name" to `projectarmour`.
+4. Your landing page is now at `https://projectarmour.netlify.app`.
 
 Note that the Netlify version is a standalone single file: it will not show the rest of the repo. The "Read whitepaper" links inside the page point at the GitHub repo, so the two need to coexist.
 
@@ -135,7 +135,7 @@ Now that you have the URLs, replace the placeholders in the distribution kit:
 |---|---|---|
 | `distribution/01_linkedin_launch.md` | `[your landing page URL]` and `[landing page URL]` | Your Netlify or GitHub Pages URL |
 | `distribution/03_cold_email_templates.md` | `[link to landing page]` | Same |
-| `distribution/02_landing_page.html` | `WHITEPAPER.md` and `Project_Armour_Whitepaper.pdf` href values | The full GitHub URL: `https://github.com/<your-username>/project-armour/blob/main/WHITEPAPER.md` and the raw PDF URL |
+| `distribution/02_landing_page.html` | `WHITEPAPER.md` and `Project_Armour_Whitepaper.pdf` href values | The full GitHub URL: `https://github.com/<your-username>/projectarmour/blob/main/WHITEPAPER.md` and the raw PDF URL |
 | `CITATION.cff` | `<your-username>` (appears twice) | Your GitHub username |
 | `README.md` | `<your-username>` (appears in clone command and contact section) | Your GitHub username |
 
@@ -147,7 +147,7 @@ After making the edits, commit and push again (in GitHub Desktop: type a message
 
 Run through this in order. Do not skip.
 
-- [ ] Visit `https://github.com/<your-username>/project-armour` in an incognito window. The README renders. The badges show. The headline results table is visible without scrolling.
+- [ ] Visit `https://github.com/<your-username>/projectarmour` in an incognito window. The README renders. The badges show. The headline results table is visible without scrolling.
 - [ ] Visit your landing page URL in an incognito window. It loads on the first try. The headline reads, the table reads, the buttons at the bottom go somewhere real.
 - [ ] Click the "Read the whitepaper" button on the landing page. It opens the whitepaper.
 - [ ] Click the "Download PDF" button. It downloads.

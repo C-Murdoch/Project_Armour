@@ -49,8 +49,8 @@ The missing primitive is a non-generative verifier, a system that answers, for e
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/project-armour.git
-cd project-armour
+git clone https://github.com/<your-username>/projectarmour.git
+cd projectarmour
 python -m venv .venv
 source .venv/bin/activate          # on Windows: .\.venv\Scripts\Activate.ps1
 pip install -e .
