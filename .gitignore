@@ -35,6 +35,9 @@ env/
 ENV/
 .python-version
 
+# ---- Claude Code local settings ----
+.claude/
+
 # ---- IDEs / editors ----
 .vscode/
 .idea/
@@ -59,6 +62,13 @@ tmp/
 temp/
 _cost_estimate.py
 _wait_and_analyze.py
+
+# ---- Raw / derived data (large, re-fetchable) ----
+data/transcripts_raw/
+data/transcripts_clean/
+
+# ---- Demo outputs (generated, not committed) ----
+demo_output/
 
 # ---- Local-only batch artefacts ----
 # Uncomment these two lines if you DO NOT want to publish

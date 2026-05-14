@@ -69,6 +69,29 @@ ANTHROPIC_API_KEY=sk-ant-...
 
 ---
 
+## Try it without API keys
+
+No OpenAI or Anthropic key required. The `demo` command audits a bundled fictional earnings release against a bundled LLM-style output, showing all five verdict types the system can produce.
+
+```bash
+pip install -e .
+armour demo
+```
+
+This writes `demo_output/audit.json` and `demo_output/audit.html` to your working directory. Open the HTML file for the per-claim source-trace ledger.
+
+The five demo claims and the verdicts they are designed to produce:
+
+| Claim | Verdict | What it demonstrates |
+|---|---|---|
+| Operating income for the quarter was $68 million. | `pass` | Faithful restatement, verified. |
+| Revenue grew by $48 million compared to Q1 2024. | `derived_pass` | 312 - 264 = 48 — arithmetic confirmed. |
+| This accelerating ARR growth suggests ... | `inference_unanchored` | Reasonable inference with no source anchor. |
+| Q1 2025 revenue declined 5% year over year. | `fail` | Contradicts the +18% figure in the source. |
+| The board declared a special cash dividend of $2.50 per share. | `fabrication` | Asserts something absent from the source entirely. |
+
+---
+
 ## Quick start
 
 ### Audit an existing LLM output
@@ -157,4 +180,19 @@ src/
   api.py                   FastAPI service.
   cli.py                   Unified `armour` CLI.
   ingest.py                Source-document ingestion utilities.
-  harvest_press_releases.p
+  harvest_press_releases.py  SEC EDGAR press-release scraper.
+  discover_transcripts.py  Transcript discovery helper.
+  analyze.py               Aggregate batch results to CSV / markdown stats.
+transcripts/
+  GPC_2024Q4_earnings.txt  Single-ticker demo source.
+  dataset/                 30-ticker evaluation corpus (v0.4).
+samples/
+  sample_transcript.txt    Minimal demo source (no API keys needed).
+  demo_compliance.json     Pre-run audit fixture (compliance profile).
+  demo_balanced.json       Pre-run audit fixture (balanced profile).
+  demo_research.json       Pre-run audit fixture (research profile).
+scripts/
+  determinism_check.py     Re-audits a sample of batch_results_v2 and confirms identical verdicts.
+  stats_ci.py              Bootstrap 95% CIs for the whitepaper headline numbers.
+batch_results_v2/          Committed evaluation evidence (30 tickers × 4 models × 2 tasks).
+```

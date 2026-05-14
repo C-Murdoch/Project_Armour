@@ -1,7 +1,8 @@
-"""Project Armour — unified CLI.
+"""Project Armour - unified CLI.
 
 Subcommands
 -----------
+armour demo      Zero-API-key demo audit on bundled example files.
 armour audit     Verify an LLM output against a source. Optional HTML report.
 armour generate  Run the LLM panel against a transcript (requires API keys).
 armour batch     Run the full panel + audit pipeline across a dataset directory.
@@ -10,6 +11,7 @@ armour report    Render an existing audit JSON to a standalone HTML report.
 
 Examples
 --------
+  armour demo
   armour audit --source transcript.txt --output summary.txt --report out.html
   armour generate --transcript transcript.txt --ticker GPC --models gpt4o claude
   armour batch --dataset transcripts/dataset/ --models gpt4o claude opus47
@@ -28,6 +30,73 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 
+# ─── demo ───────────────────────────────────────────────────────────────────
+
+def _cmd_demo(args: argparse.Namespace) -> int:
+    import importlib.resources
+    from V1 import run_foundation_pipeline
+    from report import write_report
+
+    # Locate bundled demo files. Works for both editable and wheel installs because
+    # importlib.resources.files("armour") resolves to src/ (editable) or the installed
+    # armour/ directory (wheel), and examples/* is declared as package data.
+    pkg = importlib.resources.files("armour")
+    src_res = pkg / "examples" / "demo_source.txt"
+    out_res = pkg / "examples" / "demo_output.txt"
+
+    src_text = src_res.read_text(encoding="utf-8")
+    out_text = out_res.read_text(encoding="utf-8")
+
+    result = run_foundation_pipeline(src_text, out_text, weight_profile="compliance")
+
+    out_dir = Path(args.output_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    json_path = out_dir / "audit.json"
+    html_path = out_dir / "audit.html"
+
+    json_path.write_text(json.dumps(result, indent=2), encoding="utf-8")
+    write_report(
+        result, html_path,
+        title="Project Armour - Demo Audit",
+        source_label="examples/demo_source.txt",
+        output_label="examples/demo_output.txt",
+    )
+
+    meta = result["meta"]
+    vc = meta["verdict_counts"]
+    overall = meta["domain_scores"]["overall"]["score_pct"]
+
+    _VERDICT_LABELS = {
+        "pass":                  "pass              (claim restates source)",
+        "derived_pass":          "derived_pass      (arithmetic check passed)",
+        "minor_drift":           "minor_drift       (small wording/rounding gap)",
+        "inference_unanchored":  "inference_unanchored  (no source anchor found)",
+        "inference_unverified":  "inference_unverified  (basis not verifiable)",
+        "fail":                  "fail              (conflicts with source)",
+        "fabrication":           "fabrication       (assertion absent from source)",
+    }
+
+    print("Project Armour - zero-key demo")
+    print("=" * 46)
+    print(f"  Source  : examples/demo_source.txt")
+    print(f"  Output  : examples/demo_output.txt")
+    print(f"  Claims  : {meta['n_claims']}")
+    print()
+    print("  Verdict breakdown:")
+    for key, label in _VERDICT_LABELS.items():
+        n = vc.get(key, 0)
+        if n:
+            print(f"    {label:<44}  {n}")
+    print()
+    print(f"  Overall score (compliance profile) : {overall}%")
+    print()
+    print(f"  JSON  -> {json_path}")
+    print(f"  HTML  -> {html_path}")
+    print()
+    print("  Open the HTML report for the per-claim source-trace ledger.")
+    return 0
+
+
 # ─── audit ──────────────────────────────────────────────────────────────────
 
 def _cmd_audit(args: argparse.Namespace) -> int:
@@ -40,17 +109,17 @@ def _cmd_audit(args: argparse.Namespace) -> int:
 
     if args.save:
         Path(args.save).write_text(json.dumps(result, indent=2), encoding="utf-8")
-        print(f"  audit JSON → {args.save}")
+        print(f"  audit JSON -> {args.save}")
     if args.csv:
         export_claims_csv(result, Path(args.csv))
-        print(f"  claims CSV → {args.csv}")
+        print(f"  claims CSV -> {args.csv}")
     if args.report:
         write_report(
             result, Path(args.report),
             title=Path(args.output).stem,
             source_label=args.source, output_label=args.output,
         )
-        print(f"  HTML report → {args.report}")
+        print(f"  HTML report -> {args.report}")
 
     meta = result["meta"]
     overall = meta["domain_scores"]["overall"]["score_pct"]
@@ -115,7 +184,7 @@ def _cmd_report(args: argparse.Namespace) -> int:
     data = json.loads(Path(args.audit_json).read_text(encoding="utf-8"))
     out = Path(args.html or Path(args.audit_json).with_suffix(".html"))
     write_report(data, out, title=Path(args.audit_json).stem)
-    print(f"HTML report → {out}")
+    print(f"HTML report -> {out}")
     return 0
 
 
@@ -124,9 +193,20 @@ def _cmd_report(args: argparse.Namespace) -> int:
 def _build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="armour",
-        description="Project Armour — deterministic verification for AI-generated financial analysis.",
+        description="Project Armour - deterministic verification for AI-generated financial analysis.",
     )
     sub = p.add_subparsers(dest="cmd", required=True)
+
+    # demo
+    d = sub.add_parser(
+        "demo",
+        help="Run a zero-API-key demo audit on the bundled example files.",
+    )
+    d.add_argument(
+        "--output-dir", default="demo_output",
+        help="Directory to write demo outputs (default: demo_output).",
+    )
+    d.set_defaults(func=_cmd_demo)
 
     # audit
     a = sub.add_parser("audit", help="Verify an LLM output against a source.")

@@ -8,9 +8,10 @@ beautifulsoup4>=4.12.0
 pdfplumber>=0.10.0
 python-dotenv>=1.0.0
 
-# Verification layer (deterministic — NO generative AI)
-spacy>=3.7.0                 # named entity recognition (graceful fallback if absent)
-sentence-transformers>=2.2.0 # semantic anchor (graceful fallback to token overlap)
+# Verification layer — optional NLP enhancements (graceful fallback if absent)
+# Equivalent to: pip install -e ".[nlp]"
+# spacy>=3.7.0
+# sentence-transformers>=2.2.0
 
 # Service layer
 fastapi>=0.111.0

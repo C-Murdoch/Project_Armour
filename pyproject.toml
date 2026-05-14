@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "project-armour"
-version = "0.1.0"
+version = "0.4.0"
 description = "Deterministic verification layer for AI-generated financial analysis."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Proprietary" }
+license = { file = "LICENSE" }
 authors = [{ name = "Project Armour" }]
 keywords = ["llm", "verification", "finance", "audit", "compliance", "hallucination"]
 classifiers = [
@@ -34,13 +34,19 @@ nlp = [
   "spacy>=3.7.0",
   "sentence-transformers>=2.2.0",
 ]
+dev = [
+  "pytest>=8.0.0",
+]
 
 [project.scripts]
 armour = "armour.cli:main"
 
 [tool.setuptools]
 package-dir = { "armour" = "src" }
+packages = ["armour"]
 
-[tool.setuptools.packages.find]
-where = ["src"]
-include = ["*"]
+[tool.setuptools.package-data]
+armour = ["examples/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
