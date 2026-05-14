@@ -2,6 +2,7 @@
 
 **A deterministic verification layer for AI-generated financial analysis.**
 
+[![CI](https://github.com/C-Murdoch/projectarmour/actions/workflows/ci.yml/badge.svg)](https://github.com/C-Murdoch/projectarmour/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Version](https://img.shields.io/badge/version-0.4-green.svg)](WHITEPAPER.md)
@@ -195,4 +196,60 @@ scripts/
   determinism_check.py     Re-audits a sample of batch_results_v2 and confirms identical verdicts.
   stats_ci.py              Bootstrap 95% CIs for the whitepaper headline numbers.
 batch_results_v2/          Committed evaluation evidence (30 tickers × 4 models × 2 tasks).
+evaluation/
+  reproduce_v04.py         Reproduce headline stats from committed artefacts (no API keys).
+  bootstrap_ci.py          Reproduce 95% CIs from committed artefacts (no API keys).
+  outputs/                 Generated CSVs and markdown tables.
+  README.md                Methodology, metric definitions, how to run.
 ```
+
+---
+
+## Evaluation reproducibility
+
+The v0.4 headline numbers are fully reproducible from the committed `batch_results_v2/` artefacts.
+
+```bash
+python evaluation/reproduce_v04.py   # verifies 7,372 claims / 203 pairs / all 4 models
+python evaluation/bootstrap_ci.py    # verifies 95% CIs (5,000 draws, seed 20260506)
+```
+
+Both scripts exit with `PASS` when the computed numbers match the stored artefacts exactly. No API keys required. See [`evaluation/README.md`](evaluation/README.md) for full methodology and metric definitions.
+
+---
+
+## Development
+
+**Install and run tests**
+
+```bash
+pip install -e ".[dev]"
+pytest
+```
+
+**Run the zero-key demo**
+
+```bash
+armour demo
+```
+
+Opens `demo_output/audit.html` with a per-claim source-trace ledger.
+
+**Reproduce v0.4 headline numbers**
+
+```bash
+python evaluation/reproduce_v04.py   # verifies 7,372 claims, prints PASS
+python evaluation/bootstrap_ci.py    # verifies 95% CIs (5,000 draws), prints PASS
+```
+
+**What CI verifies** (`.github/workflows/ci.yml`, Python 3.10 and 3.11)
+
+- Clean install via `pip install -e ".[dev]"`
+- `armour demo` runs without API keys or model downloads
+- v0.4 headline numbers and 95% CIs reproduce exactly from committed artefacts
+- All 37 tests pass
+
+**What CI does not verify** (requires API keys or the `[nlp]` optional install)
+
+- LLM output generation (`armour generate`, `armour batch`) - requires `OPENAI_API_KEY` / `ANTHROPIC_API_KEY`
+- Enhanced NER and semantic anchoring - requires `pip install -e ".[nlp]"` and `python -m spacy download en_core_web_sm`

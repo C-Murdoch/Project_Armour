@@ -1,0 +1,5 @@
+model_key,model_label,n_pairs,total_claims,accuracy_pct,fab_rate_pct,fail_rate_pct,review_rate_pct,mean_overall_pct,vc_pass,vc_derived_pass,vc_minor_drift,vc_inference_unanchored,vc_inference_unverified,vc_fail,vc_fabrication
+gpt55,GPT-5.5 Pro,29,742,74.3,5.1,8.2,12.4,78.3,377,110,64,15,77,61,38
+o3,OpenAI o3,55,2038,71.5,5.3,11.0,12.2,73.8,915,272,270,93,156,224,108
+opus47,Claude Opus 4.7,59,2220,60.0,10.6,15.5,13.9,69.8,855,278,199,60,248,345,235
+claude,Claude Sonnet 4.6,60,2372,59.6,8.5,20.5,11.4,66.8,954,293,167,44,226,487,201

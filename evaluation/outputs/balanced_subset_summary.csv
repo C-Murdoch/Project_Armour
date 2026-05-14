@@ -1,0 +1,5 @@
+model_key,model_label,n_pairs,total_claims,accuracy_pct,accuracy_ci95_lo,accuracy_ci95_hi,fab_rate_pct,fab_ci95_lo,fab_ci95_hi,fail_rate_pct,fail_ci95_lo,fail_ci95_hi
+gpt55,GPT-5.5 Pro,26,662,76.1,72.7,79.5,5.0,3.5,7.3,7.3,5.6,10.1
+o3,OpenAI o3,26,1006,75.5,69.6,79.1,4.9,2.4,7.0,10.6,8.3,13.8
+opus47,Claude Opus 4.7,26,950,63.8,60.2,67.2,8.4,6.1,10.5,16.1,12.3,20.1
+claude,Claude Sonnet 4.6,26,969,62.3,58.9,66.8,7.4,4.3,9.8,21.3,17.3,25.7

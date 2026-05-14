@@ -85,3 +85,38 @@ class TestDemoCommand:
         html = (tmp_path / "audit.html").read_text(encoding="utf-8")
         assert len(html) > 500
         assert "fabrication" in html.lower()
+
+    def test_demo_html_contains_summary_metrics(self, tmp_path):
+        _run_demo(tmp_path)
+        html = (tmp_path / "audit.html").read_text(encoding="utf-8")
+        assert "5 claims audited" in html
+        assert "Accuracy" in html
+        assert "Fabrications" in html
+        assert "Fails" in html
+
+    def test_demo_html_contains_source_anchor(self, tmp_path):
+        _run_demo(tmp_path)
+        html = (tmp_path / "audit.html").read_text(encoding="utf-8")
+        assert "Source anchor" in html
+        assert "Operating income was $68 million" in html
+
+    def test_demo_html_contains_fabrication_claim_text(self, tmp_path):
+        _run_demo(tmp_path)
+        html = (tmp_path / "audit.html").read_text(encoding="utf-8")
+        assert "The board declared a special cash dividend" in html
+
+    def test_demo_html_contains_all_verdict_labels(self, tmp_path):
+        _run_demo(tmp_path)
+        html = (tmp_path / "audit.html").read_text(encoding="utf-8")
+        for label in ("Pass", "Derived", "Inference", "Fail", "Fabrication"):
+            assert label in html, f"Expected '{label}' in audit.html"
+
+    def test_demo_html_is_deterministic(self, tmp_path):
+        """HTML is byte-identical across two runs: no timestamp or random content."""
+        out1 = tmp_path / "run1"
+        out2 = tmp_path / "run2"
+        _run_demo(out1)
+        _run_demo(out2)
+        html1 = (out1 / "audit.html").read_text(encoding="utf-8")
+        html2 = (out2 / "audit.html").read_text(encoding="utf-8")
+        assert html1 == html2, "Demo HTML differs between two runs -- report is not deterministic"
