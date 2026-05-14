@@ -1,6 +1,6 @@
 # Project Armour — A Deterministic Verification Layer for LLM-Generated Financial Analysis
 
-*Whitepaper / research post — v0.3 · May 2026*
+*Whitepaper / research post — v0.4 · May 2026*
 
 ---
 
@@ -10,7 +10,7 @@ Generative models are now routine producers of investment summaries, earnings-ca
 
 **Project Armour** is a verification layer for AI-generated financial analysis that contains *no generative AI in the audit loop*. Given a source document and an LLM output, it parses both into structured signals, classifies every claim by *origin* (restatement, derived, inference, fabrication), and applies a fixed pipeline of regex extraction, arithmetic recompute, period alignment, scope fingerprinting, and token / embedding anchoring to assign a graduated verdict per claim. The result is a per-domain confidence score with a **claim-by-claim ledger** showing which source sentence supports each assertion.
 
-We evaluated the system on a panel of four frontier LLMs (GPT-5.5 Pro, OpenAI o3, Claude Opus 4.7, Claude Sonnet 4.6) across **30 sector-diversified US large-cap earnings releases**, producing **203 (model, ticker, task) pairs and 7,372 audited claims**. The audit reproduces the qualitative picture practitioners report — frontier reasoning models score higher on summary fidelity than on free-form analysis, and confident-tone models (Claude Opus 4.7) post a measurably higher fabrication rate than slower retrieval-style ones (GPT-5.5 Pro) on the same source — and quantifies it in a way a compliance officer can sign on. We argue that **deterministic verification is a viable, defensible product surface** between LLM output and financial decision-making, with an underserved market in boutique asset managers, independent research, and mid-tier bank compliance.
+We evaluated the system on a panel of four frontier LLMs (GPT-5.5 Pro, OpenAI o3, Claude Opus 4.7, Claude Sonnet 4.6) across **30 sector-diversified US large-cap earnings releases**, producing **203 (model, ticker, task) pairs and 7,372 audited claims**. The audit reproduces the qualitative picture practitioners report — frontier models fabricate at a higher rate on the summary task (which demands precise restatement of specific numbers) than on the analysis task, and confident-tone models (Claude Opus 4.7) post a materially higher fabrication rate than slower retrieval-style ones (GPT-5.5 Pro) on the same source — and quantifies it in a way a compliance officer can sign on. We argue that **deterministic verification is a viable, defensible product surface** between LLM output and financial decision-making, with an underserved market in boutique asset managers, independent research, and mid-tier bank compliance.
 
 ---
 
@@ -19,7 +19,7 @@ We evaluated the system on a panel of four frontier LLMs (GPT-5.5 Pro, OpenAI o3
 Two facts about LLMs in finance are now widely accepted:
 
 1. They are useful enough that practitioners are using them anyway.
-2. They produce confident, plausible, and undetectable factual errors at a non-zero rate that no amount of prompt engineering eliminates.
+2. They produce confident, plausible, and difficult-to-detect factual errors at a non-zero rate that no amount of prompt engineering eliminates.
 
 The standard mitigations all fail in characteristic ways:
 
@@ -38,7 +38,7 @@ That is the design centre of Project Armour.
 
 Armour is built to four hard constraints:
 
-1. **No generative AI in the audit loop.** All verification is deterministic: regex, classical NLP, arithmetic, set operations, token overlap, and (optionally) sentence embeddings. This is the property that lets a compliance function defend the system. The audit cannot hallucinate, because the audit cannot generate.
+1. **No generative AI in the audit loop.** All verification is deterministic: regex, classical NLP, arithmetic, set operations, token overlap, and (optionally) sentence embeddings. This is the property that lets a compliance function defend the system. The audit cannot hallucinate, because the audit cannot generate. Classification and anchoring errors remain possible but are deterministic and fully inspectable in the claim ledger.
 2. **Per-claim ledger, not per-document score.** A "this summary is 72% accurate" headline is useless to a PM. A claim-by-claim list — *"claim 14 says revenue grew 12% — here is the source sentence, and the numbers match within 1%"* — is citable.
 3. **Graduated verdicts.** A binary pass / fail collapses a real distinction. We separate `pass` (verbatim restatement) from `derived_pass` (correct arithmetic the source did not state outright) from `inference_unanchored` (a reasonable analytical leap with no anchor) from `fabrication` (an entity or number that does not exist in the source).
 4. **Profile-weighted scoring.** A buy-side research desk and a compliance function care about different failure modes. A weighted-average across four scoring domains (Reading, Math, Scope, Reasoning) under named profiles makes the trade-off explicit, not hidden.
@@ -139,9 +139,9 @@ Surfacing the weights makes the trade-off explicit; hiding them inside an opaque
 * **Models.** Four frontier LLMs run with locked, identical prompts (Appendix A): GPT-5.5 Pro, OpenAI o3, Claude Opus 4.7 (extended thinking), Claude Sonnet 4.6.
 * **Tasks.** Two per source: a 400–500 word *summary* and a 500–600 word *analysis*.
 * **Profile.** `compliance`.
-* **Auditor.** Project Armour v0.3, deterministic.
+* **Auditor.** Project Armour v0.4, deterministic.
 
-The full intended panel was 240 (model, ticker, task) cells. Anthropic completed all 120 of its cells (60 per model). OpenAI was rate-limited and quota-capped across two top-up rounds; o3 completed 55 / 60 cells and GPT-5.5 Pro completed 29 / 60 (Appendix C). The final dataset is **203 (model, ticker, task) pairs spanning 7,372 audited claims** — the largest single-source-aligned LLM-output evaluation we are aware of in published finance.
+The full intended panel was 240 (model, ticker, task) cells. Anthropic completed all 120 of its cells (60 per model). OpenAI was rate-limited and quota-capped across two top-up rounds; o3 completed 55 / 60 cells and GPT-5.5 Pro completed 29 / 60 (Appendix C). The final dataset is **203 (model, ticker, task) pairs spanning 7,372 audited claims** — among the largest single-source-aligned LLM-output evaluations we are aware of in published finance at the time of writing.
 
 ### 4.2 Headline results
 
@@ -156,7 +156,7 @@ Mean per-claim verdict distribution under the `compliance` profile, aggregated a
 
 ¹ `pass + derived_pass + minor_drift` / total claims. ² `inference_unanchored + inference_unverified` / total claims. CIs are 95% cluster bootstrap (resampling cells with replacement, 5,000 draws, seed 20260506).
 
-**The OpenAI-vs-Anthropic accuracy gap is statistically robust:** the 95% CIs for GPT-5.5 Pro and o3 (lower bounds 68–69%) do not overlap the upper bounds for Opus or Sonnet (62–63%). The Opus-vs-Sonnet ordering on accuracy is within noise; the Opus-vs-others ordering on **fabrication** is robust (Opus lower bound 8.7% > Sonnet upper bound 10.4%, and far above the OpenAI models' upper bounds of 6.9%).
+**The OpenAI-vs-Anthropic accuracy gap is statistically robust:** the 95% CIs for GPT-5.5 Pro and o3 (lower bounds 68–69%) do not overlap the upper bounds for Opus or Sonnet (62–63%). The Opus-vs-Sonnet ordering on accuracy is within noise. On **fabrication**, the Opus-vs-Sonnet CIs overlap at 95% confidence (Opus [8.7, 12.7], Sonnet [6.7, 10.4]) -- a consistent directional difference but not a statistically robust one at this sample size. The OpenAI-vs-Anthropic fabrication gap is robust: Opus's lower bound (8.7%) lies above both OpenAI upper bounds (6.9%), and the same holds for the Sonnet point estimate (8.5%).
 
 The pattern is stable across tickers and tasks:
 
@@ -176,7 +176,7 @@ Because OpenAI cells are partial, we re-compute the headline table on the **13 t
 | **Claude Opus 4.7**  |    26 |   63.8 %   (59.9–67.5)    | 8.4 % (6.2–10.9)       |
 | **Claude Sonnet 4.6**|    26 |   62.3 %   (57.7–66.3)    | 7.4 % (4.8–10.5)       |
 
-The ordering is **identical** to the full asymmetric panel. The OpenAI-vs-Anthropic accuracy gap holds (lower bounds 70.8–72.5% vs upper bounds 66.3–67.5%, no overlap). On the matched subset Opus and Sonnet fabrication CIs partially overlap, so we present the *direction* of the Opus-vs-Sonnet finding from the full panel (where Opus's lower bound exceeds Sonnet's upper bound) as the load-bearing claim. The OpenAI-vs-Anthropic fabrication gap is robust on the matched cut.
+The ordering is **identical** to the full asymmetric panel. The OpenAI-vs-Anthropic accuracy gap holds (lower bounds 70.8–72.5% vs upper bounds 66.3–67.5%, no overlap). The Opus-vs-Sonnet fabrication CIs overlap in both cuts (full panel: Opus [8.7, 12.7] vs Sonnet [6.7, 10.4]; matched subset: Opus [6.2, 10.9] vs Sonnet [4.8, 10.5]), so the Opus-vs-Sonnet fabrication gap is directional but not statistically robust at 95% confidence and should not be treated as a load-bearing claim. The OpenAI-vs-Anthropic fabrication gap is robust on the matched cut.
 
 ### 4.4 Summary vs analysis
 
@@ -226,15 +226,25 @@ The auditor contains no generative model and no sampling, so identical inputs sh
 
 The honest formulation is: **the verdict pipeline is deterministic; claim extraction is deterministic to within a small (<2 claims per ~40) edge-case variance from sentence segmentation.** No LLM judge can offer even this level of reproducibility — a reviewer cannot rerun a judge model and get the same verdicts. The replay script (`scripts/determinism_check.py`) is included in the repo so any reader can reproduce the test.
 
-### 4.7 What the auditor cannot do
+### 4.7 Limitations
 
-We are explicit about the system's limits:
+We are explicit about the system's limits. A deterministic verifier is only as honest as its stated scope.
 
-* It cannot verify *truth* in the world — only consistency with a supplied source. If the source is wrong, the audit will pass a wrong-but-restated claim.
-* It cannot fully judge inferences. By design we mark unanchored inference as `inference_unanchored` rather than `fail`. A human reviewer adjudicates inference; the auditor flags it for them.
-* It is sensitive to source quality. Tables that survive PDF extraction badly, transcripts with missing punctuation, and OCR'd 8-Ks all degrade anchor quality. Ingestion improvements compound.
+**Source consistency, not world truth.** The auditor checks LLM output against the supplied source document. If the source is wrong, the audit will pass a claim that is wrong-but-restated. Investors should treat an Armour pass as "consistent with the press release" rather than "factually correct about the company."
 
-These are honest, scoped limits. They are also exactly the limits a compliance buyer expects from a deterministic system; opaque LLM judges cannot enumerate their own limits.
+**Sentence-level anchoring.** Claims are anchored to source sentences via token-set overlap and optional sentence embeddings. A claim that synthesises information from two non-adjacent sentences (e.g. a YoY calculation spanning two paragraphs) may anchor weakly, producing a conservative `fail` or `inference_unanchored` verdict on what is in fact a supportable statement. The arithmetic recompute check partially mitigates this for numeric claims.
+
+**Table and structure extraction.** Press-release tables that survive PDF-to-text conversion with misaligned columns, or HTML tables rendered as unstructured prose, degrade anchor quality. The auditor applies label/number recovery heuristics but cannot fully compensate for badly-formed source structure.
+
+**Anchoring false positives and false negatives.** A low overlap threshold (default 0.25 Jaccard) may anchor a claim to a thematically similar source sentence that does not actually support it. A high threshold may miss a genuine paraphrase. The threshold is a precision/recall trade-off; the default is calibrated for press-release prose and may need adjustment for other source types.
+
+**Inference classification ambiguity.** The boundary between `inference_unanchored` (reasonable analytical leap) and `fabrication` (invented content) is judgement-dependent. The auditor applies heuristics that are deterministic and inspectable, but a human reviewer will occasionally disagree with a specific classification. The verdict ledger is designed so a reviewer can override any individual call.
+
+**Finance domain scope.** The evaluation is drawn entirely from US large-cap earnings press releases. Performance on other source types (10-K filings, broker notes, central-bank speeches, non-English sources) has not been characterised. Anchoring heuristics are calibrated to the language and structure of earnings disclosures.
+
+**Model and prompt dependence.** The evaluation covers four specific model versions with locked prompts. Different prompts, system instructions, or model versions may shift fabrication rates substantially. The auditor characterises output quality under a fixed generation protocol; it does not generalise to all prompt configurations.
+
+**Human sign-off is required.** The auditor produces a ledger; it does not make the compliance determination. Inference claims, borderline anchoring, and domain-specific nuance all require a qualified human reviewer. Armour is designed to reduce reviewer burden, not eliminate it.
 
 ---
 
@@ -283,7 +293,7 @@ The large incumbents (Bloomberg, FactSet, S&P) will eventually build something l
 
 The right product surface for AI-in-finance over the next two years is not a better generator. It is a defensible verifier — one that a compliance officer can sign and a portfolio manager can cite. Project Armour is that verifier, built on the deliberate constraint that the audit layer contains no generative AI. The constraint is the product: it is exactly what makes the audit defensible.
 
-The v2 evaluation moves the case from anecdote to evidence: across **7,372 audited claims** drawn from **30 sector-diversified large-cap earnings releases**, every frontier model in the panel produces material, reviewable error. The strongest model fabricates on ~5% of claims; the weakest, on ~11%. *Every* one of these errors is currently invisible to the buyer absent a system like Armour. That is the market.
+The v0.4 evaluation moves the case from anecdote to evidence: across **7,372 audited claims** drawn from **30 sector-diversified large-cap earnings releases**, every frontier model in the panel produces material, reviewable error. The strongest model fabricates on ~5% of claims; the weakest, on ~11%. *Every* one of these errors is currently invisible to the buyer absent a system like Armour. That is the market.
 
 The rest is execution.
 
@@ -307,6 +317,30 @@ Used for every model in every run. Identical across the panel; not tuned per mod
 
 ## Appendix B — Reproducing the evaluation
 
+### No-API-key verification (recommended starting point)
+
+The headline numbers in Section 4 are fully reproducible from committed artefacts without any API keys, network access, or LLM inference. Install and run:
+
+```bash
+pip install -e ".[dev]"
+
+# Determinism smoke check (no API keys)
+armour demo
+
+# Reproduce Section 4.1-4.3 headline table and CIs from committed artefacts
+python evaluation/reproduce_v04.py
+
+# Reproduce 95% cluster-bootstrap confidence intervals (5,000 draws, seed 20260506)
+python evaluation/bootstrap_ci.py
+
+# Full test suite (37 tests, no API keys required)
+pytest
+```
+
+All four commands run offline. The only requirement is a Python 3.10+ environment.
+
+### Re-running the full panel (requires API keys)
+
 Harvest the dataset:
 
 ```powershell
@@ -319,7 +353,7 @@ Run the panel + audit:
 
 ```powershell
 $env:PYTHONIOENCODING = "utf-8"
-py src\cli.py batch `
+armour batch `
   --dataset transcripts\dataset `
   --output batch_results_v2 `
   --models gpt55 o3 opus47 claude `
@@ -345,7 +379,7 @@ Per-pair HTML reports:
 
 ```powershell
 Get-ChildItem batch_results_v2 -Recurse -Filter *_audit.json |
-  ForEach-Object { py src\cli.py report $_.FullName }
+  ForEach-Object { armour report $_.FullName }
 ```
 
 ## Appendix C — Coverage caveat
