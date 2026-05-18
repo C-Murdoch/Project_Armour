@@ -11,8 +11,8 @@ authors:
     family-names: Murdoch
     email: cameron.murdoch1802@gmail.com
     affiliation: "Murdoch Capital"
-repository-code: "https://github.com/your-username/projectarmour"
-url: "https://github.com/your-username/projectarmour"
+repository-code: "https://github.com/C-Murdoch/projectarmour"
+url: "https://github.com/C-Murdoch/projectarmour"
 abstract: >-
   Project Armour is a deterministic verifier for AI-generated financial analysis,
   built to the constraint that no generative AI sits in the audit loop. Given a
@@ -46,7 +46,7 @@ preferred-citation:
       affiliation: "Murdoch Capital"
   year: 2026
   month: 5
-  url: "https://github.com/your-username/projectarmour/blob/main/WHITEPAPER.md"
+  url: "https://github.com/C-Murdoch/projectarmour/blob/main/WHITEPAPER.md"
   institution: "Murdoch Capital"
   abstract: >-
     We evaluate four frontier large language models (GPT-5.5 Pro, OpenAI o3,

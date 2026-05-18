@@ -50,7 +50,7 @@ The missing primitive is a non-generative verifier, a system that answers, for e
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/projectarmour.git
+git clone https://github.com/C-Murdoch/projectarmour.git
 cd projectarmour
 python -m venv .venv
 source .venv/bin/activate          # on Windows: .\.venv\Scripts\Activate.ps1
@@ -247,7 +247,7 @@ python evaluation/bootstrap_ci.py    # verifies 95% CIs (5,000 draws), prints PA
 - Clean install via `pip install -e ".[dev]"`
 - `armour demo` runs without API keys or model downloads
 - v0.4 headline numbers and 95% CIs reproduce exactly from committed artefacts
-- All 37 tests pass
+- All 44 tests pass
 
 **What CI does not verify** (requires API keys or the `[nlp]` optional install)
 

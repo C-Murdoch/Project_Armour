@@ -252,7 +252,7 @@ We are explicit about the system's limits. A deterministic verifier is only as h
 
 The implementation in this repository is the working product, not a slide:
 
-* **Unified CLI.** `armour audit | generate | batch | serve | report` covers the full workflow from a single source / output pair to a parallel pipeline across an entire dataset directory. The full v2 evaluation (240 jobs queued, 203 completed across two top-up rounds before OpenAI quota was exhausted) ran end-to-end in **<35 minutes of wall time** on a laptop, with the deterministic auditor adding zero token cost beyond generation.
+* **Unified CLI.** `armour audit | generate | batch | serve | report` covers the full workflow from a single source / output pair to a parallel pipeline across an entire dataset directory. The full v0.4 evaluation panel (240 jobs queued, 203 completed across two top-up rounds before OpenAI quota was exhausted) ran end-to-end in **<35 minutes of wall time** on a laptop, with the deterministic auditor adding zero token cost beyond generation.
 * **HTTP API.** `armour serve` exposes `/audit`, `/audit/report`, `/generate`, `/verdicts`, `/models`, with OpenAPI docs at `/docs`. Designed to embed in an existing compliance workflow rather than replace it.
 * **HTML report.** A self-contained, asset-free HTML document showing per-claim verdicts, source anchors, and domain scores. Readable by a non-technical reviewer; shareable as a single file.
 * **Parallel batch runner.** Per-provider rate-limited semaphores, retry / backoff with exponential jitter, process-pool audits, streaming JSONL aggregate so partial runs are not lost. Skip-if-exists so a partial run resumes without recomputation.
@@ -333,7 +333,7 @@ python evaluation/reproduce_v04.py
 # Reproduce 95% cluster-bootstrap confidence intervals (5,000 draws, seed 20260506)
 python evaluation/bootstrap_ci.py
 
-# Full test suite (37 tests, no API keys required)
+# Full test suite (44 tests, no API keys required)
 pytest
 ```
 

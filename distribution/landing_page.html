@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Armour — Deterministic Verification for AI-Generated Financial Analysis</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 16px; scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: #f8f9fa;
+    color: #1a1a2e;
+    line-height: 1.65;
+  }
+
+  /* Header */
+  header {
+    background: #0e1117;
+    border-bottom: 3px solid #2563eb;
+    padding: 3rem 2rem 2.5rem;
+    text-align: center;
+  }
+  header .badge {
+    display: inline-block;
+    background: #2563eb;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.75rem;
+    border-radius: 3px;
+    margin-bottom: 1.25rem;
+  }
+  header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffffff;
+    max-width: 760px;
+    margin: 0 auto 1rem;
+    line-height: 1.3;
+  }
+  header p.sub {
+    font-size: 1.05rem;
+    color: #94a3b8;
+    max-width: 680px;
+    margin: 0 auto 1.5rem;
+  }
+  header .tagline {
+    font-size: 0.95rem;
+    color: #64748b;
+    font-style: italic;
+  }
+
+  /* Layout */
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 4rem;
+  }
+  section { margin-bottom: 3rem; }
+  h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0e1117;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid #e2e8f0;
+  }
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 1.25rem 0 0.5rem;
+  }
+  p { margin-bottom: 0.85rem; color: #334155; }
+  ul, ol { margin: 0.5rem 0 0.85rem 1.4rem; color: #334155; }
+  li { margin-bottom: 0.35rem; }
+  strong { color: #0e1117; }
+
+  /* Callout box */
+  .callout {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 1rem 1.25rem;
+    border-radius: 0 4px 4px 0;
+    margin-bottom: 1.25rem;
+  }
+  .callout p { margin: 0; color: #1e40af; font-size: 0.95rem; }
+
+  /* Warning box */
+  .warning {
+    background: #fefce8;
+    border-left: 4px solid #ca8a04;
+    padding: 1rem 1.25rem;
+    border-radius: 0 4px 4px 0;
+    margin-bottom: 1.25rem;
+  }
+  .warning p { margin: 0; color: #713f12; font-size: 0.95rem; }
+
+  /* Tables */
+  .table-wrap { overflow-x: auto; margin-bottom: 1.25rem; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  thead th {
+    background: #1e293b;
+    color: #f1f5f9;
+    padding: 0.6rem 0.9rem;
+    text-align: left;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  tbody tr:nth-child(odd) { background: #f8fafc; }
+  tbody tr:nth-child(even) { background: #ffffff; }
+  tbody td { padding: 0.6rem 0.9rem; border-bottom: 1px solid #e2e8f0; }
+  tbody td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tbody td.fab-high { color: #dc2626; font-weight: 700; }
+  tbody td.acc-high { color: #16a34a; font-weight: 700; }
+  .footnote { font-size: 0.82rem; color: #64748b; margin-top: 0.4rem; }
+
+  /* Code blocks */
+  pre {
+    background: #0e1117;
+    color: #e2e8f0;
+    border: 1px solid #1e293b;
+    border-radius: 5px;
+    padding: 1.1rem 1.25rem;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.875rem;
+    overflow-x: auto;
+    margin-bottom: 1rem;
+    line-height: 1.55;
+  }
+  code {
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.875em;
+    background: #e2e8f0;
+    color: #1e293b;
+    padding: 0.1em 0.35em;
+    border-radius: 3px;
+  }
+  pre code { background: transparent; color: inherit; padding: 0; font-size: inherit; }
+
+  /* Verdict ladder */
+  .verdict-table { font-size: 0.88rem; }
+  .verdict-table td:first-child {
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 0.82rem;
+    color: #2563eb;
+    white-space: nowrap;
+  }
+
+  /* Links */
+  a { color: #2563eb; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Footer */
+  footer {
+    background: #0e1117;
+    border-top: 1px solid #1e293b;
+    color: #475569;
+    text-align: center;
+    font-size: 0.82rem;
+    padding: 1.5rem 1rem;
+  }
+  footer a { color: #64748b; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="badge">v0.4 &middot; May 2026</div>
+  <h1>Project Armour</h1>
+  <p class="sub">A deterministic verification layer for AI-generated financial analysis. No generative AI in the audit loop.</p>
+  <p class="tagline">7,372 audited claims &middot; 30 sector-diversified earnings releases &middot; 4 frontier LLMs &middot; zero LLMs in the audit loop</p>
+</header>
+
+<main>
+
+  <!-- Why this matters -->
+  <section>
+    <h2>The problem</h2>
+    <p>Generative models are now routine producers of investment summaries, earnings-call recaps, and research notes. Their outputs are also routinely wrong in ways that are difficult to detect through conventional review: invented numbers, inverted directional claims, misattributed quotes, and plausible-sounding inferences with no source backing.</p>
+    <p>The standard mitigations fail in characteristic ways:</p>
+    <ul>
+      <li><strong>Use a better model.</strong> Reasoning models editorialise more, not less. The v0.4 evaluation shows the marketed premium model produces the highest fabrication rate in the panel.</li>
+      <li><strong>Use an LLM as a judge.</strong> A judge model shares the same training distribution and failure modes as the model under test. Errors are correlated. The judge agrees with the wrong answer.</li>
+      <li><strong>Use RAG.</strong> Retrieval grounds the input. It does not constrain the output. The model remains free to interpolate, smooth, and embellish.</li>
+    </ul>
+    <p>The missing primitive is a non-generative verifier: a system that answers, for each claim in an LLM output, what specific source content backs this assertion and how confident the match is, without itself being capable of hallucination.</p>
+  </section>
+
+  <!-- What Armour does -->
+  <section>
+    <h2>What Project Armour does</h2>
+    <div class="callout">
+      <p><strong>Zero generative AI in the audit loop.</strong> All verification is deterministic: regex extraction, arithmetic recompute, period alignment, scope fingerprinting, and token/embedding anchoring. The audit cannot fabricate an explanation because it cannot generate text.</p>
+    </div>
+    <p>Given a source document (earnings press release, transcript, 8-K) and an LLM-generated output, Armour:</p>
+    <ol>
+      <li>Parses the source into a structured fact store: sentences, numbers with units and periods, named entities, table values.</li>
+      <li>Extracts every claim from the LLM output and classifies it by type and by origin (restatement, derived, inference, fabrication).</li>
+      <li>Anchors each claim to the best-matching source sentence via token-set overlap and optional sentence embeddings.</li>
+      <li>Runs per-claim checks: numeric tolerance, arithmetic recompute, period alignment, direction sign-check, scope fingerprint, entity presence.</li>
+      <li>Assigns a graduated verdict and produces a claim-by-claim ledger with source quotes.</li>
+    </ol>
+
+    <h3>Verdict ladder</h3>
+    <div class="table-wrap">
+      <table class="verdict-table">
+        <thead>
+          <tr><th>Verdict</th><th>Meaning</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>pass</td><td>Restates a fact present in the source.</td></tr>
+          <tr><td>derived_pass</td><td>Derived from the source via verifiable arithmetic.</td></tr>
+          <tr><td>minor_drift</td><td>Grounded but contains small wording or rounding drift.</td></tr>
+          <tr><td>inference_unanchored</td><td>Reasonable inference; no specific source sentence anchors it.</td></tr>
+          <tr><td>inference_unverified</td><td>Inference whose factual basis could not be deterministically verified.</td></tr>
+          <tr><td>fail</td><td>Conflicts with or misstates source material.</td></tr>
+          <tr><td>fabrication</td><td>Asserts entities, numbers, or events absent from the source.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>The ledger is not a summary score. It is a citable, per-claim record that tells a compliance reviewer exactly which source sentence was checked, what the verdict was, and why. Identical input produces an identical ledger, every time.</p>
+  </section>
+
+  <!-- Headline results -->
+  <section>
+    <h2>v0.4 headline results</h2>
+    <p>203 (model, ticker, task) pairs across 30 sector-diversified US large-cap earnings press releases, audited under the <code>compliance</code> profile. Accuracy is defined as <code>(pass + derived_pass + minor_drift) / total claims</code>. Fabrication is claims with no traceable anchor in the source document.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th class="num">Claims</th>
+            <th class="num">Accuracy</th>
+            <th class="num">Accuracy 95% CI</th>
+            <th class="num">Fabrication</th>
+            <th class="num">Fabrication 95% CI</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>GPT-5.5 Pro</strong></td>
+            <td class="num">742</td>
+            <td class="num acc-high">74.3%</td>
+            <td class="num">69.4&ndash;78.6%</td>
+            <td class="num">5.1%</td>
+            <td class="num">3.5&ndash;6.9%</td>
+          </tr>
+          <tr>
+            <td><strong>OpenAI o3</strong></td>
+            <td class="num">2,038</td>
+            <td class="num acc-high">71.5%</td>
+            <td class="num">68.1&ndash;74.7%</td>
+            <td class="num">5.3%</td>
+            <td class="num">3.9&ndash;6.9%</td>
+          </tr>
+          <tr>
+            <td><strong>Claude Sonnet 4.6</strong></td>
+            <td class="num">2,372</td>
+            <td class="num">59.6%</td>
+            <td class="num">56.9&ndash;62.3%</td>
+            <td class="num">8.5%</td>
+            <td class="num">6.7&ndash;10.4%</td>
+          </tr>
+          <tr>
+            <td><strong>Claude Opus 4.7</strong> <em>(extended thinking)</em></td>
+            <td class="num">2,220</td>
+            <td class="num">60.0%</td>
+            <td class="num">57.0&ndash;62.9%</td>
+            <td class="num fab-high">10.6%</td>
+            <td class="num">8.7&ndash;12.7%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="footnote">CIs are 95% cluster bootstrap (resampling cells with replacement, 5,000 draws, seed 20260506). The OpenAI-vs-Anthropic accuracy and fabrication gaps are robust: OpenAI lower bounds (68-69% accuracy, 3.5-3.9% fabrication) do not overlap Anthropic upper bounds (62-63% accuracy; fabrication upper bounds 10.4-12.7%). The Opus-vs-Sonnet fabrication difference is directional (10.6% vs 8.5%) but the CIs overlap at 95% confidence. Full methodology and matched-subset robustness check in <a href="https://github.com/C-Murdoch/projectarmour/blob/main/WHITEPAPER.md">WHITEPAPER.md</a>.</p>
+
+    <p>The model marketed as the premium reasoning option produced the highest fabrication rate in the panel. The "use a better model" advice does not survive contact with this dataset.</p>
+  </section>
+
+  <!-- Try it -->
+  <section>
+    <h2>Try it without API keys</h2>
+    <p>The <code>demo</code> command audits a bundled fictional earnings release against a bundled LLM-style output, producing all five verdict types the system can generate. No OpenAI or Anthropic key required.</p>
+    <pre><code>pip install -e .
+armour demo</code></pre>
+    <p>This writes <code>demo_output/audit.json</code> and <code>demo_output/audit.html</code> to your working directory. Open the HTML file for the per-claim source-trace ledger.</p>
+    <p>The five demo claims cover one faithful restatement (<code>pass</code>), one verified arithmetic derivation (<code>derived_pass</code>), one unanchored inference (<code>inference_unanchored</code>), one contradiction of the source (<code>fail</code>), and one assertion absent from the source entirely (<code>fabrication</code>).</p>
+  </section>
+
+  <!-- Reproducibility -->
+  <section>
+    <h2>Reproducibility</h2>
+    <p>The v0.4 headline numbers are fully reproducible from the committed evaluation artefacts in <code>batch_results_v2/</code>. No API keys, no network access, no LLM inference required.</p>
+    <pre><code>pip install -e ".[dev]"
+
+# Reproduce headline table from committed artefacts
+python evaluation/reproduce_v04.py
+
+# Reproduce 95% confidence intervals (5,000 draws, seed 20260506)
+python evaluation/bootstrap_ci.py
+
+# Full test suite (44 tests, all offline)
+pytest</code></pre>
+    <p>Both scripts exit printing <code>PASS</code> when the computed numbers match the stored artefacts exactly. See <a href="https://github.com/C-Murdoch/projectarmour/blob/main/evaluation/README.md">evaluation/README.md</a> for full methodology and metric definitions.</p>
+    <p>GitHub Actions CI (Python 3.10 and 3.11) runs all four steps on every push. The CI badge is the live verification status of the committed artefacts.</p>
+  </section>
+
+  <!-- Limitations -->
+  <section>
+    <h2>What Armour does not guarantee</h2>
+    <div class="warning">
+      <p>Deterministic does not mean infallible. Armour checks consistency with the supplied source document. It does not verify truth in the world.</p>
+    </div>
+    <ul>
+      <li><strong>Source consistency, not world truth.</strong> If the source document contains an error, Armour will pass a claim that correctly restates that error. An Armour pass means "consistent with the source", not "factually correct about the company".</li>
+      <li><strong>Anchoring errors are deterministic.</strong> Where the anchoring or classification logic makes an error, that error is deterministic and inspectable in the claim ledger. It is not random and it cannot be hidden.</li>
+      <li><strong>Sentence-level granularity.</strong> Claims that synthesise information across multiple non-adjacent source sentences may anchor weakly. Arithmetic recompute partially mitigates this for numeric claims.</li>
+      <li><strong>Inference requires human review.</strong> Unanchored inferences are flagged, not condemned. A qualified reviewer adjudicates whether the inference is sound.</li>
+      <li><strong>Finance domain scope.</strong> The v0.4 evaluation covers US large-cap earnings press releases. Performance on 10-K filings, broker notes, transcripts, or non-English sources has not been characterised at this scale.</li>
+      <li><strong>Human sign-off is required.</strong> Armour produces a ledger. A qualified human makes the compliance determination.</li>
+    </ul>
+  </section>
+
+  <!-- References -->
+  <section>
+    <h2>Further reading</h2>
+    <ul>
+      <li><a href="https://github.com/C-Murdoch/projectarmour/blob/main/WHITEPAPER.md">WHITEPAPER.md</a> &mdash; full methodology, per-task breakdown, failure-mode signatures per model, limitations, and Appendix B reproducibility commands.</li>
+      <li><a href="https://github.com/C-Murdoch/projectarmour/blob/main/evaluation/README.md">evaluation/README.md</a> &mdash; metric definitions, script usage, and verification instructions.</li>
+      <li><a href="https://github.com/C-Murdoch/projectarmour">README.md</a> &mdash; install, quick-start CLI usage, verdict ladder, weight profiles, and repository layout.</li>
+    </ul>
+    <p>Source code, committed evaluation artefacts, and the full test suite are available at <a href="https://github.com/C-Murdoch/projectarmour">github.com/C-Murdoch/projectarmour</a>.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Project Armour v0.4 &middot; May 2026 &middot; Apache 2.0 &middot; <a href="https://github.com/C-Murdoch/projectarmour">github.com/C-Murdoch/projectarmour</a></p>
+</footer>
+
+</body>
+</html>
